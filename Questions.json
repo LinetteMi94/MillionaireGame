@@ -42,5 +42,313 @@
         "IsCorrect": false
       }
     ]
-  }
+  },
+  {
+    "Text": "Какой газ преобладает в составе земной атмосферы?",
+    "Level": 3,
+    "Answers": [
+      {
+        "Text": "Кислород",
+        "IsCorrect": false
+      },
+      {
+        "Text": "Азот",
+        "IsCorrect": true
+      },
+      {
+        "Text": "Углекислый газ",
+        "IsCorrect": false
+      },
+      {
+        "Text": "Водород",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Text": "Какой город является столицей Австралии?",
+    "Level": 4,
+    "Answers": [
+      {
+        "Text": "Сидней",
+        "IsCorrect": false
+      },
+      {
+        "Text": "Мельбурн",
+        "IsCorrect": false
+      },
+      {
+        "Text": "Канберра",
+        "IsCorrect": true
+      },
+      {
+        "Text": "Перт",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Text": "Какой элемент имеет химический символ Fe?",
+    "Level": 5,
+    "Answers": [
+      {
+        "Text": "Фтор",
+        "IsCorrect": false
+      },
+      {
+        "Text": "Железо",
+        "IsCorrect": true
+      },
+      {
+        "Text": "Франций",
+        "IsCorrect": false
+      },
+      {
+        "Text": "Медь",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Text": "Кто написал роман «Преступление и наказание»?",
+    "Level": 6,
+    "Answers": [
+      {
+        "Text": "Лев Толстой",
+        "IsCorrect": false
+      },
+      {
+        "Text": "Иван Тургенев",
+        "IsCorrect": false
+      },
+      {
+        "Text": "Фёдор Достоевский",
+        "IsCorrect": true
+      },
+      {
+        "Text": "Антон Чехов",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Text": "Какой металл является основным компонентом бронзы?",
+    "Level": 7,
+    "Answers": [
+      {
+        "Text": "Железо",
+        "IsCorrect": false
+      },
+      {
+        "Text": "Медь",
+        "IsCorrect": true
+      },
+      {
+        "Text": "Алюминий",
+        "IsCorrect": false
+      },
+      {
+        "Text": "Цинк",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Text": "Как называется самая глубокая точка Мирового океана?",
+    "Level": 8,
+    "Answers": [
+      {
+        "Text": "Пуэрто-Риканский жёлоб",
+        "IsCorrect": false
+      },
+      {
+        "Text": "Марианская впадина",
+        "IsCorrect": true
+      },
+      {
+        "Text": "Филиппинский жёлоб",
+        "IsCorrect": false
+      },
+      {
+        "Text": "Зондский жёлоб",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Text": "Какой физический закон утверждает, что сила тока на участке цепи прямо пропорциональна напряжению и обратно пропорциональна сопротивлению?",
+    "Level": 9,
+    "Answers": [
+      {
+        "Text": "Закон Архимеда",
+        "IsCorrect": false
+      },
+      {
+        "Text": "Закон Ома",
+        "IsCorrect": true
+      },
+      {
+        "Text": "Закон Паскаля",
+        "IsCorrect": false
+      },
+      {
+        "Text": "Закон Джоуля — Ленца",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Text": "Какой древнегреческий математик считается автором теоремы, связывающей стороны прямоугольного треугольника?",
+    "Level": 10,
+    "Answers": [
+      {
+        "Text": "Архимед",
+        "IsCorrect": false
+      },
+      {
+        "Text": "Евклид",
+        "IsCorrect": false
+      },
+      {
+        "Text": "Пифагор",
+        "IsCorrect": true
+      },
+      {
+        "Text": "Аполлоний",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Text": "Какой из этих языков относится к романской языковой группе?",
+    "Level": 11,
+    "Answers": [
+      {
+        "Text": "Немецкий",
+        "IsCorrect": false
+      },
+      {
+        "Text": "Польский",
+        "IsCorrect": false
+      },
+      {
+        "Text": "Испанский",
+        "IsCorrect": true
+      },
+      {
+        "Text": "Венгерский",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Text": "Какой император основал Константинополь как столицу Римской империи?",
+    "Level": 12,
+    "Answers": [
+      {
+        "Text": "Август",
+        "IsCorrect": false
+      },
+      {
+        "Text": "Константин I Великий",
+        "IsCorrect": true
+      },
+      {
+        "Text": "Нерон",
+        "IsCorrect": false
+      },
+      {
+        "Text": "Траян",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Text": "Как называется процесс преобразования твёрдого вещества непосредственно в газ, минуя жидкую фазу?",
+    "Level": 13,
+    "Answers": [
+      {
+        "Text": "Конденсация",
+        "IsCorrect": false
+      },
+      {
+        "Text": "Испарение",
+        "IsCorrect": false
+      },
+      {
+        "Text": "Сублимация",
+        "IsCorrect": true
+      },
+      {
+        "Text": "Кристаллизация",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Text": "Как называется процесс преобразования твёрдого вещества непосредственно в газ, минуя жидкую фазу?",
+    "Level": 13,
+    "Answers": [
+      {
+        "Text": "Конденсация",
+        "IsCorrect": false
+      },
+      {
+        "Text": "Испарение",
+        "IsCorrect": false
+      },
+      {
+        "Text": "Сублимация",
+        "IsCorrect": true
+      },
+      {
+        "Text": "Кристаллизация",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Text": "Какой мирный договор завершил Первую мировую войну между Германией и державами Антанты?",
+    "Level": 14,
+    "Answers": [
+      {
+        "Text": "Брест-Литовский договор",
+        "IsCorrect": false
+      },
+      {
+        "Text": "Версальский договор",
+        "IsCorrect": true
+      },
+      {
+        "Text": "Тильзитский мир",
+        "IsCorrect": false
+      },
+      {
+        "Text": "Вестфальский мир",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+  "Text": "Какое из этих чисел является единственным простым числом среди чисел Фибоначчи, больших 10 и меньших 30?",
+  "Level": 15,
+  "Answers": [
+    {
+      "Text": "13",
+      "IsCorrect": true
+    },
+    {
+      "Text": "15",
+      "IsCorrect": false
+    },
+    {
+      "Text": "21",
+      "IsCorrect": false
+    },
+    {
+      "Text": "25",
+      "IsCorrect": false
+    }
+  ]
+}
 ]

@@ -6,21 +6,14 @@ namespace MillionaireGame.Forms;
 public partial class GameForm : Form
 {
     private static List<Question> _questions = QuestionService.GetQuestions();
-    private Question _question = _questions.FirstOrDefault();
+    private Question _question;
     
     public GameForm()
     {
         InitializeComponent();
     }
 
-    private void GameForm_Load(object sender, EventArgs e)
-    {
-        label_Question.Text = _question.Text;
-        button_Answer_A.Text = "A: " + _question.Answers[0].Text;
-        button_Answer_B.Text = "B: " + _question.Answers[1].Text;
-        button_Answer_C.Text = "C: " + _question.Answers[2].Text;
-        button_Answer_D.Text = "D: " + _question.Answers[3].Text;
-    }
+    private void GameForm_Load(object sender, EventArgs e) => LoadNextQuestion();
 
     private void button_Answer_A_Click(object sender, EventArgs e) => AnswerHandler(0);
     private void button_Answer_B_Click(object sender, EventArgs e) => AnswerHandler(1);
@@ -55,8 +48,8 @@ public partial class GameForm : Form
     /// </summary>
     private void LoadNextQuestion()
     {
-        _questions.RemoveAt(0);
         _question = _questions.FirstOrDefault();
+        _questions.RemoveAt(0);
         button_Answer_A.BackColor = Color.FromArgb(0, 0, 64);
         button_Answer_B.BackColor = Color.FromArgb(0, 0, 64);
         button_Answer_C.BackColor = Color.FromArgb(0, 0, 64);

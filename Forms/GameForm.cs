@@ -22,51 +22,24 @@ public partial class GameForm : Form
         button_Answer_D.Text = "D: " + _question.Answers[3].Text;
     }
 
-    private void button_Answer_A_Click(object sender, EventArgs e)
-    {
-        if (_question.Answers[0].IsCorrect) button_Answer_A.BackColor = Color.Green;
-        else
-        {
-            button_Answer_A.BackColor = Color.Red;
-            if(_question.Answers[1].IsCorrect) button_Answer_B.BackColor = Color.Green;
-            if(_question.Answers[2].IsCorrect) button_Answer_C.BackColor = Color.Green;
-            if(_question.Answers[3].IsCorrect) button_Answer_D.BackColor = Color.Green;
-        }
-    }
+    private void button_Answer_A_Click(object sender, EventArgs e) => AnswerHandler(0);
+    private void button_Answer_B_Click(object sender, EventArgs e) => AnswerHandler(1);
+    private void button_Answer_C_Click(object sender, EventArgs e) => AnswerHandler(2);
+    private void button_Answer_D_Click(object sender, EventArgs e) => AnswerHandler(3);
 
-    private void button_Answer_B_Click(object sender, EventArgs e)
+    /// <summary>
+    /// Обрабатывает выбранный вариант ответа.
+    /// </summary>
+    /// <param name="answerNumber">Номер выбранного варианта ответа.</param>
+    private void AnswerHandler(int answerNumber)
     {
-        if (_question.Answers[1].IsCorrect) button_Answer_B.BackColor = Color.Green;
+        Button[] buttons = {button_Answer_A, button_Answer_B, button_Answer_C, button_Answer_D};
+        if (_question.Answers[answerNumber].IsCorrect) buttons[answerNumber].BackColor = Color.Green;
         else
         {
-            button_Answer_B.BackColor = Color.Red;
-            if(_question.Answers[0].IsCorrect) button_Answer_A.BackColor = Color.Green;
-            if(_question.Answers[2].IsCorrect) button_Answer_C.BackColor = Color.Green;
-            if(_question.Answers[3].IsCorrect) button_Answer_D.BackColor = Color.Green;
-        }
-    }
-
-    private void button_Answer_C_Click(object sender, EventArgs e)
-    {
-        if (_question.Answers[2].IsCorrect) button_Answer_C.BackColor = Color.Green;
-        else
-        {
-            button_Answer_C.BackColor = Color.Red;
-            if(_question.Answers[1].IsCorrect) button_Answer_B.BackColor = Color.Green;
-            if(_question.Answers[0].IsCorrect) button_Answer_A.BackColor = Color.Green;
-            if(_question.Answers[3].IsCorrect) button_Answer_D.BackColor = Color.Green;
-        }
-    }
-
-    private void button_Answer_D_Click(object sender, EventArgs e)
-    {
-        if (_question.Answers[3].IsCorrect) button_Answer_D.BackColor = Color.Green;
-        else
-        {
-            button_Answer_D.BackColor = Color.Red;
-            if(_question.Answers[1].IsCorrect) button_Answer_B.BackColor = Color.Green;
-            if(_question.Answers[2].IsCorrect) button_Answer_C.BackColor = Color.Green;
-            if(_question.Answers[0].IsCorrect) button_Answer_A.BackColor = Color.Green;
+            buttons[answerNumber].BackColor = Color.Red;
+            for(int i=0;i<4;i++) 
+                if(_question.Answers[i].IsCorrect) buttons[i].BackColor = Color.Green;
         }
     }
 }

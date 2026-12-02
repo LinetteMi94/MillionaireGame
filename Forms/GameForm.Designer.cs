@@ -52,46 +52,54 @@ partial class GameForm
         // 
         // button_Answer_A
         // 
+        button_Answer_A.BackColor = System.Drawing.Color.FromArgb(((int)((byte)0)), ((int)((byte)0)), ((int)((byte)64)));
         button_Answer_A.Font = new System.Drawing.Font("Segoe Script", 16.2F, ((System.Drawing.FontStyle)(System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic)));
+        button_Answer_A.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
         button_Answer_A.Location = new System.Drawing.Point(45, 286);
         button_Answer_A.Name = "button_Answer_A";
         button_Answer_A.Size = new System.Drawing.Size(313, 74);
         button_Answer_A.TabIndex = 1;
         button_Answer_A.Text = "button1";
-        button_Answer_A.UseVisualStyleBackColor = true;
+        button_Answer_A.UseVisualStyleBackColor = false;
         button_Answer_A.Click += button_Answer_A_Click;
         // 
         // button_Answer_B
         // 
+        button_Answer_B.BackColor = System.Drawing.Color.FromArgb(((int)((byte)0)), ((int)((byte)0)), ((int)((byte)64)));
         button_Answer_B.Font = new System.Drawing.Font("Segoe Script", 16.2F, ((System.Drawing.FontStyle)(System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic)));
+        button_Answer_B.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
         button_Answer_B.Location = new System.Drawing.Point(398, 286);
         button_Answer_B.Name = "button_Answer_B";
         button_Answer_B.Size = new System.Drawing.Size(313, 74);
         button_Answer_B.TabIndex = 2;
         button_Answer_B.Text = "button2";
-        button_Answer_B.UseVisualStyleBackColor = true;
+        button_Answer_B.UseVisualStyleBackColor = false;
         button_Answer_B.Click += button_Answer_B_Click;
         // 
         // button_Answer_C
         // 
+        button_Answer_C.BackColor = System.Drawing.Color.FromArgb(((int)((byte)0)), ((int)((byte)0)), ((int)((byte)64)));
         button_Answer_C.Font = new System.Drawing.Font("Segoe Script", 16.2F, ((System.Drawing.FontStyle)(System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic)));
+        button_Answer_C.ForeColor = System.Drawing.SystemColors.ControlLightLight;
         button_Answer_C.Location = new System.Drawing.Point(45, 366);
         button_Answer_C.Name = "button_Answer_C";
         button_Answer_C.Size = new System.Drawing.Size(313, 74);
         button_Answer_C.TabIndex = 3;
         button_Answer_C.Text = "button3";
-        button_Answer_C.UseVisualStyleBackColor = true;
+        button_Answer_C.UseVisualStyleBackColor = false;
         button_Answer_C.Click += button_Answer_C_Click;
         // 
         // button_Answer_D
         // 
+        button_Answer_D.BackColor = System.Drawing.Color.FromArgb(((int)((byte)0)), ((int)((byte)0)), ((int)((byte)64)));
         button_Answer_D.Font = new System.Drawing.Font("Segoe Script", 16.2F, ((System.Drawing.FontStyle)(System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic)));
+        button_Answer_D.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
         button_Answer_D.Location = new System.Drawing.Point(398, 366);
         button_Answer_D.Name = "button_Answer_D";
         button_Answer_D.Size = new System.Drawing.Size(313, 74);
         button_Answer_D.TabIndex = 4;
         button_Answer_D.Text = "button4";
-        button_Answer_D.UseVisualStyleBackColor = true;
+        button_Answer_D.UseVisualStyleBackColor = false;
         button_Answer_D.Click += button_Answer_D_Click;
         // 
         // GameForm

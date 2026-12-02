@@ -31,15 +31,40 @@ public partial class GameForm : Form
     /// Обрабатывает выбранный вариант ответа.
     /// </summary>
     /// <param name="answerNumber">Номер выбранного варианта ответа.</param>
-    private void AnswerHandler(int answerNumber)
+    private async void AnswerHandler(int answerNumber)
     {
         Button[] buttons = {button_Answer_A, button_Answer_B, button_Answer_C, button_Answer_D};
-        if (_question.Answers[answerNumber].IsCorrect) buttons[answerNumber].BackColor = Color.Green;
+        if (_question.Answers[answerNumber].IsCorrect)
+        {
+            buttons[answerNumber].BackColor = Color.Green;
+            await Task.Delay(1000);
+            if (_questions.Count != 1) LoadNextQuestion();
+        }
         else
         {
             buttons[answerNumber].BackColor = Color.Red;
             for(int i=0;i<4;i++) 
                 if(_question.Answers[i].IsCorrect) buttons[i].BackColor = Color.Green;
+            await Task.Delay(2000);
+            Close();
         }
+    }
+
+    /// <summary>
+    /// Загружает следующий вопрос.
+    /// </summary>
+    private void LoadNextQuestion()
+    {
+        _questions.RemoveAt(0);
+        _question = _questions.FirstOrDefault();
+        button_Answer_A.BackColor = Color.FromArgb(0, 0, 64);
+        button_Answer_B.BackColor = Color.FromArgb(0, 0, 64);
+        button_Answer_C.BackColor = Color.FromArgb(0, 0, 64);
+        button_Answer_D.BackColor = Color.FromArgb(0, 0, 64);
+        button_Answer_A.Text = "A: " + _question.Answers[0].Text;
+        button_Answer_B.Text = "B: " + _question.Answers[1].Text;
+        button_Answer_C.Text = "C: " + _question.Answers[2].Text;
+        button_Answer_D.Text = "D: " + _question.Answers[3].Text;
+        label_Question.Text = _question.Text;
     }
 }

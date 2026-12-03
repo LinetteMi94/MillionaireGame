@@ -49,6 +49,7 @@ public partial class GameForm : Form
     private void LoadNextQuestion()
     {
         _question = _questions.FirstOrDefault();
+        _question.Answers = _question.Answers.OrderBy(x => Random.Shared.Next()).ToList();
         _questions.RemoveAt(0);
         button_Answer_A.BackColor = Color.FromArgb(0, 0, 64);
         button_Answer_B.BackColor = Color.FromArgb(0, 0, 64);

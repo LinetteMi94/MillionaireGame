@@ -5,7 +5,11 @@ namespace MillionaireGame.Forms;
 
 public partial class GameForm : Form
 {
-    private static List<Question> _questions = QuestionService.GetQuestions();
+    private static List<Question> _questions = QuestionService.GetQuestions()
+                        .OrderBy(x => Random.Shared.Next())
+                        .GroupBy(x => x.Level)
+                        .Select(x => x.First())
+                        .OrderBy(x => x.Level).ToList();
     private Question _question;
     
     public GameForm()

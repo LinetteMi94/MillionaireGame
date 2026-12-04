@@ -6,15 +6,25 @@ namespace MillionaireGame.Forms;
 public partial class GameForm : Form
 {
     private static List<Question> _questions = QuestionService.GetQuestions()
-                        .OrderBy(x => Random.Shared.Next())
+                        .OrderBy(_ => Random.Shared.Next())
                         .GroupBy(x => x.Level)
                         .Select(x => x.First())
                         .OrderBy(x => x.Level).ToList();
     private Question _question;
+    private int _counter = 0;
+    private Size originalFormSize;
+    private float scaleX;
+    private float scaleY;
+    private Dictionary<Control, Rectangle> originalControlsBounds = new();
     
     public GameForm()
     {
         InitializeComponent();
+        originalFormSize = Size;
+        foreach (Control control in Controls)
+        {
+            originalControlsBounds.Add(control, control.Bounds);
+        }
     }
 
     private void GameForm_Load(object sender, EventArgs e) => LoadNextQuestion();
@@ -40,7 +50,7 @@ public partial class GameForm : Form
         else
         {
             buttons[answerNumber].BackColor = Color.Red;
-            for(int i=0;i<4;i++) 
+            for(int i=0;i<4;i++)
                 if(_question.Answers[i].IsCorrect) buttons[i].BackColor = Color.Green;
             await Task.Delay(2000);
             Close();
@@ -52,6 +62,7 @@ public partial class GameForm : Form
     /// </summary>
     private void LoadNextQuestion()
     {
+        _counter++;
         _question = _questions.FirstOrDefault();
         _question.Answers = _question.Answers.OrderBy(x => Random.Shared.Next()).ToList();
         _questions.RemoveAt(0);
@@ -63,6 +74,21 @@ public partial class GameForm : Form
         button_Answer_B.Text = "B: " + _question.Answers[1].Text;
         button_Answer_C.Text = "C: " + _question.Answers[2].Text;
         button_Answer_D.Text = "D: " + _question.Answers[3].Text;
-        label_Question.Text = _question.Text;
+        label_Question.Text = _counter + ". " + _question.Text;
+    }
+
+    private void GameForm_Resize(object sender, EventArgs e)
+    {
+        scaleX = Width*1f/originalFormSize.Width;
+        scaleY = Height*1f/originalFormSize.Height;
+        foreach (Control control in Controls)
+        {
+            Rectangle originalBounds = originalControlsBounds[control];
+            originalBounds.X = (int)(originalBounds.X * scaleX);
+            originalBounds.Y = (int)(originalBounds.Y * scaleY);
+            originalBounds.Width = (int)(originalBounds.Width * scaleX);
+            originalBounds.Height = (int)(originalBounds.Height * scaleY);
+            control.Bounds = originalBounds;
+        }
     }
 }

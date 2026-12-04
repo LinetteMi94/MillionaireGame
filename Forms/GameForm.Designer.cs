@@ -108,7 +108,8 @@ partial class GameForm
         AutoScaleDimensions = new System.Drawing.SizeF(8F, 20F);
         AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
         BackgroundImage = ((System.Drawing.Image)resources.GetObject("$this.BackgroundImage"));
-        ClientSize = new System.Drawing.Size(800, 450);
+        BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+        ClientSize = new System.Drawing.Size(739, 487);
         Controls.Add(button_Answer_D);
         Controls.Add(button_Answer_C);
         Controls.Add(button_Answer_B);
@@ -116,6 +117,7 @@ partial class GameForm
         Controls.Add(label_Question);
         Text = "Игра \"Кто хочет стать миллионером\"";
         Load += GameForm_Load;
+        Resize += GameForm_Resize;
         ResumeLayout(false);
     }
 

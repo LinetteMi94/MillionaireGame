@@ -64,7 +64,7 @@ public partial class GameForm : Form
     {
         _counter++;
         _question = _questions.FirstOrDefault();
-        _question.Answers = _question.Answers.OrderBy(x => Random.Shared.Next()).ToList();
+        _question.Answers = _question.Answers.OrderBy(_ => Random.Shared.Next()).ToList();
         _questions.RemoveAt(0);
         button_Answer_A.BackColor = Color.FromArgb(0, 0, 64);
         button_Answer_B.BackColor = Color.FromArgb(0, 0, 64);
@@ -75,6 +75,23 @@ public partial class GameForm : Form
         button_Answer_C.Text = "C: " + _question.Answers[2].Text;
         button_Answer_D.Text = "D: " + _question.Answers[3].Text;
         label_Question.Text = _counter + ". " + _question.Text;
+        AdjustFontSize();
+    }
+    
+    private void AdjustFontSize()
+    {
+        foreach (Control control in Controls)
+        {
+            control.Font = control is Label ? new Font(control.Font.FontFamily, 22) 
+                : new Font(control.Font.FontFamily, 14);
+            while (TextRenderer.MeasureText(control.Text, control.Font, 
+                       control.ClientSize, TextFormatFlags.WordBreak).Width >= control.ClientSize.Width ||
+                   TextRenderer.MeasureText(control.Text, control.Font, 
+                       control.ClientSize, TextFormatFlags.WordBreak).Height >= control.ClientSize.Height)
+            {
+                control.Font = new Font(control.Font.FontFamily, control.Font.Size - 2);
+            }
+        }
     }
 
     private void GameForm_Resize(object sender, EventArgs e)
@@ -91,4 +108,5 @@ public partial class GameForm : Form
             control.Bounds = originalBounds;
         }
     }
+    
 }

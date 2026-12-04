@@ -341,7 +341,7 @@
     ]
   },
   {
-    "Text": "Сколько ног у паука?",
+    "Text": "Сколько лап у паука?",
     "Level": 2,
     "Answers": [
       { "Text": "8", "IsCorrect": true },
@@ -794,13 +794,13 @@
     ]
   },
   {
-    "Text": "Как звали главного героя «Приключений Буратино»?",
+    "Text": "Как звали собаку из сказки «Приключения Буратино»?",
     "Level": 2,
     "Answers": [
-      { "Text": "Буратино", "IsCorrect": true },
+      { "Text": "Буратино", "IsCorrect": false },
       { "Text": "Пьеро", "IsCorrect": false },
       { "Text": "Мальвина", "IsCorrect": false },
-      { "Text": "Артемон", "IsCorrect": false }
+      { "Text": "Артемон", "IsCorrect": true }
     ]
   },
   {
@@ -1079,7 +1079,7 @@
     "Answers": [
       { "Text": "Япония", "IsCorrect": true },
       { "Text": "Китай", "IsCorrect": false },
-      { "Text": "Корея", "IsCorrect": false },
+      { "Text": "Южная Корея", "IsCorrect": false },
       { "Text": "Таиланд", "IsCorrect": false }
     ]
   },
@@ -1217,10 +1217,10 @@
     "Text": "Кто написал картину «Мона Лиза»?",
     "Level": 1,
     "Answers": [
-      { "Text": "Да Винчи", "IsCorrect": true },
+      { "Text": "Леонардо Да Винчи", "IsCorrect": true },
       { "Text": "Ван Гог", "IsCorrect": false },
-      { "Text": "Пикассо", "IsCorrect": false },
-      { "Text": "Рембрандт", "IsCorrect": false }
+      { "Text": "Пабло Пикассо", "IsCorrect": false },
+      { "Text": "Рембрандт Харменс ван Рейн", "IsCorrect": false }
     ]
   },
   {
@@ -1994,7 +1994,7 @@
     ]
   },
   {
-    "Text": "Какой фильм рассказывает о корабле «Титаник»?",
+    "Text": "Какой фильм рассказывает о корабле, столкнувшимся с айсбергом?",
     "Level": 4,
     "Answers": [
       { "Text": "Титаник", "IsCorrect": true },
@@ -2294,7 +2294,7 @@
     ]
   },
   {
-    "Text": "Как зовут попугая Яго, который служит Джафару в «Аладдине»?",
+    "Text": "Как зовут попугая, который служит Джафару в «Аладдине»?",
     "Level": 4,
     "Answers": [
       { "Text": "Яго", "IsCorrect": true },
@@ -2424,7 +2424,7 @@
     ]
   },
   {
-    "Text": "Как называется игра, в которой игрок управляет водопроводчиком Марио?",
+    "Text": "Как называется игра, в которой игрок управляет водопроводчиком?",
     "Level": 1,
     "Answers": [
       { "Text": "Super Mario", "IsCorrect": true },
@@ -3044,16 +3044,6 @@
     ]
   },
   {
-    "Text": "Какое млекопитающее способно летать?",
-    "Level": 3,
-    "Answers": [
-      { "Text": "Летучая мышь", "IsCorrect": true },
-      { "Text": "Белка", "IsCorrect": false },
-      { "Text": "Лемур", "IsCorrect": false },
-      { "Text": "Коала", "IsCorrect": false }
-    ]
-  },
-  {
     "Text": "Какое животное является самым быстрым на суше?",
     "Level": 4,
     "Answers": [
@@ -3631,16 +3621,6 @@
       { "Text": "Римляне", "IsCorrect": false },
       { "Text": "Греки", "IsCorrect": false },
       { "Text": "Персы", "IsCorrect": false }
-    ]
-  },
-  {
-    "Text": "Как назывался народ, создавший огромную империю со столицей в Риме?",
-    "Level": 2,
-    "Answers": [
-      { "Text": "Римляне", "IsCorrect": true },
-      { "Text": "Финикийцы", "IsCorrect": false },
-      { "Text": "Кельты", "IsCorrect": false },
-      { "Text": "Готы", "IsCorrect": false }
     ]
   },
   {
@@ -4230,7 +4210,7 @@
       { "Text": "Солнце", "IsCorrect": true },
       { "Text": "Сириус", "IsCorrect": false },
       { "Text": "Вега", "IsCorrect": false },
-      { "Text": "Полярная", "IsCorrect": false }
+      { "Text": "Полярная звезда", "IsCorrect": false }
     ]
   },
   {
@@ -4611,16 +4591,6 @@
       { "Text": "Нильс Бор", "IsCorrect": false },
       { "Text": "Джеймс Чедвик", "IsCorrect": false },
       { "Text": "Джозеф Томсон", "IsCorrect": false }
-    ]
-  },
-  {
-    "Text": "Как называется технология передачи информации по оптическим волокнам с помощью световых импульсов?",
-    "Level": 5,
-    "Answers": [
-      { "Text": "Оптоволоконная связь", "IsCorrect": true },
-      { "Text": "Радиосвязь", "IsCorrect": false },
-      { "Text": "Спутниковая связь", "IsCorrect": false },
-      { "Text": "Индукционная связь", "IsCorrect": false }
     ]
   },
   {
@@ -5011,16 +4981,6 @@
       { "Text": "Амброзия", "IsCorrect": false },
       { "Text": "Кикон", "IsCorrect": false },
       { "Text": "Сома", "IsCorrect": false }
-    ]
-  },
-  {
-    "Text": "Как звали богиню, которая в скандинавской мифологии собирала павших воинов для Одина?",
-    "Level": 10,
-    "Answers": [
-      { "Text": "Валькирия", "IsCorrect": false },
-      { "Text": "Фрейя", "IsCorrect": false },
-      { "Text": "Скади", "IsCorrect": false },
-      { "Text": "Фригг", "IsCorrect": false }
     ]
   },
   {

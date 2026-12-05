@@ -15,6 +15,7 @@ public partial class MainForm : Form
     private void label_Start_Game_Click(object sender, EventArgs e)
     {
         var gameForm = new GameForm();
+        gameForm.FormClosed += (s, args) => Close();
         gameForm.Show();
         Hide();
     }

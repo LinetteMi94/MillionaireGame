@@ -16,16 +16,20 @@ public partial class GameForm : Form
     private float _scaleX;
     private float _scaleY;
     private readonly Dictionary<Control, Rectangle> _originalControlsBounds = new();
-    
+    private readonly string[] _prizeLadder = ["500", "1000", "2000", "3000", "5000", "10.000", "15.000", "25.000", 
+        "50.000", "100.000", "200.000", "400.000", "800.000", "1.500.000", "3.000.000"]; 
+    private readonly List<Control> _gameControls;
+    private readonly List<Control> _gameOverControls;
     
     public GameForm()
     {
         InitializeComponent();
         _originalFormSize = Size;
-        foreach (Control control in Controls)
-        {
-            _originalControlsBounds.Add(control, control.Bounds);
-        }
+        _gameControls = [label_Question, button_Answer_A, button_Answer_B, button_Answer_C, button_Answer_D,
+        button_Take_Money];
+        _gameOverControls = [label_Winnings];
+        foreach (Control control in Controls) { _originalControlsBounds.Add(control, control.Bounds); }
+        foreach (Control control in _gameOverControls) { control.Visible = false; }
     }
 
     private void GameForm_Load(object sender, EventArgs e) => LoadNextQuestion();
@@ -34,6 +38,7 @@ public partial class GameForm : Form
     private void button_Answer_B_Click(object sender, EventArgs e) => AnswerHandler(1);
     private void button_Answer_C_Click(object sender, EventArgs e) => AnswerHandler(2);
     private void button_Answer_D_Click(object sender, EventArgs e) => AnswerHandler(3);
+    private void button_Take_Money_Click(object sender, EventArgs e) => ShowGameOverForm(true);
 
     /// <summary>
     /// Обрабатывает выбранный вариант ответа.
@@ -41,24 +46,47 @@ public partial class GameForm : Form
     /// <param name="answerNumber">Номер выбранного варианта ответа.</param>
     private async void AnswerHandler(int answerNumber)
     {
-        Button[] buttons = {button_Answer_A, button_Answer_B, button_Answer_C, button_Answer_D};
+        Button[] buttons = [button_Answer_A, button_Answer_B, button_Answer_C, button_Answer_D];
         if (_question.Answers[answerNumber].IsCorrect)
         {
             
             buttons[answerNumber].BackColor = Color.Green;
             await Task.Delay(1000);
-            if (Questions.Count != 1) LoadNextQuestion();
+            if (Questions.Count != 0) LoadNextQuestion();
+            else ShowGameOverForm(false, true); 
         }
         else
         {
             buttons[answerNumber].BackColor = Color.Red;
             for(int i=0;i<4;i++)
                 if(_question.Answers[i].IsCorrect) buttons[i].BackColor = Color.Green;
-            await Task.Delay(2000);
-            Close();
+            await Task.Delay(3000);
+            ShowGameOverForm(false);
         }
     }
 
+    private void ShowGameOverForm(bool wantsToTakeMoney, bool hasWonGame = false)
+    {
+        var prize = DeterminePrize(wantsToTakeMoney, hasWonGame);
+
+        foreach (Control control in _gameControls) { control.Visible = false; }
+        foreach (Control control in _gameOverControls) { control.Visible = true; }
+        
+        label_Winnings.Text = "Вы выиграли " + prize + " руб.!";
+    }
+
+    private string DeterminePrize(bool wantsToTakeMoney, bool hasWonGame = false)
+    {
+        if (wantsToTakeMoney) return _prizeLadder[_question.Level-2];
+        if (hasWonGame) return _prizeLadder[_question.Level-1];
+        return _question.Level switch
+        {
+            <= 5 => "0",
+            <= 10 => _prizeLadder[4],
+            _ => _prizeLadder[9]
+        };
+    }
+    
     /// <summary>
     /// Загружает следующий вопрос.
     /// </summary>
@@ -66,6 +94,7 @@ public partial class GameForm : Form
     {
         _counter++;
         _question = Questions.FirstOrDefault();
+        if (_question.Level == 2) button_Take_Money.Visible = true;
         _question.Answers = _question.Answers.OrderBy(_ => Random.Shared.Next()).ToList();
         Questions.RemoveAt(0);
         button_Answer_A.BackColor = Color.FromArgb(0, 0, 64);
@@ -110,5 +139,4 @@ public partial class GameForm : Form
             control.Bounds = originalBounds;
         }
     }
-    
 }

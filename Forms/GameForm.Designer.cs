@@ -37,6 +37,8 @@ partial class GameForm
         button_Answer_B = new System.Windows.Forms.Button();
         button_Answer_C = new System.Windows.Forms.Button();
         button_Answer_D = new System.Windows.Forms.Button();
+        button_Take_Money = new System.Windows.Forms.Button();
+        label_Winnings = new System.Windows.Forms.Label();
         SuspendLayout();
         // 
         // label_Question
@@ -45,7 +47,7 @@ partial class GameForm
         label_Question.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
         label_Question.Font = new System.Drawing.Font("Segoe Script", 22.2F, ((System.Drawing.FontStyle)(System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic)), System.Drawing.GraphicsUnit.Point, ((byte)204));
         label_Question.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-        label_Question.Location = new System.Drawing.Point(45, 122);
+        label_Question.Location = new System.Drawing.Point(45, 320);
         label_Question.Name = "label_Question";
         label_Question.Size = new System.Drawing.Size(666, 161);
         label_Question.TabIndex = 0;
@@ -57,7 +59,7 @@ partial class GameForm
         button_Answer_A.BackColor = System.Drawing.Color.FromArgb(((int)((byte)0)), ((int)((byte)0)), ((int)((byte)64)));
         button_Answer_A.Font = new System.Drawing.Font("Segoe Script", 12F, ((System.Drawing.FontStyle)(System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic)), System.Drawing.GraphicsUnit.Point, ((byte)0));
         button_Answer_A.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-        button_Answer_A.Location = new System.Drawing.Point(45, 286);
+        button_Answer_A.Location = new System.Drawing.Point(45, 506);
         button_Answer_A.Name = "button_Answer_A";
         button_Answer_A.Size = new System.Drawing.Size(313, 74);
         button_Answer_A.TabIndex = 1;
@@ -70,7 +72,7 @@ partial class GameForm
         button_Answer_B.BackColor = System.Drawing.Color.FromArgb(((int)((byte)0)), ((int)((byte)0)), ((int)((byte)64)));
         button_Answer_B.Font = new System.Drawing.Font("Segoe Script", 12F, ((System.Drawing.FontStyle)(System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic)), System.Drawing.GraphicsUnit.Point, ((byte)161));
         button_Answer_B.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-        button_Answer_B.Location = new System.Drawing.Point(398, 286);
+        button_Answer_B.Location = new System.Drawing.Point(398, 506);
         button_Answer_B.Name = "button_Answer_B";
         button_Answer_B.Size = new System.Drawing.Size(313, 74);
         button_Answer_B.TabIndex = 2;
@@ -83,7 +85,7 @@ partial class GameForm
         button_Answer_C.BackColor = System.Drawing.Color.FromArgb(((int)((byte)0)), ((int)((byte)0)), ((int)((byte)64)));
         button_Answer_C.Font = new System.Drawing.Font("Segoe Script", 12F, ((System.Drawing.FontStyle)(System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic)), System.Drawing.GraphicsUnit.Point, ((byte)162));
         button_Answer_C.ForeColor = System.Drawing.SystemColors.ControlLightLight;
-        button_Answer_C.Location = new System.Drawing.Point(45, 366);
+        button_Answer_C.Location = new System.Drawing.Point(45, 596);
         button_Answer_C.Name = "button_Answer_C";
         button_Answer_C.Size = new System.Drawing.Size(313, 74);
         button_Answer_C.TabIndex = 3;
@@ -96,7 +98,7 @@ partial class GameForm
         button_Answer_D.BackColor = System.Drawing.Color.FromArgb(((int)((byte)0)), ((int)((byte)0)), ((int)((byte)64)));
         button_Answer_D.Font = new System.Drawing.Font("Segoe Script", 12F, ((System.Drawing.FontStyle)(System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic)), System.Drawing.GraphicsUnit.Point, ((byte)186));
         button_Answer_D.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-        button_Answer_D.Location = new System.Drawing.Point(398, 366);
+        button_Answer_D.Location = new System.Drawing.Point(398, 596);
         button_Answer_D.Name = "button_Answer_D";
         button_Answer_D.Size = new System.Drawing.Size(313, 74);
         button_Answer_D.TabIndex = 4;
@@ -104,13 +106,42 @@ partial class GameForm
         button_Answer_D.UseVisualStyleBackColor = false;
         button_Answer_D.Click += button_Answer_D_Click;
         // 
+        // button_Take_Money
+        // 
+        button_Take_Money.BackColor = System.Drawing.Color.FromArgb(((int)((byte)0)), ((int)((byte)64)), ((int)((byte)0)));
+        button_Take_Money.Font = new System.Drawing.Font("Segoe Script", 12F, ((System.Drawing.FontStyle)(System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic)), System.Drawing.GraphicsUnit.Point, ((byte)0));
+        button_Take_Money.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+        button_Take_Money.Location = new System.Drawing.Point(727, 596);
+        button_Take_Money.Name = "button_Take_Money";
+        button_Take_Money.Size = new System.Drawing.Size(278, 74);
+        button_Take_Money.TabIndex = 5;
+        button_Take_Money.Text = "Забрать деньги";
+        button_Take_Money.UseVisualStyleBackColor = false;
+        button_Take_Money.Visible = false;
+        button_Take_Money.Click += button_Take_Money_Click;
+        // 
+        // label_Winnings
+        // 
+        label_Winnings.BackColor = System.Drawing.Color.DarkGreen;
+        label_Winnings.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+        label_Winnings.Font = new System.Drawing.Font("Segoe Script", 22.2F, ((System.Drawing.FontStyle)(System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic)), System.Drawing.GraphicsUnit.Point, ((byte)204));
+        label_Winnings.ForeColor = System.Drawing.Color.Goldenrod;
+        label_Winnings.Location = new System.Drawing.Point(175, 91);
+        label_Winnings.Name = "label_Winnings";
+        label_Winnings.Size = new System.Drawing.Size(666, 161);
+        label_Winnings.TabIndex = 6;
+        label_Winnings.Text = "поздравления";
+        label_Winnings.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+        // 
         // GameForm
         // 
         AutoScaleDimensions = new System.Drawing.SizeF(8F, 20F);
         AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
         BackgroundImage = ((System.Drawing.Image)resources.GetObject("$this.BackgroundImage"));
         BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-        ClientSize = new System.Drawing.Size(739, 487);
+        ClientSize = new System.Drawing.Size(1032, 682);
+        Controls.Add(label_Winnings);
+        Controls.Add(button_Take_Money);
         Controls.Add(button_Answer_D);
         Controls.Add(button_Answer_C);
         Controls.Add(button_Answer_B);
@@ -121,6 +152,10 @@ partial class GameForm
         Resize += GameForm_Resize;
         ResumeLayout(false);
     }
+
+    private System.Windows.Forms.Label label_Winnings;
+
+    private System.Windows.Forms.Button button_Take_Money;
 
     private System.Windows.Forms.Label label_Question;
     private System.Windows.Forms.Button button_Answer_A;

@@ -5,25 +5,26 @@ namespace MillionaireGame.Forms;
 
 public partial class GameForm : Form
 {
-    private static List<Question> _questions = QuestionService.GetQuestions()
+    private static readonly List<Question> Questions = QuestionService.GetQuestions()
                         .OrderBy(_ => Random.Shared.Next())
                         .GroupBy(x => x.Level)
                         .Select(x => x.First())
                         .OrderBy(x => x.Level).ToList();
     private Question _question;
     private int _counter = 0;
-    private Size originalFormSize;
-    private float scaleX;
-    private float scaleY;
-    private Dictionary<Control, Rectangle> originalControlsBounds = new();
+    private readonly Size _originalFormSize;
+    private float _scaleX;
+    private float _scaleY;
+    private readonly Dictionary<Control, Rectangle> _originalControlsBounds = new();
+    
     
     public GameForm()
     {
         InitializeComponent();
-        originalFormSize = Size;
+        _originalFormSize = Size;
         foreach (Control control in Controls)
         {
-            originalControlsBounds.Add(control, control.Bounds);
+            _originalControlsBounds.Add(control, control.Bounds);
         }
     }
 
@@ -43,9 +44,10 @@ public partial class GameForm : Form
         Button[] buttons = {button_Answer_A, button_Answer_B, button_Answer_C, button_Answer_D};
         if (_question.Answers[answerNumber].IsCorrect)
         {
+            
             buttons[answerNumber].BackColor = Color.Green;
             await Task.Delay(1000);
-            if (_questions.Count != 1) LoadNextQuestion();
+            if (Questions.Count != 1) LoadNextQuestion();
         }
         else
         {
@@ -63,9 +65,9 @@ public partial class GameForm : Form
     private void LoadNextQuestion()
     {
         _counter++;
-        _question = _questions.FirstOrDefault();
+        _question = Questions.FirstOrDefault();
         _question.Answers = _question.Answers.OrderBy(_ => Random.Shared.Next()).ToList();
-        _questions.RemoveAt(0);
+        Questions.RemoveAt(0);
         button_Answer_A.BackColor = Color.FromArgb(0, 0, 64);
         button_Answer_B.BackColor = Color.FromArgb(0, 0, 64);
         button_Answer_C.BackColor = Color.FromArgb(0, 0, 64);
@@ -83,7 +85,7 @@ public partial class GameForm : Form
         foreach (Control control in Controls)
         {
             control.Font = control is Label ? new Font(control.Font.FontFamily, 22) 
-                : new Font(control.Font.FontFamily, 14);
+                : new Font(control.Font.FontFamily, 13);
             while (TextRenderer.MeasureText(control.Text, control.Font, 
                        control.ClientSize, TextFormatFlags.WordBreak).Width >= control.ClientSize.Width ||
                    TextRenderer.MeasureText(control.Text, control.Font, 
@@ -96,15 +98,15 @@ public partial class GameForm : Form
 
     private void GameForm_Resize(object sender, EventArgs e)
     {
-        scaleX = Width*1f/originalFormSize.Width;
-        scaleY = Height*1f/originalFormSize.Height;
+        _scaleX = Width*1f/_originalFormSize.Width;
+        _scaleY = Height*1f/_originalFormSize.Height;
         foreach (Control control in Controls)
         {
-            Rectangle originalBounds = originalControlsBounds[control];
-            originalBounds.X = (int)(originalBounds.X * scaleX);
-            originalBounds.Y = (int)(originalBounds.Y * scaleY);
-            originalBounds.Width = (int)(originalBounds.Width * scaleX);
-            originalBounds.Height = (int)(originalBounds.Height * scaleY);
+            Rectangle originalBounds = _originalControlsBounds[control];
+            originalBounds.X = (int)(originalBounds.X * _scaleX);
+            originalBounds.Y = (int)(originalBounds.Y * _scaleY);
+            originalBounds.Width = (int)(originalBounds.Width * _scaleX);
+            originalBounds.Height = (int)(originalBounds.Height * _scaleY);
             control.Bounds = originalBounds;
         }
     }

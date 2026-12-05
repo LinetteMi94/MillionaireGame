@@ -39,6 +39,9 @@ partial class GameForm
         button_Answer_D = new System.Windows.Forms.Button();
         button_Take_Money = new System.Windows.Forms.Button();
         label_Winnings = new System.Windows.Forms.Label();
+        button_FiftyFifty = new System.Windows.Forms.Button();
+        button_Audience = new System.Windows.Forms.Button();
+        button_CallFriend = new System.Windows.Forms.Button();
         SuspendLayout();
         // 
         // label_Question
@@ -133,6 +136,49 @@ partial class GameForm
         label_Winnings.Text = "поздравления";
         label_Winnings.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
         // 
+        // button_FiftyFifty
+        // 
+        button_FiftyFifty.BackColor = System.Drawing.Color.FromArgb(((int)((byte)0)), ((int)((byte)0)), ((int)((byte)64)));
+        button_FiftyFifty.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
+        button_FiftyFifty.Font = new System.Drawing.Font("Segoe Script", 10.8F, ((System.Drawing.FontStyle)(System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic)), System.Drawing.GraphicsUnit.Point, ((byte)204));
+        button_FiftyFifty.ForeColor = System.Drawing.Color.Cyan;
+        button_FiftyFifty.Location = new System.Drawing.Point(727, 107);
+        button_FiftyFifty.Name = "button_FiftyFifty";
+        button_FiftyFifty.Size = new System.Drawing.Size(92, 68);
+        button_FiftyFifty.TabIndex = 7;
+        button_FiftyFifty.Text = "50/50";
+        button_FiftyFifty.UseVisualStyleBackColor = false;
+        button_FiftyFifty.Click += button_FiftyFifty_Click;
+        button_FiftyFifty.Paint += button_Help_Paint;
+        // 
+        // button_Audience
+        // 
+        button_Audience.BackColor = System.Drawing.Color.FromArgb(((int)((byte)0)), ((int)((byte)0)), ((int)((byte)64)));
+        button_Audience.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
+        button_Audience.Font = new System.Drawing.Font("Segoe Script", 10.8F, ((System.Drawing.FontStyle)(System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic)), System.Drawing.GraphicsUnit.Point, ((byte)204));
+        button_Audience.ForeColor = System.Drawing.Color.Cyan;
+        button_Audience.Location = new System.Drawing.Point(825, 50);
+        button_Audience.Name = "button_Audience";
+        button_Audience.Size = new System.Drawing.Size(92, 68);
+        button_Audience.TabIndex = 8;
+        button_Audience.Text = "Зал";
+        button_Audience.UseVisualStyleBackColor = false;
+        button_Audience.Paint += button_Help_Paint;
+        // 
+        // button_CallFriend
+        // 
+        button_CallFriend.BackColor = System.Drawing.Color.FromArgb(((int)((byte)0)), ((int)((byte)0)), ((int)((byte)64)));
+        button_CallFriend.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
+        button_CallFriend.Font = new System.Drawing.Font("Segoe Script", 10.8F, ((System.Drawing.FontStyle)(System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic)), System.Drawing.GraphicsUnit.Point, ((byte)204));
+        button_CallFriend.ForeColor = System.Drawing.Color.Cyan;
+        button_CallFriend.Location = new System.Drawing.Point(923, 107);
+        button_CallFriend.Name = "button_CallFriend";
+        button_CallFriend.Size = new System.Drawing.Size(92, 68);
+        button_CallFriend.TabIndex = 9;
+        button_CallFriend.Text = "Друг";
+        button_CallFriend.UseVisualStyleBackColor = false;
+        button_CallFriend.Paint += button_Help_Paint;
+        // 
         // GameForm
         // 
         AutoScaleDimensions = new System.Drawing.SizeF(8F, 20F);
@@ -140,6 +186,9 @@ partial class GameForm
         BackgroundImage = ((System.Drawing.Image)resources.GetObject("$this.BackgroundImage"));
         BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
         ClientSize = new System.Drawing.Size(1032, 682);
+        Controls.Add(button_CallFriend);
+        Controls.Add(button_Audience);
+        Controls.Add(button_FiftyFifty);
         Controls.Add(label_Winnings);
         Controls.Add(button_Take_Money);
         Controls.Add(button_Answer_D);
@@ -152,6 +201,11 @@ partial class GameForm
         Resize += GameForm_Resize;
         ResumeLayout(false);
     }
+
+    private System.Windows.Forms.Button button_Audience;
+    private System.Windows.Forms.Button button_CallFriend;
+
+    private System.Windows.Forms.Button button_FiftyFifty;
 
     private System.Windows.Forms.Label label_Winnings;
 

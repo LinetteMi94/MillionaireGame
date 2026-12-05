@@ -1,4 +1,5 @@
-﻿using MillionaireGame.Models;
+﻿using System.Drawing.Drawing2D;
+using MillionaireGame.Models;
 using MillionaireGame.Services;
 
 namespace MillionaireGame.Forms;
@@ -20,14 +21,18 @@ public partial class GameForm : Form
         "50.000", "100.000", "200.000", "400.000", "800.000", "1.500.000", "3.000.000"]; 
     private readonly List<Control> _gameControls;
     private readonly List<Control> _gameOverControls;
+    private bool _isFiftyFiftyAvailable = true;
+    private bool _isAudienceAvailable = true;
+    private bool _isCallFriendAvailable = true;
     
     public GameForm()
     {
         InitializeComponent();
         _originalFormSize = Size;
         _gameControls = [label_Question, button_Answer_A, button_Answer_B, button_Answer_C, button_Answer_D,
-        button_Take_Money];
+        button_Take_Money, button_FiftyFifty, button_Audience, button_CallFriend];
         _gameOverControls = [label_Winnings];
+        MakeHelpButtonsHexagon();
         foreach (Control control in Controls) { _originalControlsBounds.Add(control, control.Bounds); }
         foreach (Control control in _gameOverControls) { control.Visible = false; }
     }
@@ -39,6 +44,39 @@ public partial class GameForm : Form
     private void button_Answer_C_Click(object sender, EventArgs e) => AnswerHandler(2);
     private void button_Answer_D_Click(object sender, EventArgs e) => AnswerHandler(3);
     private void button_Take_Money_Click(object sender, EventArgs e) => ShowGameOverForm(true);
+
+    private void button_FiftyFifty_Click(object sender, EventArgs e)
+    {
+        if (!_isFiftyFiftyAvailable) return;
+        var counter = 0;
+        while (true)
+        {
+            Answer randomAnswer = _question.Answers[new Random().Next(0, 4)];
+            if (randomAnswer.Text != " " && !randomAnswer.IsCorrect) 
+            {
+                counter++;
+                var index = _question.Answers.IndexOf(randomAnswer);
+                switch (index)
+                {
+                    case 0:
+                        button_Answer_A.Text = " ";
+                        break;
+                    case 1:
+                        button_Answer_B.Text = " ";
+                        break;
+                    case 2:
+                        button_Answer_C.Text = " ";
+                        break;
+                    case 3:
+                        button_Answer_D.Text = " ";
+                        break;
+                }
+            }
+            if (counter == 2) break;
+        }
+
+        _isFiftyFiftyAvailable = false;
+    }
 
     /// <summary>
     /// Обрабатывает выбранный вариант ответа.
@@ -95,6 +133,12 @@ public partial class GameForm : Form
         _counter++;
         _question = Questions.FirstOrDefault();
         if (_question.Level == 2) button_Take_Money.Visible = true;
+        if (_question.Level == 15)
+        {
+            _isFiftyFiftyAvailable = false;
+            _isAudienceAvailable = false;
+            _isCallFriendAvailable = false;
+        }
         _question.Answers = _question.Answers.OrderBy(_ => Random.Shared.Next()).ToList();
         Questions.RemoveAt(0);
         button_Answer_A.BackColor = Color.FromArgb(0, 0, 64);
@@ -137,6 +181,51 @@ public partial class GameForm : Form
             originalBounds.Width = (int)(originalBounds.Width * _scaleX);
             originalBounds.Height = (int)(originalBounds.Height * _scaleY);
             control.Bounds = originalBounds;
+        }
+    }
+    
+    private void MakeHelpButtonsHexagon()
+    {
+        List<Button> buttons = [button_FiftyFifty, button_Audience, button_CallFriend];
+        foreach (Button button in buttons)
+        {
+            Point[] points =
+            {
+                new (button.Width / 4, 0),
+                new (button.Width * 3 / 4, 0),
+                new (button.Width, button.Height / 2),
+                new (button.Width * 3 / 4, button.Height),
+                new (button.Width / 4, button.Height),
+                new (0, button.Height / 2)
+            };
+            GraphicsPath path = new GraphicsPath();
+            path.AddPolygon(points);
+            button.Region = new Region(path);
+        }
+    }
+
+    private void button_Help_Paint(object sender, PaintEventArgs e)
+    {
+        Button button = (Button)sender;
+        e.Graphics.SmoothingMode = SmoothingMode.AntiAlias;
+        Point[] points =
+        [
+            new (button.Width / 4, 1),
+            new (button.Width * 3 / 4, 1),
+            new (button.Width - 1, button.Height / 2),
+            new (button.Width * 3 / 4, button.Height - 1),
+            new (button.Width / 4, button.Height - 1),
+            new (1, button.Height / 2)
+        ];
+        using Pen pen = new Pen(Color.Gold, 4);
+        e.Graphics.DrawPolygon(pen, points);
+        
+        if ((button == button_FiftyFifty && !_isFiftyFiftyAvailable) ||
+            (button == button_Audience && !_isAudienceAvailable)||
+            (button == button_CallFriend && !_isCallFriendAvailable))
+        {
+            using Pen pen2 = new Pen(Color.Gold, 4);
+            e.Graphics.DrawLine(pen, 0, 0, button.Width, button.Height);
         }
     }
 }

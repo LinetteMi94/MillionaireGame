@@ -224,7 +224,7 @@
     "Level": 8,
     "Answers": [
       { "Text": "Гражданская война", "IsCorrect": true },
-      { "Text": "Война за независимость", "IsCorrect": false },
+      { "Text": "Война 1812 года", "IsCorrect": false },
       { "Text": "Семилетняя война", "IsCorrect": false },
       { "Text": "Крымская война", "IsCorrect": false }
     ]
@@ -817,10 +817,10 @@
     "Text": "Кто написал «Алису в Стране чудес»?",
     "Level": 3,
     "Answers": [
-      { "Text": "Кэрролл", "IsCorrect": true },
-      { "Text": "Толкин", "IsCorrect": false },
-      { "Text": "Льюис", "IsCorrect": false },
-      { "Text": "Дефо", "IsCorrect": false }
+      { "Text": "Льюис Кэрролл", "IsCorrect": true },
+      { "Text": "Джон Толкин", "IsCorrect": false },
+      { "Text": "Клайв Льюис", "IsCorrect": false },
+      { "Text": "Даниэль Дефо", "IsCorrect": false }
     ]
   },
   {
@@ -1220,7 +1220,7 @@
       { "Text": "Леонардо Да Винчи", "IsCorrect": true },
       { "Text": "Ван Гог", "IsCorrect": false },
       { "Text": "Пабло Пикассо", "IsCorrect": false },
-      { "Text": "Рембрандт Харменс ван Рейн", "IsCorrect": false }
+      { "Text": "Рембрандт", "IsCorrect": false }
     ]
   },
   {
@@ -1827,10 +1827,10 @@
     "Text": "Как называются пять переплетённых колец на олимпийском флаге?",
     "Level": 2,
     "Answers": [
-      { "Text": "Олимпийские кольца", "IsCorrect": true },
-      { "Text": "Олимпийский знак", "IsCorrect": false },
-      { "Text": "Олимпийская эмблема", "IsCorrect": false },
-      { "Text": "Олимпийский герб", "IsCorrect": false }
+      { "Text": "Олимп. кольца", "IsCorrect": true },
+      { "Text": "Олимп. знак", "IsCorrect": false },
+      { "Text": "Олимп. эмблема", "IsCorrect": false },
+      { "Text": "Олимп. герб", "IsCorrect": false }
     ]
   },
   {
@@ -2118,9 +2118,9 @@
     "Level": 1,
     "Answers": [
       { "Text": "Доктор Хаус", "IsCorrect": true },
-      { "Text": "Шерлок", "IsCorrect": false },
-      { "Text": "Декстер", "IsCorrect": false },
-      { "Text": "Локи", "IsCorrect": false }
+      { "Text": "Анатомия страсти", "IsCorrect": false },
+      { "Text": "Клиника", "IsCorrect": false },
+      { "Text": "Хороший доктор", "IsCorrect": false }
     ]
   },
   {
@@ -2154,7 +2154,7 @@
     ]
   },
   {
-    "Text": "Как зовут брата Шерлока Холмса в сериале «Шерлок»?",
+    "Text": "Как зовут брата Шерлока Холмса?",
     "Level": 5,
     "Answers": [
       { "Text": "Майкрофт", "IsCorrect": true },
@@ -2644,13 +2644,13 @@
     ]
   },
   {
-    "Text": "Как называется вымышленная страна, в которой происходит действие серии игр The Witcher?",
+    "Text": "Как называется столица дренеев в World of Warcraft?",
     "Level": 12,
     "Answers": [
-      { "Text": "Темерия", "IsCorrect": false },
-      { "Text": "Северные королевства", "IsCorrect": true },
-      { "Text": "Редания", "IsCorrect": false },
-      { "Text": "Нильфгаард", "IsCorrect": false }
+      { "Text": "Экзодар", "IsCorrect": true },
+      { "Text": "Шаттрат", "IsCorrect": false },
+      { "Text": "Дарнас", "IsCorrect": false },
+      { "Text": "Луносвет", "IsCorrect": false }
     ]
   },
   {
@@ -3664,13 +3664,13 @@
     ]
   },
   {
-    "Text": "Какая цивилизация создала знаменитые геоглифы в пустыне Наска?",
+    "Text": "Как назывался главный город империи инков?",
     "Level": 7,
     "Answers": [
-      { "Text": "Наска", "IsCorrect": true },
-      { "Text": "Инки", "IsCorrect": false },
-      { "Text": "Мочика", "IsCorrect": false },
-      { "Text": "Ольмеки", "IsCorrect": false }
+      { "Text": "Куско", "IsCorrect": true },
+      { "Text": "Теночтитлан", "IsCorrect": false },
+      { "Text": "Тикаль", "IsCorrect": false },
+      { "Text": "Теотиуакан", "IsCorrect": false }
     ]
   },
   {
@@ -4734,33 +4734,33 @@
     ]
   },
   {
-    "Text": "Как называется метод получения изображения биологических тканей с помощью регистрации испускаемых ими радиоактивных меток?",
+    "Text": "Как называется частица света?",
     "Level": 13,
     "Answers": [
-      { "Text": "Позитронно-эмиссионная томография", "IsCorrect": true },
-      { "Text": "Компьютерная томография", "IsCorrect": false },
-      { "Text": "Магнитно-резонансная томография", "IsCorrect": false },
-      { "Text": "Ультразвуковая томография", "IsCorrect": false }
+      { "Text": "Фотон", "IsCorrect": true },
+      { "Text": "Электрон", "IsCorrect": false },
+      { "Text": "Протон", "IsCorrect": false },
+      { "Text": "Нейтрон", "IsCorrect": false }
     ]
   },
   {
-    "Text": "Как называется теория, объединяющая электромагнитное и слабое взаимодействия в одно электрослабое взаимодействие?",
+    "Text": "Как называется теория, описывающая поведение элементарных частиц?",
     "Level": 13,
     "Answers": [
-      { "Text": "Электрослабая теория", "IsCorrect": true },
-      { "Text": "Квантовая хромодинамика", "IsCorrect": false },
-      { "Text": "Общая теория относительности", "IsCorrect": false },
-      { "Text": "Теория струн", "IsCorrect": false }
+      { "Text": "Квантовая теория", "IsCorrect": true },
+      { "Text": "Теория эфира", "IsCorrect": false },
+      { "Text": "Теория хаоса", "IsCorrect": false },
+      { "Text": "Теория относительности", "IsCorrect": false }
     ]
   },
   {
-    "Text": "Как называется технология, позволяющая получать изображения отдельных атомов поверхности с помощью измерения туннельного тока между остриём зонда и образцом?",
+    "Text": "Как называется явление прохождения частиц сквозь энергетический барьер?",
     "Level": 14,
     "Answers": [
-      { "Text": "Сканирующая туннельная микроскопия", "IsCorrect": true },
-      { "Text": "Атомно-силовая микроскопия", "IsCorrect": false },
-      { "Text": "Электронная микроскопия", "IsCorrect": false },
-      { "Text": "Рентгеновская дифракция", "IsCorrect": false }
+      { "Text": "Туннельный эффект", "IsCorrect": true },
+      { "Text": "Дифракция", "IsCorrect": false },
+      { "Text": "Интерференция", "IsCorrect": false },
+      { "Text": "Поляризация", "IsCorrect": false }
     ]
   },
   {

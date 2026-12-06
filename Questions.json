@@ -5082,5 +5082,1645 @@
       { "Text": "Праздник Опет", "IsCorrect": false },
       { "Text": "Погребение Осириса", "IsCorrect": false }
     ]
+  },
+  {
+    "Text": "Кто сыграл главную роль в фильме «Красотка»?",
+    "Level": 1,
+    "Answers": [
+      { "Text": "Джулия Робертс", "IsCorrect": true },
+      { "Text": "Сандра Буллок", "IsCorrect": false },
+      { "Text": "Мег Райан", "IsCorrect": false },
+      { "Text": "Деми Мур", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут певицу, исполнившую песню «Umbrella»?",
+    "Level": 1,
+    "Answers": [
+      { "Text": "Бейонсе", "IsCorrect": false },
+      { "Text": "Рианна", "IsCorrect": true },
+      { "Text": "Шакира", "IsCorrect": false },
+      { "Text": "Адель", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто сыграл Гарри Поттера в серии фильмов?",
+    "Level": 1,
+    "Answers": [
+      { "Text": "Том Фелтон", "IsCorrect": false },
+      { "Text": "Руперт Гринт", "IsCorrect": false },
+      { "Text": "Дэниел Рэдклифф", "IsCorrect": true },
+      { "Text": "Элайджа Вуд", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется группа, солистом которой был Фредди Меркьюри?",
+    "Level": 2,
+    "Answers": [
+      { "Text": "Queen", "IsCorrect": true },
+      { "Text": "ABBA", "IsCorrect": false },
+      { "Text": "Kiss", "IsCorrect": false },
+      { "Text": "Scorpions", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое настоящее имя певицы Леди Гаги?",
+    "Level": 2,
+    "Answers": [
+      { "Text": "Робин Фенти", "IsCorrect": false },
+      { "Text": "Стефани Джерманотта", "IsCorrect": true },
+      { "Text": "Алиша Мур", "IsCorrect": false },
+      { "Text": "Кэти Хадсон", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто исполнил роль Миранды Пристли в фильме «Дьявол носит Prada»?",
+    "Level": 2,
+    "Answers": [
+      { "Text": "Гленн Клоуз", "IsCorrect": false },
+      { "Text": "Джуди Денч", "IsCorrect": false },
+      { "Text": "Мэрил Стрип", "IsCorrect": true },
+      { "Text": "Хелен Миррен", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называлась группа, в которой начинала карьеру Бейонсе?",
+    "Level": 3,
+    "Answers": [
+      { "Text": "Spice Girls", "IsCorrect": false },
+      { "Text": "Destiny's Child", "IsCorrect": true },
+      { "Text": "TLC", "IsCorrect": false },
+      { "Text": "Sugababes", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто сыграл Сару Коннор в фильмах «Терминатор»?",
+    "Level": 3,
+    "Answers": [
+      { "Text": "Сигурни Уивер", "IsCorrect": false },
+      { "Text": "Линда Хэмилтон", "IsCorrect": true },
+      { "Text": "Джейми Ли Кёртис", "IsCorrect": false },
+      { "Text": "Шэрон Стоун", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Под каким псевдонимом известен Маршалл Брюс Мэтерс?",
+    "Level": 3,
+    "Answers": [
+      { "Text": "50 Cent", "IsCorrect": false },
+      { "Text": "Eminem", "IsCorrect": true },
+      { "Text": "Dr. Dre", "IsCorrect": false },
+      { "Text": "Snoop Dogg", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто сыграл главную роль в фильме «Чёрный лебедь»?",
+    "Level": 4,
+    "Answers": [
+      { "Text": "Мила Кунис", "IsCorrect": false },
+      { "Text": "Натали Портман", "IsCorrect": true },
+      { "Text": "Кирстен Данст", "IsCorrect": false },
+      { "Text": "Энн Хэтэуэй", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как назывался дебютный сольный альбом Джастина Тимберлейка?",
+    "Level": 4,
+    "Answers": [
+      { "Text": "FutureSex/LoveSounds", "IsCorrect": false },
+      { "Text": "Justified", "IsCorrect": true },
+      { "Text": "The 20/20 Experience", "IsCorrect": false },
+      { "Text": "Man of the Woods", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто режиссировал фильм «Криминальное чтиво»?",
+    "Level": 4,
+    "Answers": [
+      { "Text": "Гай Ричи", "IsCorrect": false },
+      { "Text": "Дэвид Финчер", "IsCorrect": false },
+      { "Text": "Квентин Тарантино", "IsCorrect": true },
+      { "Text": "Мартин Скорсезе", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое настоящее имя певицы Pink?",
+    "Level": 5,
+    "Answers": [
+      { "Text": "Алиша Мур", "IsCorrect": true },
+      { "Text": "Рианна Фенти", "IsCorrect": false },
+      { "Text": "Стефани Джерманотта", "IsCorrect": false },
+      { "Text": "Кэти Перри", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто сыграл Ганнибала Лектера в фильме «Молчание ягнят»?",
+    "Level": 5,
+    "Answers": [
+      { "Text": "Гэри Олдмен", "IsCorrect": false },
+      { "Text": "Энтони Хопкинс", "IsCorrect": true },
+      { "Text": "Джек Николсон", "IsCorrect": false },
+      { "Text": "Аль Пачино", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто был вокалистом группы Nirvana?",
+    "Level": 5,
+    "Answers": [
+      { "Text": "Дэйв Грол", "IsCorrect": false },
+      { "Text": "Эдди Веддер", "IsCorrect": false },
+      { "Text": "Курт Кобейн", "IsCorrect": true },
+      { "Text": "Крис Корнелл", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто сыграл главную роль в фильме «Фрида»?",
+    "Level": 6,
+    "Answers": [
+      { "Text": "Пенелопа Крус", "IsCorrect": false },
+      { "Text": "Сальма Хайек", "IsCorrect": true },
+      { "Text": "София Вергара", "IsCorrect": false },
+      { "Text": "Дженнифер Лопес", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какой актёр сыграл Джокера в фильме 2019 года?",
+    "Level": 6,
+    "Answers": [
+      { "Text": "Хоакин Феникс", "IsCorrect": true },
+      { "Text": "Хит Леджер", "IsCorrect": false },
+      { "Text": "Джаред Лето", "IsCorrect": false },
+      { "Text": "Джек Николсон", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какую певицу называют королевой поп-музыки?",
+    "Level": 6,
+    "Answers": [
+      { "Text": "Мадонна", "IsCorrect": true },
+      { "Text": "Шер", "IsCorrect": false },
+      { "Text": "Селин Дион", "IsCorrect": false },
+      { "Text": "Уитни Хьюстон", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто сыграл главную роль в фильме «Амадей»?",
+    "Level": 7,
+    "Answers": [
+      { "Text": "Том Халс", "IsCorrect": true },
+      { "Text": "Джеффри Раш", "IsCorrect": false },
+      { "Text": "Джереми Айронс", "IsCorrect": false },
+      { "Text": "Гэри Олдмен", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто был первым вокалистом группы AC/DC?",
+    "Level": 7,
+    "Answers": [
+      { "Text": "Брайан Джонсон", "IsCorrect": false },
+      { "Text": "Бон Скотт", "IsCorrect": true },
+      { "Text": "Аксель Роуз", "IsCorrect": false },
+      { "Text": "Стив Тайлер", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто создал мультсериал «Симпсоны»?",
+    "Level": 7,
+    "Answers": [
+      { "Text": "Сет Макфарлейн", "IsCorrect": false },
+      { "Text": "Мэтт Грейнинг", "IsCorrect": true },
+      { "Text": "Трей Паркер", "IsCorrect": false },
+      { "Text": "Майк Джадж", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какой актёр сыграл Энди Дюфрейна в фильме «Побег из Шоушенка»?",
+    "Level": 8,
+    "Answers": [
+      { "Text": "Тим Роббинс", "IsCorrect": true },
+      { "Text": "Морган Фримен", "IsCorrect": false },
+      { "Text": "Кевин Костнер", "IsCorrect": false },
+      { "Text": "Том Хэнкс", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какую группу основали братья Ноэл и Лиам Галлахеры?",
+    "Level": 8,
+    "Answers": [
+      { "Text": "Blur", "IsCorrect": false },
+      { "Text": "Oasis", "IsCorrect": true },
+      { "Text": "Radiohead", "IsCorrect": false },
+      { "Text": "Muse", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто сыграл Сальвадора Дали в фильме «Полночь в Париже»?",
+    "Level": 8,
+    "Answers": [
+      { "Text": "Хавьер Бардем", "IsCorrect": false },
+      { "Text": "Адриен Броуди", "IsCorrect": true },
+      { "Text": "Уиллем Дефо", "IsCorrect": false },
+      { "Text": "Бен Кингсли", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто стал первой женщиной, получившей «Оскар» за лучшую режиссуру?",
+    "Level": 9,
+    "Answers": [
+      { "Text": "Джейн Кэмпион", "IsCorrect": false },
+      { "Text": "Кэтрин Бигелоу", "IsCorrect": true },
+      { "Text": "София Коппола", "IsCorrect": false },
+      { "Text": "Грета Гервиг", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто сыграл главную роль в сериале «Безумцы»?",
+    "Level": 9,
+    "Answers": [
+      { "Text": "Джон Хэмм", "IsCorrect": true },
+      { "Text": "Брайан Крэнстон", "IsCorrect": false },
+      { "Text": "Кевин Спейси", "IsCorrect": false },
+      { "Text": "Джон Траволта", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто исполнил роль Фриды Кало в фильме 2002 года?",
+    "Level": 9,
+    "Answers": [
+      { "Text": "Сальма Хайек", "IsCorrect": true },
+      { "Text": "Пенелопа Крус", "IsCorrect": false },
+      { "Text": "Дженнифер Лопес", "IsCorrect": false },
+      { "Text": "София Вергара", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто был вокалистом группы The Smiths?",
+    "Level": 10,
+    "Answers": [
+      { "Text": "Роберт Смит", "IsCorrect": false },
+      { "Text": "Моррисси", "IsCorrect": true },
+      { "Text": "Боно", "IsCorrect": false },
+      { "Text": "Стинг", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какой режиссёр снял фильм «Бойцовский клуб»?",
+    "Level": 10,
+    "Answers": [
+      { "Text": "Кристофер Нолан", "IsCorrect": false },
+      { "Text": "Дэвид Финчер", "IsCorrect": true },
+      { "Text": "Ридли Скотт", "IsCorrect": false },
+      { "Text": "Даррен Аронофски", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто сыграл главную роль в фильме «Мулен Руж!»?",
+    "Level": 10,
+    "Answers": [
+      { "Text": "Юэн Макгрегор", "IsCorrect": true },
+      { "Text": "Хью Джекман", "IsCorrect": false },
+      { "Text": "Джуд Лоу", "IsCorrect": false },
+      { "Text": "Кристиан Бэйл", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какой актёр сыграл главную роль в фильме «Таксист»?",
+    "Level": 11,
+    "Answers": [
+      { "Text": "Аль Пачино", "IsCorrect": false },
+      { "Text": "Роберт Де Ниро", "IsCorrect": true },
+      { "Text": "Джек Николсон", "IsCorrect": false },
+      { "Text": "Дастин Хоффман", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто выпустил альбом «Blackstar» в 2016 году?",
+    "Level": 11,
+    "Answers": [
+      { "Text": "Лу Рид", "IsCorrect": false },
+      { "Text": "Дэвид Боуи", "IsCorrect": true },
+      { "Text": "Принс", "IsCorrect": false },
+      { "Text": "Леонард Коэн", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто сыграл главную роль в фильме «Амели»?",
+    "Level": 11,
+    "Answers": [
+      { "Text": "Одри Тоту", "IsCorrect": true },
+      { "Text": "Марион Котийяр", "IsCorrect": false },
+      { "Text": "Жюльет Бинош", "IsCorrect": false },
+      { "Text": "Ева Грин", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто сыграл главную роль в фильме «С широко закрытыми глазами»?",
+    "Level": 12,
+    "Answers": [
+      { "Text": "Том Круз", "IsCorrect": true },
+      { "Text": "Ричард Гир", "IsCorrect": false },
+      { "Text": "Кевин Костнер", "IsCorrect": false },
+      { "Text": "Брюс Уиллис", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какой музыкант был участником группы The Police?",
+    "Level": 12,
+    "Answers": [
+      { "Text": "Стинг", "IsCorrect": true },
+      { "Text": "Боно", "IsCorrect": false },
+      { "Text": "Моррисси", "IsCorrect": false },
+      { "Text": "Брайан Ферри", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто сыграл главную роль в фильме «Леон»?",
+    "Level": 12,
+    "Answers": [
+      { "Text": "Жан Рено", "IsCorrect": true },
+      { "Text": "Жерар Депардье", "IsCorrect": false },
+      { "Text": "Венсан Кассель", "IsCorrect": false },
+      { "Text": "Ален Делон", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто сыграл главную роль в фильме «Персона» Ингмара Бергмана?",
+    "Level": 13,
+    "Answers": [
+      { "Text": "Лив Ульман", "IsCorrect": true },
+      { "Text": "Ингрид Бергман", "IsCorrect": false },
+      { "Text": "Грета Гарбо", "IsCorrect": false },
+      { "Text": "Анита Экберг", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какой актёр сыграл Макса Рокатански в серии фильмов «Безумный Макс»?",
+    "Level": 13,
+    "Answers": [
+      { "Text": "Мел Гибсон", "IsCorrect": true },
+      { "Text": "Рассел Кроу", "IsCorrect": false },
+      { "Text": "Хью Джекман", "IsCorrect": false },
+      { "Text": "Эрик Бана", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто исполнил роль Салли Боулз в фильме «Кабаре» 1972 года?",
+    "Level": 13,
+    "Answers": [
+      { "Text": "Лайза Миннелли", "IsCorrect": true },
+      { "Text": "Барбра Стрейзанд", "IsCorrect": false },
+      { "Text": "Джули Эндрюс", "IsCorrect": false },
+      { "Text": "Ширли Маклейн", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто стал первой женщиной, получившей «Оскар» за операторскую работу?",
+    "Level": 14,
+    "Answers": [
+      { "Text": "Мэнди Уокер", "IsCorrect": true },
+      { "Text": "Рэйчел Моррисон", "IsCorrect": false },
+      { "Text": "Эллен Кёрас", "IsCorrect": false },
+      { "Text": "Ари Вегнер", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какой актёр озвучил Дарта Вейдера в оригинальной трилогии?",
+    "Level": 14,
+    "Answers": [
+      { "Text": "Джеймс Эрл Джонс", "IsCorrect": true },
+      { "Text": "Марк Хэмилл", "IsCorrect": false },
+      { "Text": "Алек Гиннесс", "IsCorrect": false },
+      { "Text": "Питер Кушинг", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто сыграл главную роль в фильме «Последнее танго в Париже»?",
+    "Level": 14,
+    "Answers": [
+      { "Text": "Марлон Брандо", "IsCorrect": true },
+      { "Text": "Ален Делон", "IsCorrect": false },
+      { "Text": "Жан-Поль Бельмондо", "IsCorrect": false },
+      { "Text": "Джек Николсон", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какой режиссёр снял фильм «Седьмая печать»?",
+    "Level": 15,
+    "Answers": [
+      { "Text": "Ингмар Бергман", "IsCorrect": true },
+      { "Text": "Андрей Тарковский", "IsCorrect": false },
+      { "Text": "Федерико Феллини", "IsCorrect": false },
+      { "Text": "Луис Бунюэль", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто сыграл главную роль в фильме «Сладкая жизнь»?",
+    "Level": 15,
+    "Answers": [
+      { "Text": "Марчелло Мастроянни", "IsCorrect": true },
+      { "Text": "Витторио Гассман", "IsCorrect": false },
+      { "Text": "Ален Делон", "IsCorrect": false },
+      { "Text": "Уго Тоньяцци", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто стал первым исполнителем, получившим посмертный «Оскар» за главную мужскую роль?",
+    "Level": 15,
+    "Answers": [
+      { "Text": "Питер Финч", "IsCorrect": true },
+      { "Text": "Джеймс Дин", "IsCorrect": false },
+      { "Text": "Хит Леджер", "IsCorrect": false },
+      { "Text": "Спенсер Трейси", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как звали крысу-повара из мультфильма «Рататуй»?",
+    "Level": 1,
+    "Answers": [
+      { "Text": "Реми", "IsCorrect": true },
+      { "Text": "Эмиль", "IsCorrect": false },
+      { "Text": "Лингвини", "IsCorrect": false },
+      { "Text": "Гюсто", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут ковбоя из мультфильма «История игрушек»?",
+    "Level": 2,
+    "Answers": [
+      { "Text": "Вуди", "IsCorrect": true },
+      { "Text": "Базз", "IsCorrect": false },
+      { "Text": "Рекс", "IsCorrect": false },
+      { "Text": "Хэмм", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кем работал главный герой фильма «Маска»?",
+    "Level": 2,
+    "Answers": [
+      { "Text": "Банковским служащим", "IsCorrect": true },
+      { "Text": "Полицейским", "IsCorrect": false },
+      { "Text": "Врачом", "IsCorrect": false },
+      { "Text": "Учителем", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут мальчика, который не хотел взрослеть?",
+    "Level": 3,
+    "Answers": [
+      { "Text": "Питер Пэн", "IsCorrect": true },
+      { "Text": "Том Сойер", "IsCorrect": false },
+      { "Text": "Оливер Твист", "IsCorrect": false },
+      { "Text": "Маугли", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как назывался корабль Джека Воробья?",
+    "Level": 4,
+    "Answers": [
+      { "Text": "Чёрная жемчужина", "IsCorrect": true },
+      { "Text": "Летучий голландец", "IsCorrect": false },
+      { "Text": "Месть королевы Анны", "IsCorrect": false },
+      { "Text": "Морской волк", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как звали верного друга Шрека?",
+    "Level": 4,
+    "Answers": [
+      { "Text": "Осёл", "IsCorrect": true },
+      { "Text": "Кот", "IsCorrect": false },
+      { "Text": "Пиноккио", "IsCorrect": false },
+      { "Text": "Пряня", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какую таблетку выбирает Нео в «Матрице»?",
+    "Level": 5,
+    "Answers": [
+      { "Text": "Красную", "IsCorrect": true },
+      { "Text": "Синюю", "IsCorrect": false },
+      { "Text": "Белую", "IsCorrect": false },
+      { "Text": "Чёрную", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут дракона Иккинга в «Как приручить дракона»?",
+    "Level": 5,
+    "Answers": [
+      { "Text": "Беззубик", "IsCorrect": true },
+      { "Text": "Кривоклык", "IsCorrect": false },
+      { "Text": "Громгильда", "IsCorrect": false },
+      { "Text": "Костолом", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое имя использует Брюс Уэйн в образе героя?",
+    "Level": 6,
+    "Answers": [
+      { "Text": "Бэтмен", "IsCorrect": true },
+      { "Text": "Супермен", "IsCorrect": false },
+      { "Text": "Флэш", "IsCorrect": false },
+      { "Text": "Джокер", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кем приходится Фродо Бильбо Бэггинсу?",
+    "Level": 6,
+    "Answers": [
+      { "Text": "Племянником", "IsCorrect": true },
+      { "Text": "Братом", "IsCorrect": false },
+      { "Text": "Дядей", "IsCorrect": false },
+      { "Text": "Сыном", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется школа магии Тани Гроттер?",
+    "Level": 6,
+    "Answers": [
+      { "Text": "Тибидохс", "IsCorrect": true },
+      { "Text": "Дурмстранг", "IsCorrect": false },
+      { "Text": "Шармбатон", "IsCorrect": false },
+      { "Text": "Хогвартс", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут дочь Налы и Симбы?",
+    "Level": 7,
+    "Answers": [
+      { "Text": "Кьяра", "IsCorrect": true },
+      { "Text": "Шензи", "IsCorrect": false },
+      { "Text": "Сараби", "IsCorrect": false },
+      { "Text": "Мара", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какой артефакт уничтожает Голлум в конце «Властелина колец»?",
+    "Level": 7,
+    "Answers": [
+      { "Text": "Кольцо", "IsCorrect": true },
+      { "Text": "Меч", "IsCorrect": false },
+      { "Text": "Палантир", "IsCorrect": false },
+      { "Text": "Корону", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут сестру Тора?",
+    "Level": 7,
+    "Answers": [
+      { "Text": "Хела", "IsCorrect": true },
+      { "Text": "Фригга", "IsCorrect": false },
+      { "Text": "Сиф", "IsCorrect": false },
+      { "Text": "Валькирия", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут главного злодея «Звёздных войн», отца Люка?",
+    "Level": 8,
+    "Answers": [
+      { "Text": "Дарт Вейдер", "IsCorrect": true },
+      { "Text": "Палпатин", "IsCorrect": false },
+      { "Text": "Дарт Мол", "IsCorrect": false },
+      { "Text": "Граф Дуку", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется родная планета Супермена?",
+    "Level": 8,
+    "Answers": [
+      { "Text": "Криптон", "IsCorrect": true },
+      { "Text": "Татуин", "IsCorrect": false },
+      { "Text": "Асгард", "IsCorrect": false },
+      { "Text": "Земля", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут возлюбленную Шерлока Холмса в фильме «Шерлок Холмс» Гая Ричи?",
+    "Level": 8,
+    "Answers": [
+      { "Text": "Ирен Адлер", "IsCorrect": true },
+      { "Text": "Мэри Морстен", "IsCorrect": false },
+      { "Text": "Молли Хупер", "IsCorrect": false },
+      { "Text": "Энола Холмс", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут дочь Вито Корлеоне?",
+    "Level": 9,
+    "Answers": [
+      { "Text": "Конни", "IsCorrect": true },
+      { "Text": "Кей", "IsCorrect": false },
+      { "Text": "Аполлония", "IsCorrect": false },
+      { "Text": "Люсия", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут сына Тони Старка?",
+    "Level": 10,
+    "Answers": [
+      { "Text": "Морган", "IsCorrect": true },
+      { "Text": "Питер", "IsCorrect": false },
+      { "Text": "Ник", "IsCorrect": false },
+      { "Text": "Харли", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут сына Тони Старка?",
+    "Level": 10,
+    "Answers": [
+      { "Text": "Морган", "IsCorrect": true },
+      { "Text": "Питер", "IsCorrect": false },
+      { "Text": "Ник", "IsCorrect": false },
+      { "Text": "Харли", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут главного героя фильма «Гладиатор»?",
+    "Level": 10,
+    "Answers": [
+      { "Text": "Максимус", "IsCorrect": true },
+      { "Text": "Коммод", "IsCorrect": false },
+      { "Text": "Проксимо", "IsCorrect": false },
+      { "Text": "Маркус", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут главного героя фильма «Бойцовский клуб»?",
+    "Level": 11,
+    "Answers": [
+      { "Text": "Безымянный рассказчик", "IsCorrect": true },
+      { "Text": "Тайлер Дёрден", "IsCorrect": false },
+      { "Text": "Роберт Полсон", "IsCorrect": false },
+      { "Text": "Марла Сингер", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какую профессию имеет главный герой фильма «Леон»?",
+    "Level": 11,
+    "Answers": [
+      { "Text": "Наёмный убийца", "IsCorrect": true },
+      { "Text": "Детектив", "IsCorrect": false },
+      { "Text": "Адвокат", "IsCorrect": false },
+      { "Text": "Полицейский", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется отель, в котором происходит действие фильма «Сияние»?",
+    "Level": 11,
+    "Answers": [
+      { "Text": "Оверлук", "IsCorrect": true },
+      { "Text": "Бейтс", "IsCorrect": false },
+      { "Text": "Белладжио", "IsCorrect": false },
+      { "Text": "Монте-Кристо", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут женщину, которую ищет Леон?",
+    "Level": 12,
+    "Answers": [
+      { "Text": "Матильда", "IsCorrect": true },
+      { "Text": "Натали", "IsCorrect": false },
+      { "Text": "Мария", "IsCorrect": false },
+      { "Text": "Анна", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут главного героя фильма «Побег из Шоушенка»?",
+    "Level": 12,
+    "Answers": [
+      { "Text": "Энди Дюфрейн", "IsCorrect": true },
+      { "Text": "Ред", "IsCorrect": false },
+      { "Text": "Байрон Хэдли", "IsCorrect": false },
+      { "Text": "Сэм Нортон", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какую тайну скрывает герой фильма «Шестое чувство»?",
+    "Level": 12,
+    "Answers": [
+      { "Text": "Он мёртв", "IsCorrect": true },
+      { "Text": "Он призрак", "IsCorrect": false },
+      { "Text": "Он убийца", "IsCorrect": false },
+      { "Text": "Он потерял память", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какую тайну скрывает герой фильма «Шестое чувство»?",
+    "Level": 12,
+    "Answers": [
+      { "Text": "Он мёртв", "IsCorrect": true },
+      { "Text": "Он призрак", "IsCorrect": false },
+      { "Text": "Он убийца", "IsCorrect": false },
+      { "Text": "Он потерял память", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут искусственный интеллект из фильма «Она»?",
+    "Level": 13,
+    "Answers": [
+      { "Text": "Саманта", "IsCorrect": true },
+      { "Text": "Ава", "IsCorrect": false },
+      { "Text": "Джой", "IsCorrect": false },
+      { "Text": "Кортана", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кем оказывается загадочный Кайзер Созе в фильме «Подозрительные лица»?",
+    "Level": 13,
+    "Answers": [
+      { "Text": "Вербал Кинт", "IsCorrect": true },
+      { "Text": "Дин Китон", "IsCorrect": false },
+      { "Text": "Фред Фенстер", "IsCorrect": false },
+      { "Text": "Тодд Хокни", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут загадочного ребёнка из фильма «Догвилль»?",
+    "Level": 14,
+    "Answers": [
+      { "Text": "Грейс", "IsCorrect": true },
+      { "Text": "Аманда", "IsCorrect": false },
+      { "Text": "Элизабет", "IsCorrect": false },
+      { "Text": "Маргарет", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какую личность скрывает герой фильма «Американский психопат»?",
+    "Level": 14,
+    "Answers": [
+      { "Text": "Патрик Бейтман", "IsCorrect": true },
+      { "Text": "Пол Аллен", "IsCorrect": false },
+      { "Text": "Тимоти Брайс", "IsCorrect": false },
+      { "Text": "Луис Каррутерс", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут главную героиню фильма «Малхолланд Драйв»?",
+    "Level": 14,
+    "Answers": [
+      { "Text": "Бетти Элмс", "IsCorrect": true },
+      { "Text": "Рита Хейворт", "IsCorrect": false },
+      { "Text": "Камилла Роудс", "IsCorrect": false },
+      { "Text": "Диана Селвин", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут главную героиню фильма «Персона»?",
+    "Level": 15,
+    "Answers": [
+      { "Text": "Элизабет Фоглер", "IsCorrect": true },
+      { "Text": "Альма", "IsCorrect": false },
+      { "Text": "Лив", "IsCorrect": false },
+      { "Text": "Карин", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется город, в котором разворачивается действие фильма «Сталкер»?",
+    "Level": 15,
+    "Answers": [
+      { "Text": "Город", "IsCorrect": true },
+      { "Text": "Москва", "IsCorrect": false },
+      { "Text": "Ленинград", "IsCorrect": false },
+      { "Text": "Киев", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут девочку, которую ищет герой фильма «Солярис»?",
+    "Level": 15,
+    "Answers": [
+      { "Text": "Хари", "IsCorrect": true },
+      { "Text": "Мария", "IsCorrect": false },
+      { "Text": "Анна", "IsCorrect": false },
+      { "Text": "Снаут", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как звали маму Бэмби?",
+    "Level": 1,
+    "Answers": [
+      { "Text": "Мама", "IsCorrect": true },
+      { "Text": "Фалина", "IsCorrect": false },
+      { "Text": "Эна", "IsCorrect": false },
+      { "Text": "Миссис Зайка", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как звали тигра из мультфильма «Аладдин»?",
+    "Level": 2,
+    "Answers": [
+      { "Text": "Раджа", "IsCorrect": true },
+      { "Text": "Абу", "IsCorrect": false },
+      { "Text": "Яго", "IsCorrect": false },
+      { "Text": "Зу", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как звали дракона из мультфильма «Мулан»?",
+    "Level": 3,
+    "Answers": [
+      { "Text": "Мушу", "IsCorrect": true },
+      { "Text": "Шань-Ю", "IsCorrect": false },
+      { "Text": "Кри-Ки", "IsCorrect": false },
+      { "Text": "Ли Шанг", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как звали отца Белль в «Красавице и чудовище»?",
+    "Level": 3,
+    "Answers": [
+      { "Text": "Морис", "IsCorrect": true },
+      { "Text": "Филипп", "IsCorrect": false },
+      { "Text": "Гастон", "IsCorrect": false },
+      { "Text": "Люмьер", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как звали отца Индианы Джонса?",
+    "Level": 4,
+    "Answers": [
+      { "Text": "Генри Джонс", "IsCorrect": true },
+      { "Text": "Маркус Броуди", "IsCorrect": false },
+      { "Text": "Саллах", "IsCorrect": false },
+      { "Text": "Рене Беллок", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое животное изображено на гербе факультета Пуффендуй?",
+    "Level": 5,
+    "Answers": [
+      { "Text": "Барсук", "IsCorrect": true },
+      { "Text": "Лев", "IsCorrect": false },
+      { "Text": "Орёл", "IsCorrect": false },
+      { "Text": "Змея", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какую профессию выбрал для себя Вито Корлеоне до того, как стал главой мафии?",
+    "Level": 9,
+    "Answers": [
+      { "Text": "Продавец", "IsCorrect": true },
+      { "Text": "Адвокат", "IsCorrect": false },
+      { "Text": "Полицейский", "IsCorrect": false },
+      { "Text": "Врач", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое имя принимает главный герой фильма «Остров проклятых»?",
+    "Level": 9,
+    "Answers": [
+      { "Text": "Эндрю Лэддис", "IsCorrect": true },
+      { "Text": "Эдвард Дэниелс", "IsCorrect": false },
+      { "Text": "Чак Оул", "IsCorrect": false },
+      { "Text": "Джордж Нойс", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут мышонка из мультфильмов Disney?",
+    "Level": 1,
+    "Answers": [
+      { "Text": "Микки", "IsCorrect": true },
+      { "Text": "Дональд", "IsCorrect": false },
+      { "Text": "Гуфи", "IsCorrect": false },
+      { "Text": "Плуто", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут поросёнка из мультфильма «Винни-Пух»?",
+    "Level": 1,
+    "Answers": [
+      { "Text": "Пятачок", "IsCorrect": true },
+      { "Text": "Кролик", "IsCorrect": false },
+      { "Text": "Тигра", "IsCorrect": false },
+      { "Text": "Иа", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут друга Маугли, медведя?",
+    "Level": 2,
+    "Answers": [
+      { "Text": "Балу", "IsCorrect": true },
+      { "Text": "Багира", "IsCorrect": false },
+      { "Text": "Акела", "IsCorrect": false },
+      { "Text": "Шерхан", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кем была Дори в мультфильме «В поисках Немо»?",
+    "Level": 2,
+    "Answers": [
+      { "Text": "Рыбой-хирургом", "IsCorrect": true },
+      { "Text": "Акулой", "IsCorrect": false },
+      { "Text": "Медузой", "IsCorrect": false },
+      { "Text": "Морской черепахой", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут злодейку из «101 далматинца»?",
+    "Level": 3,
+    "Answers": [
+      { "Text": "Круэлла", "IsCorrect": true },
+      { "Text": "Урсула", "IsCorrect": false },
+      { "Text": "Малефисента", "IsCorrect": false },
+      { "Text": "Изма", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут девочку из мультфильма «Корпорация монстров»?",
+    "Level": 3,
+    "Answers": [
+      { "Text": "Бу", "IsCorrect": true },
+      { "Text": "Салли", "IsCorrect": false },
+      { "Text": "Селия", "IsCorrect": false },
+      { "Text": "Роз", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут злодея из «Русалочки», который заключает сделки?",
+    "Level": 4,
+    "Answers": [
+      { "Text": "Урсула", "IsCorrect": true },
+      { "Text": "Тритон", "IsCorrect": false },
+      { "Text": "Скаттл", "IsCorrect": false },
+      { "Text": "Себастьян", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут наставника По в «Кунг-фу Панде»?",
+    "Level": 4,
+    "Answers": [
+      { "Text": "Шифу", "IsCorrect": true },
+      { "Text": "Тай Лунг", "IsCorrect": false },
+      { "Text": "Угвей", "IsCorrect": false },
+      { "Text": "Ли", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут злодея из «Атлантиды: Затерянный мир»?",
+    "Level": 5,
+    "Answers": [
+      { "Text": "Рурк", "IsCorrect": true },
+      { "Text": "Мило", "IsCorrect": false },
+      { "Text": "Винни", "IsCorrect": false },
+      { "Text": "Престон", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут брата Мигеля в мультфильме «Тайна Коко»?",
+    "Level": 5,
+    "Answers": [
+      { "Text": "Нет брата", "IsCorrect": true },
+      { "Text": "Эктор", "IsCorrect": false },
+      { "Text": "Эрнесто", "IsCorrect": false },
+      { "Text": "Хулио", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему Грю решил похитить Луну?",
+    "Level": 6,
+    "Answers": [
+      { "Text": "Чтобы прославиться", "IsCorrect": true },
+      { "Text": "Чтобы продать её", "IsCorrect": false },
+      { "Text": "Чтобы спасти мир", "IsCorrect": false },
+      { "Text": "Чтобы отомстить", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут ведьму из «Ходячего замка»?",
+    "Level": 6,
+    "Answers": [
+      { "Text": "Ведьма Пустоши", "IsCorrect": true },
+      { "Text": "Йеннифэр", "IsCorrect": false },
+      { "Text": "Мадам Мим", "IsCorrect": false },
+      { "Text": "Баба-яга", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут наставника Аанга в мультсериале «Аватар: Легенда об Аанге»?",
+    "Level": 7,
+    "Answers": [
+      { "Text": "Монах Гьяцо", "IsCorrect": true },
+      { "Text": "Айро", "IsCorrect": false },
+      { "Text": "Пакку", "IsCorrect": false },
+      { "Text": "Буми", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кем оказывается отец Тарзана?",
+    "Level": 7,
+    "Answers": [
+      { "Text": "Лорд Грейсток", "IsCorrect": true },
+      { "Text": "Охотник", "IsCorrect": false },
+      { "Text": "Капитан корабля", "IsCorrect": false },
+      { "Text": "Учёный", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут настоящего злодея мультфильма «Рапунцель: Запутанная история»?",
+    "Level": 8,
+    "Answers": [
+      { "Text": "Матушка Готель", "IsCorrect": true },
+      { "Text": "Кассандра", "IsCorrect": false },
+      { "Text": "Вариан", "IsCorrect": false },
+      { "Text": "Леди Тремейн", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какую способность получает Мерида в мультфильме «Храбрая сердцем»?",
+    "Level": 8,
+    "Answers": [
+      { "Text": "Не получает", "IsCorrect": true },
+      { "Text": "Летать", "IsCorrect": false },
+      { "Text": "Читать мысли", "IsCorrect": false },
+      { "Text": "Управлять огнём", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как Кузко называет Пачу после их знакомства?",
+    "Level": 9,
+    "Answers": [
+      { "Text": "Деревенщина", "IsCorrect": true },
+      { "Text": "Дружище", "IsCorrect": false },
+      { "Text": "Предатель", "IsCorrect": false },
+      { "Text": "Советник", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут главного антагониста мультфильма «Принц Египта»?",
+    "Level": 9,
+    "Answers": [
+      { "Text": "Рамзес", "IsCorrect": true },
+      { "Text": "Моисей", "IsCorrect": false },
+      { "Text": "Аарон", "IsCorrect": false },
+      { "Text": "Сети", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут брата Хиро из «Города героев»?",
+    "Level": 10,
+    "Answers": [
+      { "Text": "Тадаши", "IsCorrect": true },
+      { "Text": "Фред", "IsCorrect": false },
+      { "Text": "Го Го", "IsCorrect": false },
+      { "Text": "Васаби", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кем на самом деле является главный герой мультфильма «Планета сокровищ»?",
+    "Level": 10,
+    "Answers": [
+      { "Text": "Джим Хокинс", "IsCorrect": true },
+      { "Text": "Джон Сильвер", "IsCorrect": false },
+      { "Text": "Билли Бонс", "IsCorrect": false },
+      { "Text": "Доктор Доплер", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут мальчика, которого Мерлин обучает магии в «Мече в камне»?",
+    "Level": 11,
+    "Answers": [
+      { "Text": "Артур", "IsCorrect": true },
+      { "Text": "Ланселот", "IsCorrect": false },
+      { "Text": "Робин", "IsCorrect": false },
+      { "Text": "Гавейн", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какую тайну узнаёт Мигель в конце мультфильма «Тайна Коко»?",
+    "Level": 11,
+    "Answers": [
+      { "Text": "Эктор его прадед", "IsCorrect": true },
+      { "Text": "Де ла Крус его дед", "IsCorrect": false },
+      { "Text": "Имельда жива", "IsCorrect": false },
+      { "Text": "Он потомок художников", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется гоночная игра, в которой участвует Ванилопа?",
+    "Level": 12,
+    "Answers": [
+      { "Text": "Сладкий форсаж", "IsCorrect": true },
+      { "Text": "Турбо-трасса", "IsCorrect": false },
+      { "Text": "Конфетный мир", "IsCorrect": false },
+      { "Text": "Гонка мечты", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кем оказывается Бруно в мультфильме «Энканто» для Мирабель?",
+    "Level": 12,
+    "Answers": [
+      { "Text": "Её дядей", "IsCorrect": true },
+      { "Text": "Её двоюродным братом", "IsCorrect": false },
+      { "Text": "Её дедушкой", "IsCorrect": false },
+      { "Text": "Её крёстным отцом", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "В кого Юбаба превращает родителей Тихиро?",
+    "Level": 13,
+    "Answers": [
+      { "Text": "В свиней", "IsCorrect": true },
+      { "Text": "В лягушек", "IsCorrect": false },
+      { "Text": "В собак", "IsCorrect": false },
+      { "Text": "В мышей", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кем приходится Эрик Фантому в мультфильме «Призрак оперы»?",
+    "Level": 13,
+    "Answers": [
+      { "Text": "Он и есть Призрак", "IsCorrect": true },
+      { "Text": "Его братом", "IsCorrect": false },
+      { "Text": "Его учителем", "IsCorrect": false },
+      { "Text": "Его соперником за маску", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто помогает Софи снять проклятие в «Ходячем замке»?",
+    "Level": 14,
+    "Answers": [
+      { "Text": "Кальцифер", "IsCorrect": true },
+      { "Text": "Пугало", "IsCorrect": false },
+      { "Text": "Маркет", "IsCorrect": false },
+      { "Text": "Хаул", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кем оказывается Параскева в мультфильме «Три богатыря и Шамаханская царица»?",
+    "Level": 14,
+    "Answers": [
+      { "Text": "Царицей", "IsCorrect": true },
+      { "Text": "Колдуньей", "IsCorrect": false },
+      { "Text": "Княгиней", "IsCorrect": false },
+      { "Text": "Русалкой", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кем на самом деле является Лука в одноимённом мультфильме?",
+    "Level": 15,
+    "Answers": [
+      { "Text": "Морским чудовищем", "IsCorrect": true },
+      { "Text": "Русалкой", "IsCorrect": false },
+      { "Text": "Морским духом", "IsCorrect": false },
+      { "Text": "Осьминогом", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто стоит за заговором против хищников в «Зверополисе»?",
+    "Level": 15,
+    "Answers": [
+      { "Text": "Беллвезер", "IsCorrect": true },
+      { "Text": "Мистер Биг", "IsCorrect": false },
+      { "Text": "Бого", "IsCorrect": false },
+      { "Text": "Когтяузер", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какую фразу часто произносит Джоуи в сериале «Друзья»?",
+    "Level": 1,
+    "Answers": [
+      { "Text": "Как поживаешь?", "IsCorrect": true },
+      { "Text": "Мы на перерыве!", "IsCorrect": false },
+      { "Text": "О боже мой!", "IsCorrect": false },
+      { "Text": "Это судьба!", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто исчезает в начале сериала «Очень странные дела»?",
+    "Level": 1,
+    "Answers": [
+      { "Text": "Уилл Байерс", "IsCorrect": true },
+      { "Text": "Майк Уилер", "IsCorrect": false },
+      { "Text": "Дастин Хендерсон", "IsCorrect": false },
+      { "Text": "Лукас Синклер", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут главного героя бразильского сериала «Клон»?",
+    "Level": 1,
+    "Answers": [
+      { "Text": "Лукас", "IsCorrect": true },
+      { "Text": "Саид", "IsCorrect": false },
+      { "Text": "Мел", "IsCorrect": false },
+      { "Text": "Зейн", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "В какой компании работает Майкл Скотт в сериале «Офис»?",
+    "Level": 2,
+    "Answers": [
+      { "Text": "Dunder Mifflin", "IsCorrect": true },
+      { "Text": "Initech", "IsCorrect": false },
+      { "Text": "Wernham Hogg", "IsCorrect": false },
+      { "Text": "Staples", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое лекарство регулярно принимает доктор Хаус?",
+    "Level": 2,
+    "Answers": [
+      { "Text": "Викодин", "IsCorrect": true },
+      { "Text": "Морфин", "IsCorrect": false },
+      { "Text": "Аспирин", "IsCorrect": false },
+      { "Text": "Кодеин", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кого защищает Мандалорец в одноимённом сериале?",
+    "Level": 2,
+    "Answers": [
+      { "Text": "Грогу", "IsCorrect": true },
+      { "Text": "Бо-Катан", "IsCorrect": false },
+      { "Text": "Кара Дюн", "IsCorrect": false },
+      { "Text": "Грифа Каргу", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто воспитывал Джона Сноу в Винтерфелле?",
+    "Level": 3,
+    "Answers": [
+      { "Text": "Эддард Старк", "IsCorrect": true },
+      { "Text": "Роберт Баратеон", "IsCorrect": false },
+      { "Text": "Тайвин Ланнистер", "IsCorrect": false },
+      { "Text": "Джорах Мормонт", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется машина времени Доктора?",
+    "Level": 3,
+    "Answers": [
+      { "Text": "ТАРДИС", "IsCorrect": true },
+      { "Text": "Делориан", "IsCorrect": false },
+      { "Text": "Энтерпрайз", "IsCorrect": false },
+      { "Text": "Галилео", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "По какому адресу живёт Шерлок Холмс?",
+    "Level": 3,
+    "Answers": [
+      { "Text": "Бейкер-стрит, 221Б", "IsCorrect": true },
+      { "Text": "Флит-стрит, 13", "IsCorrect": false },
+      { "Text": "Оксфорд-стрит, 10", "IsCorrect": false },
+      { "Text": "Пикадилли, 221", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кем был Джесси Пинкман для Уолтера Уайта?",
+    "Level": 4,
+    "Answers": [
+      { "Text": "Бывшим учеником", "IsCorrect": true },
+      { "Text": "Родным братом", "IsCorrect": false },
+      { "Text": "Соседом", "IsCorrect": false },
+      { "Text": "Коллегой по лаборатории", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какой номер получает Сон Ги Хун в «Игре в кальмара»?",
+    "Level": 4,
+    "Answers": [
+      { "Text": "456", "IsCorrect": true },
+      { "Text": "001", "IsCorrect": false },
+      { "Text": "218", "IsCorrect": false },
+      { "Text": "067", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "К кому Тони Сопрано ходит на психотерапию?",
+    "Level": 4,
+    "Answers": [
+      { "Text": "К доктору Мелфи", "IsCorrect": true },
+      { "Text": "К доктору Кузано", "IsCorrect": false },
+      { "Text": "К доктору Куперу", "IsCorrect": false },
+      { "Text": "К доктору Крамеру", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут ангела, владеющего книжным магазином в «Благих знамениях»?",
+    "Level": 5,
+    "Answers": [
+      { "Text": "Азирафаэль", "IsCorrect": true },
+      { "Text": "Гавриил", "IsCorrect": false },
+      { "Text": "Вельзевул", "IsCorrect": false },
+      { "Text": "Метатрон", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кого Джоэл должен сопроводить через США в сериале «Одни из нас»?",
+    "Level": 5,
+    "Answers": [
+      { "Text": "Элли", "IsCorrect": true },
+      { "Text": "Тесс", "IsCorrect": false },
+      { "Text": "Марлин", "IsCorrect": false },
+      { "Text": "Райли", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какую фразу Барни часто произносит в «Как я встретил вашу маму»?",
+    "Level": 5,
+    "Answers": [
+      { "Text": "Надевай костюм!", "IsCorrect": true },
+      { "Text": "Легендарно!", "IsCorrect": false },
+      { "Text": "Время приключений!", "IsCorrect": false },
+      { "Text": "Держись крепче!", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "В какой квартире живёт Пенни в «Теории большого взрыва»?",
+    "Level": 6,
+    "Answers": [
+      { "Text": "Напротив Шелдона", "IsCorrect": true },
+      { "Text": "Над Раджем", "IsCorrect": false },
+      { "Text": "Рядом с Говардом", "IsCorrect": false },
+      { "Text": "Вместе с Леонардом", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто усыновил детей, ставших Академией Амбрелла?",
+    "Level": 6,
+    "Answers": [
+      { "Text": "Реджинальд Харгривз", "IsCorrect": true },
+      { "Text": "Рэймонд Честнат", "IsCorrect": false },
+      { "Text": "Грейс Харгривз", "IsCorrect": false },
+      { "Text": "Пого", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут сестру Вай в сериале «Аркейн»?",
+    "Level": 6,
+    "Answers": [
+      { "Text": "Паудер", "IsCorrect": true },
+      { "Text": "Кейтлин", "IsCorrect": false },
+      { "Text": "Мэл", "IsCorrect": false },
+      { "Text": "Севика", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется организация, которая следит за временными линиями в «Локи»?",
+    "Level": 7,
+    "Answers": [
+      { "Text": "УВИ", "IsCorrect": true },
+      { "Text": "Щ.И.Т.", "IsCorrect": false },
+      { "Text": "ГИДРА", "IsCorrect": false },
+      { "Text": "СОР", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут мальчика, исчезновение которого запускает события сериала «Тьма»?",
+    "Level": 7,
+    "Answers": [
+      { "Text": "Миккель", "IsCorrect": true },
+      { "Text": "Бартож", "IsCorrect": false },
+      { "Text": "Эгон", "IsCorrect": false },
+      { "Text": "Хельге", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто становится королевой Великобритании в начале сериала «Корона»?",
+    "Level": 7,
+    "Answers": [
+      { "Text": "Елизавета II", "IsCorrect": true },
+      { "Text": "Маргарет", "IsCorrect": false },
+      { "Text": "Виктория", "IsCorrect": false },
+      { "Text": "Анна", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "В каком городе действует банда Шелби в «Острых козырьках»?",
+    "Level": 8,
+    "Answers": [
+      { "Text": "Бирмингем", "IsCorrect": true },
+      { "Text": "Лондон", "IsCorrect": false },
+      { "Text": "Ливерпуль", "IsCorrect": false },
+      { "Text": "Манчестер", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется команда супергероев, в которую входит Хоумлендер?",
+    "Level": 8,
+    "Answers": [
+      { "Text": "Семёрка", "IsCorrect": true },
+      { "Text": "Пятёрка", "IsCorrect": false },
+      { "Text": "Лига", "IsCorrect": false },
+      { "Text": "Стражи", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кого король Визерис объявляет своей наследницей в «Доме дракона»?",
+    "Level": 8,
+    "Answers": [
+      { "Text": "Рейниру", "IsCorrect": true },
+      { "Text": "Алисенту", "IsCorrect": false },
+      { "Text": "Рейнис", "IsCorrect": false },
+      { "Text": "Мисарию", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется корабль Джеймса Холдена в сериале «Пространство»?",
+    "Level": 9,
+    "Answers": [
+      { "Text": "Росинант", "IsCorrect": true },
+      { "Text": "Нормандия", "IsCorrect": false },
+      { "Text": "Бегемот", "IsCorrect": false },
+      { "Text": "Наутилус", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто убил Лору Палмер в «Твин Пикс»?",
+    "Level": 9,
+    "Answers": [
+      { "Text": "Лиланд Палмер", "IsCorrect": true },
+      { "Text": "Бобби Бриггс", "IsCorrect": false },
+      { "Text": "Бен Хорн", "IsCorrect": false },
+      { "Text": "Джеймс Хёрли", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Что обнаруживают выжившие после авиакатастрофы на острове в «Остаться в живых»?",
+    "Level": 9,
+    "Answers": [
+      { "Text": "Подземный бункер", "IsCorrect": true },
+      { "Text": "Военную базу", "IsCorrect": false },
+      { "Text": "Заброшенный город", "IsCorrect": false },
+      { "Text": "Пиратский корабль", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое настоящее имя у Сола Гудмана?",
+    "Level": 10,
+    "Answers": [
+      { "Text": "Джимми Макгилл", "IsCorrect": true },
+      { "Text": "Чак Макгилл", "IsCorrect": false },
+      { "Text": "Говард Хэмлин", "IsCorrect": false },
+      { "Text": "Майк Эрмантраут", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Что происходит с памятью сотрудников в сериале «Разделение»?",
+    "Level": 10,
+    "Answers": [
+      { "Text": "Она разделяется", "IsCorrect": true },
+      { "Text": "Она стирается ежедневно", "IsCorrect": false },
+      { "Text": "Она переносится в компьютер", "IsCorrect": false },
+      { "Text": "Она принадлежит коллегам", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто манипулирует Лестером Найгаардом в первом сезоне «Фарго»?",
+    "Level": 10,
+    "Answers": [
+      { "Text": "Лорн Малво", "IsCorrect": true },
+      { "Text": "Гас Гримли", "IsCorrect": false },
+      { "Text": "Молли Солверсон", "IsCorrect": false },
+      { "Text": "Билл Освальт", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут искусственный интеллект, помогающий героям в «В лучшем мире»?",
+    "Level": 11,
+    "Answers": [
+      { "Text": "Джанет", "IsCorrect": true },
+      { "Text": "Элеонора", "IsCorrect": false },
+      { "Text": "Майкл", "IsCorrect": false },
+      { "Text": "Тахани", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "В какой компании работает Эллиот в сериале «Мистер Робот»?",
+    "Level": 11,
+    "Answers": [
+      { "Text": "Allsafe", "IsCorrect": true },
+      { "Text": "E Corp", "IsCorrect": false },
+      { "Text": "Dark Army", "IsCorrect": false },
+      { "Text": "F Society", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто такие сайлоны в «Звёздном крейсере „Галактика“»?",
+    "Level": 11,
+    "Answers": [
+      { "Text": "Искусственные существа", "IsCorrect": true },
+      { "Text": "Беженцы с Земли", "IsCorrect": false },
+      { "Text": "Инопланетные паразиты", "IsCorrect": false },
+      { "Text": "Повстанцы-люди", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какую профессию выбирает Джессика Джонс после завершения карьеры супергероини?",
+    "Level": 12,
+    "Answers": [
+      { "Text": "Частный детектив", "IsCorrect": true },
+      { "Text": "Адвокат", "IsCorrect": false },
+      { "Text": "Журналист", "IsCorrect": false },
+      { "Text": "Полицейский", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как зовут повелителя Снов в сериале «Песочный человек»?",
+    "Level": 12,
+    "Answers": [
+      { "Text": "Морфей", "IsCorrect": true },
+      { "Text": "Люцифер", "IsCorrect": false },
+      { "Text": "Коринфянин", "IsCorrect": false },
+      { "Text": "Один", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое заведение возвращается под управление Карми в сериале «Медведь»?",
+    "Level": 12,
+    "Answers": [
+      { "Text": "Семейная закусочная", "IsCorrect": true },
+      { "Text": "Отель", "IsCorrect": false },
+      { "Text": "Пекарня", "IsCorrect": false },
+      { "Text": "Бар", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто такая Долорес в сериале «Мир Дикого Запада»?",
+    "Level": 13,
+    "Answers": [
+      { "Text": "Андроид", "IsCorrect": true },
+      { "Text": "Учёный", "IsCorrect": false },
+      { "Text": "Туристка", "IsCorrect": false },
+      { "Text": "Охранница", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое имя использует Джун в доме командира Уотерфорда в «Рассказе служанки»?",
+    "Level": 13,
+    "Answers": [
+      { "Text": "Фредова", "IsCorrect": true },
+      { "Text": "Джезебел", "IsCorrect": false },
+      { "Text": "Офглен", "IsCorrect": false },
+      { "Text": "Офваррен", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Что обнаруживает Сара Мэннинг в сериале «Тёмное дитя»?",
+    "Level": 13,
+    "Answers": [
+      { "Text": "Своих клонов", "IsCorrect": true },
+      { "Text": "Свою сестру-близнеца", "IsCorrect": false },
+      { "Text": "Подземную лабораторию", "IsCorrect": false },
+      { "Text": "Параллельный мир", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Что объединяет большинство историй в сериале «Чёрное зеркало»?",
+    "Level": 14,
+    "Answers": [
+      { "Text": "Влияние технологий", "IsCorrect": true },
+      { "Text": "Путешествия во времени", "IsCorrect": false },
+      { "Text": "Жизнь после смерти", "IsCorrect": false },
+      { "Text": "Инопланетное вторжение", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "В каком городе произошла ядерная авария в сериале «Чернобыль»?",
+    "Level": 14,
+    "Answers": [
+      { "Text": "Припять", "IsCorrect": true },
+      { "Text": "Минск", "IsCorrect": false },
+      { "Text": "Киев", "IsCorrect": false },
+      { "Text": "Чернигов", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое событие становится основой сюжета «Оставленных»?",
+    "Level": 14,
+    "Answers": [
+      { "Text": "Исчезновение людей", "IsCorrect": true },
+      { "Text": "Глобальная эпидемия", "IsCorrect": false },
+      { "Text": "Вторжение пришельцев", "IsCorrect": false },
+      { "Text": "Ядерная война", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какую медиаимперию наследуют дети Логана Роя в «Наследниках»?",
+    "Level": 15,
+    "Answers": [
+      { "Text": "Waystar Royco", "IsCorrect": true },
+      { "Text": "Pierce Global", "IsCorrect": false },
+      { "Text": "E Corp", "IsCorrect": false },
+      { "Text": "Dunder Mifflin", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как звали демона, который убил Прю Холливелл?",
+    "Level": 15,
+    "Answers": [
+      { "Text": "Шакс", "IsCorrect": true },
+      { "Text": "Бальтазар", "IsCorrect": false },
+      { "Text": "Занкó", "IsCorrect": false },
+      { "Text": "Барбас", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "В какой реальности оказываются Сэм и Дин в серии «Французская ошибка»?",
+    "Level": 15,
+    "Answers": [
+      { "Text": "В мире телесериала", "IsCorrect": false },
+      { "Text": "В мире, где они актёры", "IsCorrect": true },
+      { "Text": "В мире без демонов", "IsCorrect": false },
+      { "Text": "В прошлом", "IsCorrect": false }
+    ]
   }
 ]

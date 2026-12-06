@@ -28,6 +28,7 @@ public partial class GameForm : Form
     public GameForm()
     {
         InitializeComponent();
+        StartPosition = FormStartPosition.CenterScreen;
         _originalFormSize = Size;
         _gameControls = [label_Question, button_Answer_A, button_Answer_B, button_Answer_C, button_Answer_D,
         button_Take_Money, button_FiftyFifty, button_Audience, button_CallFriend];
@@ -44,7 +45,6 @@ public partial class GameForm : Form
     private void button_Answer_C_Click(object sender, EventArgs e) => AnswerHandler(2);
     private void button_Answer_D_Click(object sender, EventArgs e) => AnswerHandler(3);
     private void button_Take_Money_Click(object sender, EventArgs e) => ShowGameOverForm(true);
-
     private void button_FiftyFifty_Click(object sender, EventArgs e)
     {
         if (!_isFiftyFiftyAvailable) return;
@@ -56,6 +56,7 @@ public partial class GameForm : Form
             {
                 counter++;
                 var index = _question.Answers.IndexOf(randomAnswer);
+                _question.Answers[index].Text = " ";
                 switch (index)
                 {
                     case 0:
@@ -76,6 +77,16 @@ public partial class GameForm : Form
         }
 
         _isFiftyFiftyAvailable = false;
+    }
+    private void button_Audience_Click(object sender, EventArgs e)
+    {
+        if (!_isAudienceAvailable) return;
+        _isAudienceAvailable = false;
+    }
+    private void button_CallFriend_Click(object sender, EventArgs e)
+    {
+        if (!_isCallFriendAvailable) return;
+        _isCallFriendAvailable = false;
     }
 
     /// <summary>
@@ -158,7 +169,7 @@ public partial class GameForm : Form
         foreach (Control control in Controls)
         {
             control.Font = control is Label ? new Font(control.Font.FontFamily, 22) 
-                : new Font(control.Font.FontFamily, 13);
+                : new Font(control.Font.FontFamily, 15);
             while (TextRenderer.MeasureText(control.Text, control.Font, 
                        control.ClientSize, TextFormatFlags.WordBreak).Width >= control.ClientSize.Width ||
                    TextRenderer.MeasureText(control.Text, control.Font, 

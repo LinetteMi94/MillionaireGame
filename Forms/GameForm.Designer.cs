@@ -52,7 +52,7 @@ partial class GameForm
         label_Question.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
         label_Question.Location = new System.Drawing.Point(45, 320);
         label_Question.Name = "label_Question";
-        label_Question.Size = new System.Drawing.Size(666, 161);
+        label_Question.Size = new System.Drawing.Size(743, 177);
         label_Question.TabIndex = 0;
         label_Question.Text = "вопрос";
         label_Question.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -62,9 +62,9 @@ partial class GameForm
         button_Answer_A.BackColor = System.Drawing.Color.FromArgb(((int)((byte)0)), ((int)((byte)0)), ((int)((byte)64)));
         button_Answer_A.Font = new System.Drawing.Font("Segoe Script", 12F, ((System.Drawing.FontStyle)(System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic)), System.Drawing.GraphicsUnit.Point, ((byte)0));
         button_Answer_A.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-        button_Answer_A.Location = new System.Drawing.Point(45, 506);
+        button_Answer_A.Location = new System.Drawing.Point(45, 525);
         button_Answer_A.Name = "button_Answer_A";
-        button_Answer_A.Size = new System.Drawing.Size(313, 74);
+        button_Answer_A.Size = new System.Drawing.Size(347, 98);
         button_Answer_A.TabIndex = 1;
         button_Answer_A.Text = "button1";
         button_Answer_A.UseVisualStyleBackColor = false;
@@ -75,9 +75,9 @@ partial class GameForm
         button_Answer_B.BackColor = System.Drawing.Color.FromArgb(((int)((byte)0)), ((int)((byte)0)), ((int)((byte)64)));
         button_Answer_B.Font = new System.Drawing.Font("Segoe Script", 12F, ((System.Drawing.FontStyle)(System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic)), System.Drawing.GraphicsUnit.Point, ((byte)161));
         button_Answer_B.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-        button_Answer_B.Location = new System.Drawing.Point(398, 506);
+        button_Answer_B.Location = new System.Drawing.Point(441, 525);
         button_Answer_B.Name = "button_Answer_B";
-        button_Answer_B.Size = new System.Drawing.Size(313, 74);
+        button_Answer_B.Size = new System.Drawing.Size(347, 98);
         button_Answer_B.TabIndex = 2;
         button_Answer_B.Text = "button2";
         button_Answer_B.UseVisualStyleBackColor = false;
@@ -88,9 +88,9 @@ partial class GameForm
         button_Answer_C.BackColor = System.Drawing.Color.FromArgb(((int)((byte)0)), ((int)((byte)0)), ((int)((byte)64)));
         button_Answer_C.Font = new System.Drawing.Font("Segoe Script", 12F, ((System.Drawing.FontStyle)(System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic)), System.Drawing.GraphicsUnit.Point, ((byte)162));
         button_Answer_C.ForeColor = System.Drawing.SystemColors.ControlLightLight;
-        button_Answer_C.Location = new System.Drawing.Point(45, 596);
+        button_Answer_C.Location = new System.Drawing.Point(45, 641);
         button_Answer_C.Name = "button_Answer_C";
-        button_Answer_C.Size = new System.Drawing.Size(313, 74);
+        button_Answer_C.Size = new System.Drawing.Size(347, 98);
         button_Answer_C.TabIndex = 3;
         button_Answer_C.Text = "button3";
         button_Answer_C.UseVisualStyleBackColor = false;
@@ -101,9 +101,9 @@ partial class GameForm
         button_Answer_D.BackColor = System.Drawing.Color.FromArgb(((int)((byte)0)), ((int)((byte)0)), ((int)((byte)64)));
         button_Answer_D.Font = new System.Drawing.Font("Segoe Script", 12F, ((System.Drawing.FontStyle)(System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic)), System.Drawing.GraphicsUnit.Point, ((byte)186));
         button_Answer_D.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-        button_Answer_D.Location = new System.Drawing.Point(398, 596);
+        button_Answer_D.Location = new System.Drawing.Point(441, 641);
         button_Answer_D.Name = "button_Answer_D";
-        button_Answer_D.Size = new System.Drawing.Size(313, 74);
+        button_Answer_D.Size = new System.Drawing.Size(347, 98);
         button_Answer_D.TabIndex = 4;
         button_Answer_D.Text = "button4";
         button_Answer_D.UseVisualStyleBackColor = false;
@@ -114,9 +114,9 @@ partial class GameForm
         button_Take_Money.BackColor = System.Drawing.Color.FromArgb(((int)((byte)0)), ((int)((byte)64)), ((int)((byte)0)));
         button_Take_Money.Font = new System.Drawing.Font("Segoe Script", 12F, ((System.Drawing.FontStyle)(System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic)), System.Drawing.GraphicsUnit.Point, ((byte)0));
         button_Take_Money.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-        button_Take_Money.Location = new System.Drawing.Point(727, 596);
+        button_Take_Money.Location = new System.Drawing.Point(809, 651);
         button_Take_Money.Name = "button_Take_Money";
-        button_Take_Money.Size = new System.Drawing.Size(278, 74);
+        button_Take_Money.Size = new System.Drawing.Size(300, 88);
         button_Take_Money.TabIndex = 5;
         button_Take_Money.Text = "Забрать деньги";
         button_Take_Money.UseVisualStyleBackColor = false;
@@ -142,7 +142,7 @@ partial class GameForm
         button_FiftyFifty.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
         button_FiftyFifty.Font = new System.Drawing.Font("Segoe Script", 10.8F, ((System.Drawing.FontStyle)(System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic)), System.Drawing.GraphicsUnit.Point, ((byte)204));
         button_FiftyFifty.ForeColor = System.Drawing.Color.Cyan;
-        button_FiftyFifty.Location = new System.Drawing.Point(727, 107);
+        button_FiftyFifty.Location = new System.Drawing.Point(821, 80);
         button_FiftyFifty.Name = "button_FiftyFifty";
         button_FiftyFifty.Size = new System.Drawing.Size(92, 68);
         button_FiftyFifty.TabIndex = 7;
@@ -157,12 +157,13 @@ partial class GameForm
         button_Audience.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
         button_Audience.Font = new System.Drawing.Font("Segoe Script", 10.8F, ((System.Drawing.FontStyle)(System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic)), System.Drawing.GraphicsUnit.Point, ((byte)204));
         button_Audience.ForeColor = System.Drawing.Color.Cyan;
-        button_Audience.Location = new System.Drawing.Point(825, 50);
+        button_Audience.Location = new System.Drawing.Point(919, 27);
         button_Audience.Name = "button_Audience";
         button_Audience.Size = new System.Drawing.Size(92, 68);
         button_Audience.TabIndex = 8;
         button_Audience.Text = "Зал";
         button_Audience.UseVisualStyleBackColor = false;
+        button_Audience.Click += button_Audience_Click;
         button_Audience.Paint += button_Help_Paint;
         // 
         // button_CallFriend
@@ -171,12 +172,13 @@ partial class GameForm
         button_CallFriend.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
         button_CallFriend.Font = new System.Drawing.Font("Segoe Script", 10.8F, ((System.Drawing.FontStyle)(System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic)), System.Drawing.GraphicsUnit.Point, ((byte)204));
         button_CallFriend.ForeColor = System.Drawing.Color.Cyan;
-        button_CallFriend.Location = new System.Drawing.Point(923, 107);
+        button_CallFriend.Location = new System.Drawing.Point(1017, 91);
         button_CallFriend.Name = "button_CallFriend";
         button_CallFriend.Size = new System.Drawing.Size(92, 68);
         button_CallFriend.TabIndex = 9;
         button_CallFriend.Text = "Друг";
         button_CallFriend.UseVisualStyleBackColor = false;
+        button_CallFriend.Click += button_CallFriend_Click;
         button_CallFriend.Paint += button_Help_Paint;
         // 
         // GameForm
@@ -185,7 +187,7 @@ partial class GameForm
         AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
         BackgroundImage = ((System.Drawing.Image)resources.GetObject("$this.BackgroundImage"));
         BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-        ClientSize = new System.Drawing.Size(1032, 682);
+        ClientSize = new System.Drawing.Size(1151, 751);
         Controls.Add(button_CallFriend);
         Controls.Add(button_Audience);
         Controls.Add(button_FiftyFifty);

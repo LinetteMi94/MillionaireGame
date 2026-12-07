@@ -2,17 +2,25 @@
 
 namespace MillionaireGame.Forms;
 
-public partial class MainForm : Form
+public partial class MainForm : Form, IFormScaler
 {
+    private readonly Size _originalFormSize;
+    private float _scaleX;
+    private float _scaleY;
+    private readonly Dictionary<Control, Rectangle> _originalControlsBounds = new();
+    
     public MainForm()
     {
         InitializeComponent();
         StartPosition = FormStartPosition.CenterScreen;
+        _originalFormSize = Size;
+        foreach (Control control in Controls) { _originalControlsBounds.Add(control, control.Bounds); }
     }
 
     private void MainForm_Load(object sender, EventArgs e)
     {
-        MakeHelpLabelsHexagon();
+        List<Control> controls = [label_About, label_Start_Game, button1];
+        IFormScaler.MakeHelpControlsHexagon(8, 9, controls);
     }
 
     private void label_Start_Game_Click(object sender, EventArgs e)
@@ -27,26 +35,6 @@ public partial class MainForm : Form
     {
         var aboutForm = new AboutForm();
         aboutForm.Show();
-    }
-    
-    private void MakeHelpLabelsHexagon()
-    {
-        List<Label> labels = [label_About, label_Start_Game];
-        foreach (Label label in labels)
-        {
-            Point[] points =
-            {
-                new (label.Width / 9, 0),
-                new (label.Width * 8 / 9, 0),
-                new (label.Width, label.Height / 2),
-                new (label.Width * 8 / 9, label.Height),
-                new (label.Width / 9, label.Height),
-                new (0, label.Height / 2)
-            };
-            GraphicsPath path = new GraphicsPath();
-            path.AddPolygon(points);
-            label.Region = new Region(path);
-        }
     }
     
     private void label_Paint(object sender, PaintEventArgs e)
@@ -64,5 +52,21 @@ public partial class MainForm : Form
         ];
         using Pen pen = new Pen(Color.Gold, 4);
         e.Graphics.DrawPolygon(pen, points);
+    }
+    
+    private void MainForm_Resize(object sender, EventArgs e)
+    {
+        _scaleX = Width*1f/_originalFormSize.Width;
+        _scaleY = Height*1f/_originalFormSize.Height;
+        foreach (Control control in Controls)
+        {
+            Rectangle originalBounds = _originalControlsBounds[control];
+            originalBounds.X = (int)(originalBounds.X * _scaleX);
+            originalBounds.Y = (int)(originalBounds.Y * _scaleY);
+            originalBounds.Width = (int)(originalBounds.Width * _scaleX);
+            originalBounds.Height = (int)(originalBounds.Height * _scaleY);
+            control.Bounds = originalBounds;
+        }
+        IFormScaler.AdjustFontSize(this);
     }
 }

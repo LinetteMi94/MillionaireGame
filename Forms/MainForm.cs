@@ -17,11 +17,11 @@ public partial class MainForm : Form
 
     private void MainForm_Load(object sender, EventArgs e)
     {
-        List<Control> controls = [label_About, label_Start_Game];
+        List<Control> controls = [button_About, button_Start_Game];
         FormScaler.MakeHelpControlsHexagon(8, 9, controls);
     }
 
-    private void label_Start_Game_Click(object sender, EventArgs e)
+    private void button_Start_Game_Click(object sender, EventArgs e)
     {
         var gameForm = new GameForm();
         gameForm.FormClosed += (_, _) => Close();
@@ -29,24 +29,24 @@ public partial class MainForm : Form
         Hide();
     }
 
-    private void label_About_Click(object sender, EventArgs e)
+    private void button_About_Click(object sender, EventArgs e)
     {
         var aboutForm = new AboutForm();
         aboutForm.Show();
     }
     
-    private void label_Paint(object sender, PaintEventArgs e)
+    private void button_Paint(object sender, PaintEventArgs e)
     {
-        Label label = (Label)sender;
+        Button button = (Button)sender;
         e.Graphics.SmoothingMode = SmoothingMode.AntiAlias;
         Point[] points =
         [
-            new (label.Width / 9, 1),
-            new (label.Width * 8 / 9, 1),
-            new (label.Width - 1, label.Height / 2),
-            new (label.Width * 8 / 9, label.Height - 1),
-            new (label.Width / 9, label.Height - 1),
-            new (1, label.Height / 2)
+            new (button.Width / 9, 1),
+            new (button.Width * 8 / 9, 1),
+            new (button.Width - 1, button.Height / 2),
+            new (button.Width * 8 / 9, button.Height - 1),
+            new (button.Width / 9, button.Height - 1),
+            new (1, button.Height / 2)
         ];
         using Pen pen = new Pen(Color.Gold, 4);
         e.Graphics.DrawPolygon(pen, points);
@@ -55,8 +55,8 @@ public partial class MainForm : Form
     private void MainForm_Resize(object sender, EventArgs e)
     {
         FormScaler.ResizeForm(this, _originalFormSize, _originalControlsBounds);
-        List<Control> controls = [label_About, label_Start_Game];
+        List<Control> controls = [button_Start_Game, button_About];
         FormScaler.MakeHelpControlsHexagon(8, 9, controls);
-        FormScaler.AdjustFontSize(this);
+        FormScaler.AdjustFontSize(this, 48, 28);
     }
 }

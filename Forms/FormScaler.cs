@@ -7,12 +7,12 @@ public static class FormScaler
     private static float _scaleX;
     private static float _scaleY;
     
-    public static void AdjustFontSize(Form form)
+    public static void AdjustFontSize(Form form, int labelFontSize = 22, int buttonFontSize = 15)
     {
         foreach (Control control in form.Controls)
         {
-            control.Font = control is Label ? new Font(control.Font.FontFamily, 22) 
-                : new Font(control.Font.FontFamily, 15);
+            control.Font = control is Label ? new Font(control.Font.FontFamily, labelFontSize) 
+                : new Font(control.Font.FontFamily, buttonFontSize);
             while (TextRenderer.MeasureText(control.Text, control.Font, 
                        control.ClientSize, TextFormatFlags.WordBreak).Width >= control.ClientSize.Width ||
                    TextRenderer.MeasureText(control.Text, control.Font, 

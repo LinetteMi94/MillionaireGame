@@ -194,7 +194,7 @@ partial class GameForm
         AutoScaleDimensions = new System.Drawing.SizeF(8F, 20F);
         AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
         BackgroundImage = ((System.Drawing.Image)resources.GetObject("$this.BackgroundImage"));
-        BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+        BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
         ClientSize = new System.Drawing.Size(1151, 751);
         Controls.Add(button_CallFriend);
         Controls.Add(button_Audience);

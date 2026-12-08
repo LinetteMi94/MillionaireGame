@@ -35,7 +35,6 @@ partial class MainForm
         label_Start_Game = new System.Windows.Forms.Label();
         label_About = new System.Windows.Forms.Label();
         label_Name = new System.Windows.Forms.Label();
-        button1 = new System.Windows.Forms.Button();
         SuspendLayout();
         // 
         // label_Start_Game
@@ -82,22 +81,12 @@ partial class MainForm
         label_Name.Text = "Игра \r\n\"Кто хочет стать миллионером?\"";
         label_Name.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
         // 
-        // button1
-        // 
-        button1.Location = new System.Drawing.Point(37, 163);
-        button1.Name = "button1";
-        button1.Size = new System.Drawing.Size(147, 76);
-        button1.TabIndex = 4;
-        button1.Text = "button1";
-        button1.UseVisualStyleBackColor = true;
-        // 
         // MainForm
         // 
         AutoScaleDimensions = new System.Drawing.SizeF(8F, 20F);
         AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
         BackgroundImage = ((System.Drawing.Image)resources.GetObject("$this.BackgroundImage"));
         ClientSize = new System.Drawing.Size(841, 472);
-        Controls.Add(button1);
         Controls.Add(label_Name);
         Controls.Add(label_About);
         Controls.Add(label_Start_Game);
@@ -106,8 +95,6 @@ partial class MainForm
         Resize += MainForm_Resize;
         ResumeLayout(false);
     }
-
-    private System.Windows.Forms.Button button1;
 
     private System.Windows.Forms.Label label_Name;
 

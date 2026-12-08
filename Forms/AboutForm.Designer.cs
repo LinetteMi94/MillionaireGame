@@ -102,6 +102,7 @@ partial class AboutForm
         Controls.Add(label_Title);
         Text = "О приложении";
         Load += AboutForm_Load;
+        Resize += AboutForm_Resize;
         ResumeLayout(false);
     }
 

@@ -2,11 +2,9 @@
 
 namespace MillionaireGame.Forms;
 
-public partial class MainForm : Form, IFormScaler
+public partial class MainForm : Form
 {
     private readonly Size _originalFormSize;
-    private float _scaleX;
-    private float _scaleY;
     private readonly Dictionary<Control, Rectangle> _originalControlsBounds = new();
     
     public MainForm()
@@ -19,14 +17,14 @@ public partial class MainForm : Form, IFormScaler
 
     private void MainForm_Load(object sender, EventArgs e)
     {
-        List<Control> controls = [label_About, label_Start_Game, button1];
-        IFormScaler.MakeHelpControlsHexagon(8, 9, controls);
+        List<Control> controls = [label_About, label_Start_Game];
+        FormScaler.MakeHelpControlsHexagon(8, 9, controls);
     }
 
     private void label_Start_Game_Click(object sender, EventArgs e)
     {
         var gameForm = new GameForm();
-        gameForm.FormClosed += (s, args) => Close();
+        gameForm.FormClosed += (_, _) => Close();
         gameForm.Show();
         Hide();
     }
@@ -56,17 +54,9 @@ public partial class MainForm : Form, IFormScaler
     
     private void MainForm_Resize(object sender, EventArgs e)
     {
-        _scaleX = Width*1f/_originalFormSize.Width;
-        _scaleY = Height*1f/_originalFormSize.Height;
-        foreach (Control control in Controls)
-        {
-            Rectangle originalBounds = _originalControlsBounds[control];
-            originalBounds.X = (int)(originalBounds.X * _scaleX);
-            originalBounds.Y = (int)(originalBounds.Y * _scaleY);
-            originalBounds.Width = (int)(originalBounds.Width * _scaleX);
-            originalBounds.Height = (int)(originalBounds.Height * _scaleY);
-            control.Bounds = originalBounds;
-        }
-        IFormScaler.AdjustFontSize(this);
+        FormScaler.ResizeForm(this, _originalFormSize, _originalControlsBounds);
+        List<Control> controls = [label_About, label_Start_Game];
+        FormScaler.MakeHelpControlsHexagon(8, 9, controls);
+        FormScaler.AdjustFontSize(this);
     }
 }

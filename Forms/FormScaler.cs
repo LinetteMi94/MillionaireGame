@@ -2,8 +2,11 @@
 
 namespace MillionaireGame.Forms;
 
-public interface IFormScaler
+public static class FormScaler
 {
+    private static float _scaleX;
+    private static float _scaleY;
+    
     public static void AdjustFontSize(Form form)
     {
         foreach (Control control in form.Controls)
@@ -36,6 +39,21 @@ public interface IFormScaler
             GraphicsPath path = new GraphicsPath();
             path.AddPolygon(points);
             control.Region = new Region(path);
+        }
+    }
+    
+    public static void ResizeForm(Form form, Size originalSize, Dictionary<Control, Rectangle> originalControlsBounds)
+    {
+        _scaleX = form.Width*1f/originalSize.Width;
+        _scaleY = form.Height*1f/originalSize.Height;
+        foreach (Control control in form.Controls)
+        {
+            Rectangle originalBounds = originalControlsBounds[control];
+            originalBounds.X = (int)(originalBounds.X * _scaleX);
+            originalBounds.Y = (int)(originalBounds.Y * _scaleY);
+            originalBounds.Width = (int)(originalBounds.Width * _scaleX);
+            originalBounds.Height = (int)(originalBounds.Height * _scaleY);
+            control.Bounds = originalBounds;
         }
     }
 }

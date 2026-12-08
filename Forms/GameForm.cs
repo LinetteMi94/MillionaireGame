@@ -1,10 +1,10 @@
 ﻿using System.Drawing.Drawing2D;
-using MillionaireGame.Models;
+using MillionaireGame.Models; 
 using MillionaireGame.Services;
 
 namespace MillionaireGame.Forms;
 
-public partial class GameForm : Form, IFormScaler
+public partial class GameForm : Form
 {
     private static readonly List<Question> Questions = QuestionService.GetQuestions()
                         .OrderBy(_ => Random.Shared.Next())
@@ -12,10 +12,8 @@ public partial class GameForm : Form, IFormScaler
                         .Select(x => x.First())
                         .OrderBy(x => x.Level).ToList();
     private Question _question;
-    private int _counter = 0;
-    public readonly Size _originalFormSize;
-    public float _scaleX;
-    public float _scaleY;
+    private int _counter;
+    private readonly Size _originalFormSize;
     private readonly Dictionary<Control, Rectangle> _originalControlsBounds = new();
     private readonly string[] _prizeLadder = ["500", "1000", "2000", "3000", "5000", "10.000", "15.000", "25.000", 
         "50.000", "100.000", "200.000", "400.000", "800.000", "1.500.000", "3.000.000"]; 
@@ -34,7 +32,7 @@ public partial class GameForm : Form, IFormScaler
         button_Take_Money, button_FiftyFifty, button_Audience, button_CallFriend];
         _gameOverControls = [label_Winnings];
         List<Control> controls = [button_FiftyFifty, button_Audience, button_CallFriend];
-        IFormScaler.MakeHelpControlsHexagon(3, 4, controls);
+        FormScaler.MakeHelpControlsHexagon(3, 4, controls);
         foreach (Control control in Controls) { _originalControlsBounds.Add(control, control.Bounds); }
         foreach (Control control in _gameOverControls) { control.Visible = false; }
     }
@@ -162,22 +160,14 @@ public partial class GameForm : Form, IFormScaler
         button_Answer_C.Text = "C: " + _question.Answers[2].Text;
         button_Answer_D.Text = "D: " + _question.Answers[3].Text;
         label_Question.Text = _counter + ". " + _question.Text;
-        IFormScaler.AdjustFontSize(this);
+        FormScaler.AdjustFontSize(this);
     }
     
     private void GameForm_Resize(object sender, EventArgs e)
     {
-        _scaleX = Width*1f/_originalFormSize.Width;
-        _scaleY = Height*1f/_originalFormSize.Height;
-        foreach (Control control in Controls)
-        {
-            Rectangle originalBounds = _originalControlsBounds[control];
-            originalBounds.X = (int)(originalBounds.X * _scaleX);
-            originalBounds.Y = (int)(originalBounds.Y * _scaleY);
-            originalBounds.Width = (int)(originalBounds.Width * _scaleX);
-            originalBounds.Height = (int)(originalBounds.Height * _scaleY);
-            control.Bounds = originalBounds;
-        }
+       FormScaler.ResizeForm(this, _originalFormSize, _originalControlsBounds);
+        List<Control> controls = [button_FiftyFifty, button_Audience, button_CallFriend];
+        FormScaler.MakeHelpControlsHexagon(3, 4, controls);
     }
 
     private void button_Help_Paint(object sender, PaintEventArgs e)
@@ -202,6 +192,7 @@ public partial class GameForm : Form, IFormScaler
         {
             using Pen pen2 = new Pen(Color.Gold, 4);
             e.Graphics.DrawLine(pen, 0, 0, button.Width, button.Height);
+            button.Cursor = Cursors.No;
         }
     }
 }

@@ -60,6 +60,7 @@ partial class GameForm
         // button_Answer_A
         // 
         button_Answer_A.BackColor = System.Drawing.Color.FromArgb(((int)((byte)0)), ((int)((byte)0)), ((int)((byte)64)));
+        button_Answer_A.Cursor = System.Windows.Forms.Cursors.Hand;
         button_Answer_A.Font = new System.Drawing.Font("Segoe Script", 12F, ((System.Drawing.FontStyle)(System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic)), System.Drawing.GraphicsUnit.Point, ((byte)0));
         button_Answer_A.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
         button_Answer_A.Location = new System.Drawing.Point(45, 525);
@@ -73,6 +74,7 @@ partial class GameForm
         // button_Answer_B
         // 
         button_Answer_B.BackColor = System.Drawing.Color.FromArgb(((int)((byte)0)), ((int)((byte)0)), ((int)((byte)64)));
+        button_Answer_B.Cursor = System.Windows.Forms.Cursors.Hand;
         button_Answer_B.Font = new System.Drawing.Font("Segoe Script", 12F, ((System.Drawing.FontStyle)(System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic)), System.Drawing.GraphicsUnit.Point, ((byte)161));
         button_Answer_B.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
         button_Answer_B.Location = new System.Drawing.Point(441, 525);
@@ -86,6 +88,7 @@ partial class GameForm
         // button_Answer_C
         // 
         button_Answer_C.BackColor = System.Drawing.Color.FromArgb(((int)((byte)0)), ((int)((byte)0)), ((int)((byte)64)));
+        button_Answer_C.Cursor = System.Windows.Forms.Cursors.Hand;
         button_Answer_C.Font = new System.Drawing.Font("Segoe Script", 12F, ((System.Drawing.FontStyle)(System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic)), System.Drawing.GraphicsUnit.Point, ((byte)162));
         button_Answer_C.ForeColor = System.Drawing.SystemColors.ControlLightLight;
         button_Answer_C.Location = new System.Drawing.Point(45, 641);
@@ -99,6 +102,7 @@ partial class GameForm
         // button_Answer_D
         // 
         button_Answer_D.BackColor = System.Drawing.Color.FromArgb(((int)((byte)0)), ((int)((byte)0)), ((int)((byte)64)));
+        button_Answer_D.Cursor = System.Windows.Forms.Cursors.Hand;
         button_Answer_D.Font = new System.Drawing.Font("Segoe Script", 12F, ((System.Drawing.FontStyle)(System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic)), System.Drawing.GraphicsUnit.Point, ((byte)186));
         button_Answer_D.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
         button_Answer_D.Location = new System.Drawing.Point(441, 641);
@@ -112,6 +116,7 @@ partial class GameForm
         // button_Take_Money
         // 
         button_Take_Money.BackColor = System.Drawing.Color.FromArgb(((int)((byte)0)), ((int)((byte)64)), ((int)((byte)0)));
+        button_Take_Money.Cursor = System.Windows.Forms.Cursors.Hand;
         button_Take_Money.Font = new System.Drawing.Font("Segoe Script", 12F, ((System.Drawing.FontStyle)(System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic)), System.Drawing.GraphicsUnit.Point, ((byte)0));
         button_Take_Money.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
         button_Take_Money.Location = new System.Drawing.Point(809, 651);
@@ -139,6 +144,7 @@ partial class GameForm
         // button_FiftyFifty
         // 
         button_FiftyFifty.BackColor = System.Drawing.Color.FromArgb(((int)((byte)0)), ((int)((byte)0)), ((int)((byte)64)));
+        button_FiftyFifty.Cursor = System.Windows.Forms.Cursors.Hand;
         button_FiftyFifty.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
         button_FiftyFifty.Font = new System.Drawing.Font("Segoe Script", 10.8F, ((System.Drawing.FontStyle)(System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic)), System.Drawing.GraphicsUnit.Point, ((byte)204));
         button_FiftyFifty.ForeColor = System.Drawing.Color.Cyan;
@@ -154,6 +160,7 @@ partial class GameForm
         // button_Audience
         // 
         button_Audience.BackColor = System.Drawing.Color.FromArgb(((int)((byte)0)), ((int)((byte)0)), ((int)((byte)64)));
+        button_Audience.Cursor = System.Windows.Forms.Cursors.Hand;
         button_Audience.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
         button_Audience.Font = new System.Drawing.Font("Segoe Script", 10.8F, ((System.Drawing.FontStyle)(System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic)), System.Drawing.GraphicsUnit.Point, ((byte)204));
         button_Audience.ForeColor = System.Drawing.Color.Cyan;
@@ -169,6 +176,7 @@ partial class GameForm
         // button_CallFriend
         // 
         button_CallFriend.BackColor = System.Drawing.Color.FromArgb(((int)((byte)0)), ((int)((byte)0)), ((int)((byte)64)));
+        button_CallFriend.Cursor = System.Windows.Forms.Cursors.Hand;
         button_CallFriend.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
         button_CallFriend.Font = new System.Drawing.Font("Segoe Script", 10.8F, ((System.Drawing.FontStyle)(System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic)), System.Drawing.GraphicsUnit.Point, ((byte)204));
         button_CallFriend.ForeColor = System.Drawing.Color.Cyan;

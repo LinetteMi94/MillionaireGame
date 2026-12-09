@@ -19,6 +19,7 @@ public partial class GameForm : Form
         "50.000", "100.000", "200.000", "400.000", "800.000", "1.500.000", "3.000.000"]; 
     private readonly List<Control> _gameControls;
     private readonly List<Control> _gameOverControls;
+    private readonly List<Control> _helpButtons;
     private bool _isFiftyFiftyAvailable = true;
     private bool _isAudienceAvailable = true;
     private bool _isCallFriendAvailable = true;
@@ -30,9 +31,9 @@ public partial class GameForm : Form
         _originalFormSize = Size;
         _gameControls = [label_Question, button_Answer_A, button_Answer_B, button_Answer_C, button_Answer_D,
         button_Take_Money, button_FiftyFifty, button_Audience, button_CallFriend];
+        _helpButtons = [button_FiftyFifty, button_Audience, button_CallFriend];
         _gameOverControls = [label_Winnings];
-        List<Control> controls = [button_FiftyFifty, button_Audience, button_CallFriend];
-        FormScaler.MakeHelpControlsHexagon(3, 4, controls);
+        FormScaler.MakeHelpControlsHexagon(3, 4, _helpButtons);
         foreach (Control control in Controls) { _originalControlsBounds.Add(control, control.Bounds); }
         foreach (Control control in _gameOverControls) { control.Visible = false; }
     }
@@ -142,12 +143,21 @@ public partial class GameForm : Form
     {
         _counter++;
         _question = Questions.FirstOrDefault();
-        if (_question.Level == 2) button_Take_Money.Visible = true;
-        if (_question.Level == 15)
+        switch (_question.Level)
         {
-            _isFiftyFiftyAvailable = false;
-            _isAudienceAvailable = false;
-            _isCallFriendAvailable = false;
+            case 2:
+                button_Take_Money.Visible = true;
+                break;
+            case 15:
+                _isFiftyFiftyAvailable = false;
+                _isAudienceAvailable = false;
+                _isCallFriendAvailable = false;
+                break;
+        }
+
+        foreach (var button in  _helpButtons)
+        {
+            button.Invalidate();
         }
         _question.Answers = _question.Answers.OrderBy(_ => Random.Shared.Next()).ToList();
         Questions.RemoveAt(0);
@@ -185,14 +195,12 @@ public partial class GameForm : Form
         ];
         using Pen pen = new Pen(Color.Gold, 4);
         e.Graphics.DrawPolygon(pen, points);
-        
-        if ((button == button_FiftyFifty && !_isFiftyFiftyAvailable) ||
-            (button == button_Audience && !_isAudienceAvailable)||
-            (button == button_CallFriend && !_isCallFriendAvailable))
-        {
-            using Pen pen2 = new Pen(Color.Gold, 4);
-            e.Graphics.DrawLine(pen, 0, 0, button.Width, button.Height);
-            button.Cursor = Cursors.No;
-        }
+
+        if ((button != button_FiftyFifty || _isFiftyFiftyAvailable) &&
+            (button != button_Audience || _isAudienceAvailable) &&
+            (button != button_CallFriend || _isCallFriendAvailable)) return;
+        using Pen pen2 = new Pen(Color.Gold, 4);
+        e.Graphics.DrawLine(pen, 0, 0, button.Width, button.Height);
+        button.Cursor = Cursors.No;
     }
 }

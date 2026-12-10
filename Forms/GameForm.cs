@@ -123,7 +123,7 @@ public partial class GameForm : Form
     private void ShowGameOverForm(bool wantsToTakeMoney, bool hasWonGame = false)
     {
         var prize = DeterminePrize(wantsToTakeMoney, hasWonGame);
-
+        UpdatePrizeLadderAfterGame(wantsToTakeMoney, hasWonGame);
         foreach (Control control in _gameControls) { control.Visible = false; }
         foreach (Control control in _gameOverControls) { control.Visible = true; }
         
@@ -145,10 +145,11 @@ public partial class GameForm : Form
     /// <summary>
     /// Загружает следующий вопрос.
     /// </summary>
-    private void LoadNextQuestion()
+    private async void LoadNextQuestion()
     {
         _counter++;
         _question = Questions.FirstOrDefault();
+        await UpdatePrizeLadderAppearance();
         switch (_question.Level)
         {
             case 2:
@@ -160,7 +161,6 @@ public partial class GameForm : Form
                 _isCallFriendAvailable = false;
                 break;
         }
-        UpdatePrizeLadderAppearance();
         foreach (var button in  _helpButtons)
         {
             button.Invalidate();
@@ -179,10 +179,48 @@ public partial class GameForm : Form
         FormScaler.AdjustFontSize(this);
     }
 
-    private void UpdatePrizeLadderAppearance()
+    private async Task UpdatePrizeLadderAppearance()
     {
-        if (_question.Level != 1) _prizeLabels[_question.Level-2].BackColor = Color.FromArgb(0, 0, 64);
-        _prizeLabels[_question.Level-1].BackColor = Color.Goldenrod;
+        Color originalColor = Color.FromArgb(0, 0, 64);
+        Color goldColor = Color.Goldenrod;
+        if (_question.Level != 1)
+        {
+            for (int i = 0; i < 3; i++)
+            {
+                _prizeLabels[_question.Level - 2].BackColor = goldColor;
+                await Task.Delay(300);
+                _prizeLabels[_question.Level-2].BackColor = originalColor;
+                await Task.Delay(300);
+            }
+        }
+        if (_question.Level is 6 or 11) _prizeLabels[_question.Level - 2].ForeColor = Color.Goldenrod;
+        _prizeLabels[_question.Level - 1].BackColor = goldColor;
+        if (_question.Level is 5 or 10 or 15) _prizeLabels[_question.Level - 1].ForeColor = Color.White;
+    }
+    
+    private void UpdatePrizeLadderAfterGame(bool wantsToTakeMoney, bool hasWonGame = false)
+    {
+        Color originalColor = Color.FromArgb(0, 0, 64);
+        Color goldColor = Color.Goldenrod;
+        if (hasWonGame) return;
+        _prizeLabels[_question.Level-1].BackColor = originalColor;
+        if (wantsToTakeMoney)
+        {
+            _prizeLabels[_question.Level-2].BackColor = goldColor;
+            if (_question.Level - 2 is 5 or 10 or 15) _prizeLabels[_question.Level - 2].ForeColor = Color.White;
+            return;
+        }
+        switch (_question.Level)
+        {
+            case <= 10 and > 5:
+                _prizeLabels[4].BackColor = goldColor;
+                _prizeLabels[4].ForeColor = Color.White;;
+                break;
+            case > 10:
+                _prizeLabels[9].BackColor = goldColor;
+                _prizeLabels[9].ForeColor = Color.White;;
+                break;
+        }
     }
     
     private void GameForm_Resize(object sender, EventArgs e)
@@ -214,5 +252,12 @@ public partial class GameForm : Form
         using Pen pen2 = new Pen(Color.Gold, 4);
         e.Graphics.DrawLine(pen, 0, 0, button.Width, button.Height);
         button.Cursor = Cursors.No;
+    }
+
+    private void panel_Prizes_Paint(object sender, PaintEventArgs e)
+    {
+        using Pen pen = new Pen(Color.Gold, 3);
+        e.Graphics.DrawRectangle(pen, 2, 2,
+            panel_Prizes.Width - 5, panel_Prizes.Height - 5);
     }
 }

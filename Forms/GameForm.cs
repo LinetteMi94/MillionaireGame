@@ -15,8 +15,10 @@ public partial class GameForm : Form
     private int _counter;
     private readonly Size _originalFormSize;
     private readonly Dictionary<Control, Rectangle> _originalControlsBounds = new();
-    private readonly string[] _prizeLadder = ["500", "1000", "2000", "3000", "5000", "10.000", "15.000", "25.000", 
-        "50.000", "100.000", "200.000", "400.000", "800.000", "1.500.000", "3.000.000"]; 
+    private readonly string[] _prizeLadder = ["1000", "3000", "5000", "10.000", "15.000", "30.000", "40.000",
+        "60.000", "80.000", "100.000", "200.000", "400.000", "800.000", "1.500.000", "3.000.000"];
+
+    private readonly List<Label> _prizeLabels;
     private readonly List<Control> _gameControls;
     private readonly List<Control> _gameOverControls;
     private readonly List<Control> _helpButtons;
@@ -31,6 +33,10 @@ public partial class GameForm : Form
         _originalFormSize = Size;
         _gameControls = [label_Question, button_Answer_A, button_Answer_B, button_Answer_C, button_Answer_D,
         button_Take_Money, button_FiftyFifty, button_Audience, button_CallFriend];
+        _prizeLabels = [label_Prize_Level1, label_Prize_Level2, label_Prize_Level3, label_Prize_Level4,
+            label_Prize_Level5, label_Prize_Level6, label_Prize_Level7, label_Prize_Level8, 
+            label_Prize_Level9, label_Prize_Level10, label_Prize_Level11, label_Prize_Level12,
+            label_Prize_Level13, label_Prize_Level14, label_Prize_Level15];
         _helpButtons = [button_FiftyFifty, button_Audience, button_CallFriend];
         _gameOverControls = [label_Winnings];
         FormScaler.MakeHelpControlsHexagon(3, 4, _helpButtons);
@@ -154,7 +160,7 @@ public partial class GameForm : Form
                 _isCallFriendAvailable = false;
                 break;
         }
-
+        UpdatePrizeLadderAppearance();
         foreach (var button in  _helpButtons)
         {
             button.Invalidate();
@@ -172,10 +178,16 @@ public partial class GameForm : Form
         label_Question.Text = _counter + ". " + _question.Text;
         FormScaler.AdjustFontSize(this);
     }
+
+    private void UpdatePrizeLadderAppearance()
+    {
+        if (_question.Level != 1) _prizeLabels[_question.Level-2].BackColor = Color.FromArgb(0, 0, 64);
+        _prizeLabels[_question.Level-1].BackColor = Color.Goldenrod;
+    }
     
     private void GameForm_Resize(object sender, EventArgs e)
     {
-       FormScaler.ResizeForm(this, _originalFormSize, _originalControlsBounds);
+        FormScaler.ResizeForm(this, _originalFormSize, _originalControlsBounds);
         List<Control> controls = [button_FiftyFifty, button_Audience, button_CallFriend];
         FormScaler.MakeHelpControlsHexagon(3, 4, controls);
     }

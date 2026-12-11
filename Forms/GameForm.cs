@@ -125,6 +125,7 @@ public partial class GameForm : Form
             PlaySound("Sounds/Wrong_Answer.mp3");
             for(int i=0;i<4;i++)
                 if(_question.Answers[i].IsCorrect) buttons[i].BackColor = Color.Green;
+            await Task.Delay(2000);
             ShowGameOverForm(false);
         }
     }

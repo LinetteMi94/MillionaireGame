@@ -28,6 +28,30 @@
 
     <ItemGroup>
       <Folder Include="Data\" />
+      <Folder Include="Sounds\" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <None Remove="Sounds\Applause.mp3" />
+      <Content Include="Sounds\Applause.mp3">
+        <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      </Content>
+      <None Remove="Sounds\Correct_Answer.mp3" />
+      <Content Include="Sounds\Correct_Answer.mp3">
+        <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      </Content>
+      <None Remove="Sounds\Wrong_Answer.mp3" />
+      <Content Include="Sounds\Wrong_Answer.mp3">
+        <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      </Content>
+      <None Remove="Sounds\Help_Button_FiftyFifty.mp3" />
+      <Content Include="Sounds\Help_Button_FiftyFifty.mp3">
+        <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      </Content>
+    </ItemGroup>
+
+    <ItemGroup>
+      <PackageReference Include="NAudio" Version="3.4.0-preview.2" />
     </ItemGroup>
 
 </Project>

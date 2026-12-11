@@ -1,6 +1,7 @@
 ﻿using System.Drawing.Drawing2D;
 using MillionaireGame.Models; 
 using MillionaireGame.Services;
+using NAudio.Wave;
 
 namespace MillionaireGame.Forms;
 
@@ -55,6 +56,7 @@ public partial class GameForm : Form
     {
         if (!_isFiftyFiftyAvailable) return;
         var counter = 0;
+        PlaySound("Sounds/Help_Button_FiftyFifty.mp3");
         while (true)
         {
             Answer randomAnswer = _question.Answers[new Random().Next(0, 4)];
@@ -106,16 +108,23 @@ public partial class GameForm : Form
         {
             
             buttons[answerNumber].BackColor = Color.Green;
-            await Task.Delay(1000);
+            await Task.Delay(500);
+            PlaySound("Sounds/Correct_Answer.mp3");
+            
             if (Questions.Count != 0) LoadNextQuestion();
-            else ShowGameOverForm(false, true); 
+            else
+            {
+                ShowGameOverForm(false, true);
+                PlaySound("Sounds/Applause.mp3");
+            } 
         }
         else
         {
             buttons[answerNumber].BackColor = Color.Red;
+            await Task.Delay(500);
+            PlaySound("Sounds/Wrong_Answer.mp3");
             for(int i=0;i<4;i++)
                 if(_question.Answers[i].IsCorrect) buttons[i].BackColor = Color.Green;
-            await Task.Delay(3000);
             ShowGameOverForm(false);
         }
     }
@@ -259,5 +268,19 @@ public partial class GameForm : Form
         using Pen pen = new Pen(Color.Gold, 3);
         e.Graphics.DrawRectangle(pen, 2, 2,
             panel_Prizes.Width - 5, panel_Prizes.Height - 5);
+    }
+    
+    private void PlaySound(string filePath)
+    {
+        using var audioFile = new AudioFileReader(filePath);
+        using var outputDevice = new WaveOutEvent();
+
+        outputDevice.Init(audioFile);
+        outputDevice.Play();
+
+        while (outputDevice.PlaybackState == PlaybackState.Playing)
+        {
+            Thread.Sleep(100);
+        }
     }
 }

@@ -5,6 +5,9 @@ using NAudio.Wave;
 
 namespace MillionaireGame.Forms;
 
+/// <summary>
+/// Форма игрового процесса «Кто хочет стать миллионером?».
+/// </summary>
 public partial class GameForm : Form
 {
     private static List<Question> Questions = [];
@@ -23,6 +26,10 @@ public partial class GameForm : Form
     private bool _isAudienceAvailable = true;
     private bool _isCallFriendAvailable = true;
     
+    /// <summary>
+    /// Инициализирует новую игровую форму с указанным файлом вопросов.
+    /// </summary>
+    /// <param name="json">Путь к JSON-файлу с вопросами.</param>
     public GameForm(string json)
     {
         InitializeComponent();
@@ -46,13 +53,39 @@ public partial class GameForm : Form
         foreach (Control control in _gameOverControls) { control.Visible = false; }
     }
 
+    /// <summary>
+    /// Обрабатывает загрузку игровой формы.
+    /// </summary>
     private void GameForm_Load(object sender, EventArgs e) => LoadNextQuestion();
 
+    /// <summary>
+    /// Обрабатывает выбор ответа A.
+    /// </summary>
     private void button_Answer_A_Click(object sender, EventArgs e) => AnswerHandler(0);
+    
+    /// <summary>
+    /// Обрабатывает выбор ответа B.
+    /// </summary>
     private void button_Answer_B_Click(object sender, EventArgs e) => AnswerHandler(1);
+    
+    /// <summary>
+    /// Обрабатывает выбор ответа C.
+    /// </summary>
     private void button_Answer_C_Click(object sender, EventArgs e) => AnswerHandler(2);
+    
+    /// <summary>
+    /// Обрабатывает выбор ответа D.
+    /// </summary>
     private void button_Answer_D_Click(object sender, EventArgs e) => AnswerHandler(3);
+    
+    /// <summary>
+    /// Обрабатывает нажатие кнопки отказа от дальнейшей игры.
+    /// </summary>
     private void button_Take_Money_Click(object sender, EventArgs e) => ShowGameOverForm(true);
+    
+    /// <summary>
+    /// Активирует подсказку «50 на 50».
+    /// </summary>
     private void button_FiftyFifty_Click(object sender, EventArgs e)
     {
         if (!_isFiftyFiftyAvailable) return;
@@ -87,11 +120,19 @@ public partial class GameForm : Form
 
         _isFiftyFiftyAvailable = false;
     }
+    
+    /// <summary>
+    /// Активирует подсказку «Помощь зала».
+    /// </summary>
     private void button_Audience_Click(object sender, EventArgs e)
     {
         if (!_isAudienceAvailable) return;
         _isAudienceAvailable = false;
     }
+    
+    /// <summary>
+    /// Активирует подсказку «Звонок другу».
+    /// </summary>
     private void button_CallFriend_Click(object sender, EventArgs e)
     {
         if (!_isCallFriendAvailable) return;
@@ -131,6 +172,11 @@ public partial class GameForm : Form
         }
     }
 
+    /// <summary>
+    /// Отображает форму завершения игры с учётом её результата.
+    /// </summary>
+    /// <param name="wantsToTakeMoney">Указывает, решил ли игрок забрать выигрыш.</param>
+    /// <param name="hasWonGame">Указывает, выиграл ли игрок игру полностью.</param>
     private void ShowGameOverForm(bool wantsToTakeMoney, bool hasWonGame = false)
     {
         var prize = DeterminePrize(wantsToTakeMoney, hasWonGame);
@@ -141,6 +187,12 @@ public partial class GameForm : Form
         label_Winnings.Text = "Вы выиграли " + prize + " руб.!";
     }
 
+    /// <summary>
+    /// Определяет сумму выигрыша в зависимости от результата игры.
+    /// </summary>
+    /// <param name="wantsToTakeMoney">Указывает, решил ли игрок забрать выигрыш.</param>
+    /// <param name="hasWonGame">Указывает, выиграл ли игрок игру полностью.</param>
+    /// <returns>Сумма выигрыша.</returns>
     private string DeterminePrize(bool wantsToTakeMoney, bool hasWonGame = false)
     {
         if (wantsToTakeMoney) return _prizeLadder[_question.Level-2];
@@ -190,6 +242,9 @@ public partial class GameForm : Form
         FormScaler.AdjustFontSize(this);
     }
 
+    /// <summary>
+    /// Обновляет оформление лестницы выигрышей с анимацией текущего уровня.
+    /// </summary>
     private async Task UpdatePrizeLadderAppearance()
     {
         Color originalColor = Color.FromArgb(0, 0, 64);
@@ -209,6 +264,11 @@ public partial class GameForm : Form
         if (_question.Level is 5 or 10 or 15) _prizeLabels[_question.Level - 1].ForeColor = Color.White;
     }
     
+    /// <summary>
+    /// Обновляет оформление лестницы выигрышей после завершения игры.
+    /// </summary>
+    /// <param name="wantsToTakeMoney">Указывает, решил ли игрок забрать выигрыш.</param>
+    /// <param name="hasWonGame">Указывает, выиграл ли игрок игру полностью.</param>
     private void UpdatePrizeLadderAfterGame(bool wantsToTakeMoney, bool hasWonGame = false)
     {
         Color originalColor = Color.FromArgb(0, 0, 64);
@@ -234,6 +294,9 @@ public partial class GameForm : Form
         }
     }
     
+    /// <summary>
+    /// Обрабатывает изменение размера игровой формы.
+    /// </summary>
     private void GameForm_Resize(object sender, EventArgs e)
     {
         FormScaler.ResizeForm(this, _originalFormSize, _originalControlsBounds);
@@ -241,6 +304,9 @@ public partial class GameForm : Form
         FormScaler.MakeHelpControlsHexagon(3, 4, controls);
     }
 
+    /// <summary>
+    /// Отрисовывает оформление кнопки подсказки.
+    /// </summary>
     private void button_Help_Paint(object sender, PaintEventArgs e)
     {
         Button button = (Button)sender;
@@ -265,6 +331,9 @@ public partial class GameForm : Form
         button.Cursor = Cursors.No;
     }
 
+    /// <summary>
+    /// Отрисовывает рамку панели лестницы выигрышей.
+    /// </summary>
     private void panel_Prizes_Paint(object sender, PaintEventArgs e)
     {
         using Pen pen = new Pen(Color.Gold, 3);
@@ -272,6 +341,10 @@ public partial class GameForm : Form
             panel_Prizes.Width - 5, panel_Prizes.Height - 5);
     }
     
+    /// <summary>
+    /// Воспроизводит звуковой файл.
+    /// </summary>
+    /// <param name="filePath">Путь к звуковому файлу.</param>
     private void PlaySound(string filePath)
     {
         using var audioFile = new AudioFileReader(filePath);

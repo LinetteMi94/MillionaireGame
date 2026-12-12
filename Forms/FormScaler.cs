@@ -2,11 +2,20 @@
 
 namespace MillionaireGame.Forms;
 
+/// <summary>
+/// Предоставляет методы для настройки размеров и расположения элементов форм.
+/// </summary>
 public static class FormScaler
 {
     private static float _scaleX;
     private static float _scaleY;
     
+    /// <summary>
+    /// Настраивает размер шрифта элементов формы в зависимости от её размеров.
+    /// </summary>
+    /// <param name="form">Форма, элементы которой требуют настройки.</param>
+    /// <param name="labelFontSize">Исходный размер шрифта надписей.</param>
+    /// <param name="buttonFontSize">Исходный размер шрифта кнопок.</param>
     public static void AdjustFontSize(Form form, int labelFontSize = 22, int buttonFontSize = 15)
     {
         foreach (Control control in form.Controls)
@@ -23,6 +32,12 @@ public static class FormScaler
         }
     }
     
+    /// <summary>
+    /// Придаёт элементам подсказок форму шестиугольника.
+    /// </summary>
+    /// <param name="x">Горизонтальная координата расположения.</param>
+    /// <param name="y">Вертикальная координата расположения.</param>
+    /// <param name="controls">Список элементов управления для изменения формы.</param>
     public static void MakeHelpControlsHexagon(int x, int y, List<Control> controls)
     {
         foreach (Control control in controls)
@@ -42,6 +57,12 @@ public static class FormScaler
         }
     }
     
+    /// <summary>
+    /// Изменяет размеры и расположение элементов формы при изменении её размера.
+    /// </summary>
+    /// <param name="form">Форма, размеры которой изменяются.</param>
+    /// <param name="originalSize">Исходный размер формы.</param>
+    /// <param name="originalControlsBounds">Исходные координаты и размеры элементов управления.</param>
     public static void ResizeForm(Form form, Size originalSize, Dictionary<Control, Rectangle> originalControlsBounds)
     {
         _scaleX = form.Width*1f/originalSize.Width;

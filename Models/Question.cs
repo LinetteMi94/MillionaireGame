@@ -1,5 +1,8 @@
 ﻿namespace MillionaireGame.Models;
 
+/// <summary>
+/// Представляет игровой вопрос.
+/// </summary>
 public class Question
 {
     public string Text { get; set; }

@@ -2,6 +2,9 @@
 
 namespace MillionaireGame.Forms;
 
+/// <summary>
+/// Главная форма приложения.
+/// </summary>
 public partial class MainForm : Form
 {
     private readonly Size _originalFormSize;
@@ -15,12 +18,18 @@ public partial class MainForm : Form
         foreach (Control control in Controls) { _originalControlsBounds.Add(control, control.Bounds); }
     }
 
+    /// <summary>
+    /// Обрабатывает загрузку главной формы.
+    /// </summary>
     private void MainForm_Load(object sender, EventArgs e)
     {
         List<Control> controls = [button_About, button_Start_Game];
         FormScaler.MakeHelpControlsHexagon(8, 9, controls);
     }
 
+    /// <summary>
+    /// Обрабатывает нажатие кнопки начала игры.
+    /// </summary>
     private void button_Start_Game_Click(object sender, EventArgs e)
     {
         var gameForm = new GameForm("Data/Questions.json");
@@ -29,12 +38,18 @@ public partial class MainForm : Form
         Hide();
     }
 
+    /// <summary>
+    /// Открывает форму с информацией о приложении.
+    /// </summary>
     private void button_About_Click(object sender, EventArgs e)
     {
         var aboutForm = new AboutForm();
         aboutForm.Show();
     }
     
+    /// <summary>
+    /// Отрисовывает оформление кнопки.
+    /// </summary>
     private void button_Paint(object sender, PaintEventArgs e)
     {
         Button button = (Button)sender;
@@ -52,6 +67,9 @@ public partial class MainForm : Form
         e.Graphics.DrawPolygon(pen, points);
     }
     
+    /// <summary>
+    /// Обрабатывает изменение размера главной формы.
+    /// </summary>
     private void MainForm_Resize(object sender, EventArgs e)
     {
         FormScaler.ResizeForm(this, _originalFormSize, _originalControlsBounds);

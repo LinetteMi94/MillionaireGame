@@ -1,5 +1,8 @@
 ﻿namespace MillionaireGame.Forms;
 
+/// <summary>
+/// Форма с информацией о приложении.
+/// </summary>
 public partial class AboutForm : Form
 {
     private readonly Dictionary<Control, Rectangle> _originalControlsBounds = new();
@@ -13,6 +16,9 @@ public partial class AboutForm : Form
         foreach (Control control in Controls) { _originalControlsBounds.Add(control, control.Bounds); }
     }
     
+    /// <summary>
+    /// Обрабатывает загрузку формы.
+    /// </summary>
     private void AboutForm_Load(object sender, EventArgs e)
     {
         label_Title.BackColor = Color.Transparent;
@@ -22,6 +28,9 @@ public partial class AboutForm : Form
         label_Developer.BackColor = Color.Transparent;
     }
     
+    /// <summary>
+    /// Обрабатывает изменение размера формы.
+    /// </summary>
     private void AboutForm_Resize(object sender, EventArgs e)
     {
         FormScaler.ResizeForm(this, _originalFormSize, _originalControlsBounds);

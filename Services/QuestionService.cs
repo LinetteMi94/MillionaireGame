@@ -3,14 +3,12 @@ using MillionaireGame.Models;
 
 namespace MillionaireGame.Services;
 
-public class QuestionService
+public static class QuestionService
 {
-    private const string FileName = "Questions.json";
-    
-    public static List<Question> GetQuestions()
+    public static List<Question> GetQuestions(string fileName)
     {
-        if (!File.Exists(FileName)) return [];
-        var json = File.ReadAllText(FileName);
+        if (!File.Exists(fileName)) return [];
+        var json = File.ReadAllText(fileName);
         return JsonSerializer.Deserialize<List<Question>>(json) ?? [];
     }
 }

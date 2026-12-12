@@ -23,7 +23,7 @@ public partial class MainForm : Form
 
     private void button_Start_Game_Click(object sender, EventArgs e)
     {
-        var gameForm = new GameForm();
+        var gameForm = new GameForm("Data/Questions.json");
         gameForm.FormClosed += (_, _) => Close();
         gameForm.Show();
         Hide();

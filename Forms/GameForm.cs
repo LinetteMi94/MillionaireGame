@@ -7,11 +7,7 @@ namespace MillionaireGame.Forms;
 
 public partial class GameForm : Form
 {
-    private static readonly List<Question> Questions = QuestionService.GetQuestions()
-                        .OrderBy(_ => Random.Shared.Next())
-                        .GroupBy(x => x.Level)
-                        .Select(x => x.First())
-                        .OrderBy(x => x.Level).ToList();
+    private static List<Question> Questions = [];
     private Question _question;
     private int _counter;
     private readonly Size _originalFormSize;
@@ -27,9 +23,14 @@ public partial class GameForm : Form
     private bool _isAudienceAvailable = true;
     private bool _isCallFriendAvailable = true;
     
-    public GameForm()
+    public GameForm(string json)
     {
         InitializeComponent();
+        Questions = QuestionService.GetQuestions(json)
+            .OrderBy(_ => Random.Shared.Next())
+            .GroupBy(x => x.Level)
+            .Select(x => x.First())
+            .OrderBy(x => x.Level).ToList();
         StartPosition = FormStartPosition.CenterScreen;
         _originalFormSize = Size;
         _gameControls = [label_Question, button_Answer_A, button_Answer_B, button_Answer_C, button_Answer_D,

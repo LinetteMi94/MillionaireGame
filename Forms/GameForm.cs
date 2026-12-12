@@ -48,7 +48,7 @@ public partial class GameForm : Form
             label_Prize_Level13, label_Prize_Level14, label_Prize_Level15];
         _helpButtons = [button_FiftyFifty, button_Audience, button_CallFriend];
         _gameOverControls = [label_Winnings];
-        FormScaler.MakeHelpControlsHexagon(3, 4, _helpButtons);
+        FormScaler.MakeButtonsHexagon(3, 4, _helpButtons);
         foreach (Control control in Controls) { _originalControlsBounds.Add(control, control.Bounds); }
         foreach (Control control in _gameOverControls) { control.Visible = false; }
     }
@@ -301,7 +301,7 @@ public partial class GameForm : Form
     {
         FormScaler.ResizeForm(this, _originalFormSize, _originalControlsBounds);
         List<Control> controls = [button_FiftyFifty, button_Audience, button_CallFriend];
-        FormScaler.MakeHelpControlsHexagon(3, 4, controls);
+        FormScaler.MakeButtonsHexagon(3, 4, controls);
     }
 
     /// <summary>
@@ -309,24 +309,12 @@ public partial class GameForm : Form
     /// </summary>
     private void button_Help_Paint(object sender, PaintEventArgs e)
     {
+        FormScaler.HexagonPaint(3, 4, sender, e);
         Button button = (Button)sender;
-        e.Graphics.SmoothingMode = SmoothingMode.AntiAlias;
-        Point[] points =
-        [
-            new (button.Width / 4, 1),
-            new (button.Width * 3 / 4, 1),
-            new (button.Width - 1, button.Height / 2),
-            new (button.Width * 3 / 4, button.Height - 1),
-            new (button.Width / 4, button.Height - 1),
-            new (1, button.Height / 2)
-        ];
-        using Pen pen = new Pen(Color.Gold, 4);
-        e.Graphics.DrawPolygon(pen, points);
-
         if ((button != button_FiftyFifty || _isFiftyFiftyAvailable) &&
             (button != button_Audience || _isAudienceAvailable) &&
             (button != button_CallFriend || _isCallFriendAvailable)) return;
-        using Pen pen2 = new Pen(Color.Gold, 4);
+        using Pen pen = new Pen(Color.Gold, 4);
         e.Graphics.DrawLine(pen, 0, 0, button.Width, button.Height);
         button.Cursor = Cursors.No;
     }

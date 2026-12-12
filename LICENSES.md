@@ -30,11 +30,6 @@ MillionaireGame является учебным проектом на C# и .NET
 | `Wrong_Answer.mp3`            | Wrong Answer 21                         | Tuomas_Data               | https://pixabay.com/sound-effects/film-special-effects-wrong-answer-21-199825/                         | Pixabay Content License | 11.12.2026      |
 | `Applause.mp3`                | Applause Sound Effect                   | 11325622                  | https://pixabay.com/sound-effects/people-applause-sound-effect-240470/                                 | Pixabay Content License | 11.12.2026      |
 | `Help_Button_FiftyFifty.mp3`  | Surprise Sound Effect                   | Phoenix_Connection_Brazil | https://pixabay.com/sound-effects/film-special-effects-surprise-sound-effect-99300/                    | Pixabay Content License | 11.12.2026      |
-| `Corruption_Cast.mp3`         | Dark Spell chant 3                      | Yodguard                  | https://pixabay.com/sound-effects/film-special-effects-dark-spell-chant-3-533018/                      | Pixabay Content License | 13.09.2026      |
-| `Corruption_Impact.mp3`       | Sound Design Elements Impact SFX PS 040 | AudioPapkin               | https://pixabay.com/sound-effects/film-special-effects-sound-design-elements-impact-sfx-ps-040-323083/ | Pixabay Content License | 13.09.2026      |
-| `Curse_Of_The_Abyss_Cast.mp3` | Necromancer spell 2                     | Yodguard                  | https://pixabay.com/sound-effects/horror-necromancer-spell-2-533017/                                   | Pixabay Content License | 13.09.2026      |
-
-
 
 По мере добавления звуков и других сторонних материалов таблица будет дополняться.
 

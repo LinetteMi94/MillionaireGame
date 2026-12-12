@@ -1,0 +1,152 @@
+[
+  {
+    "Text": "Чему равно произведение 8 × 9?",
+    "Level": 1,
+    "Answers": [
+      { "Text": "72", "IsCorrect": true },
+      { "Text": "64", "IsCorrect": false },
+      { "Text": "81", "IsCorrect": false },
+      { "Text": "63", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто написал сказку «Сказка о рыбаке и рыбке»?",
+    "Level": 2,
+    "Answers": [
+      { "Text": "Александр Пушкин", "IsCorrect": true },
+      { "Text": "Пётр Ершов", "IsCorrect": false },
+      { "Text": "Иван Крылов", "IsCorrect": false },
+      { "Text": "Самуил Маршак", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется воображаемая линия, делящая Землю на Северное и Южное полушария?",
+    "Level": 3,
+    "Answers": [
+      { "Text": "Экватор", "IsCorrect": true },
+      { "Text": "Меридиан", "IsCorrect": false },
+      { "Text": "Тропик", "IsCorrect": false },
+      { "Text": "Полярный круг", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется часть слова, которая стоит перед корнем?",
+    "Level": 4,
+    "Answers": [
+      { "Text": "Приставка", "IsCorrect": true },
+      { "Text": "Суффикс", "IsCorrect": false },
+      { "Text": "Окончание", "IsCorrect": false },
+      { "Text": "Основа", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое животное является млекопитающим?",
+    "Level": 5,
+    "Answers": [
+      { "Text": "Дельфин", "IsCorrect": true },
+      { "Text": "Акула", "IsCorrect": false },
+      { "Text": "Осьминог", "IsCorrect": false },
+      { "Text": "Медуза", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Чему равна треть от 27?",
+    "Level": 6,
+    "Answers": [
+      { "Text": "9", "IsCorrect": true },
+      { "Text": "8", "IsCorrect": false },
+      { "Text": "6", "IsCorrect": false },
+      { "Text": "12", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто написал басню «Стрекоза и Муравей»?",
+    "Level": 7,
+    "Answers": [
+      { "Text": "Иван Крылов", "IsCorrect": true },
+      { "Text": "Александр Пушкин", "IsCorrect": false },
+      { "Text": "Лев Толстой", "IsCorrect": false },
+      { "Text": "Николай Некрасов", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какой орган человека перекачивает кровь?",
+    "Level": 8,
+    "Answers": [
+      { "Text": "Сердце", "IsCorrect": true },
+      { "Text": "Лёгкие", "IsCorrect": false },
+      { "Text": "Желудок", "IsCorrect": false },
+      { "Text": "Печень", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое слово является однокоренным к слову «лес»?",
+    "Level": 9,
+    "Answers": [
+      { "Text": "Лесник", "IsCorrect": true },
+      { "Text": "Лестница", "IsCorrect": false },
+      { "Text": "Лиса", "IsCorrect": false },
+      { "Text": "Лист", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Чему равна площадь прямоугольника со сторонами 9 см и 6 см?",
+    "Level": 10,
+    "Answers": [
+      { "Text": "54 см²", "IsCorrect": true },
+      { "Text": "30 см²", "IsCorrect": false },
+      { "Text": "15 см²", "IsCorrect": false },
+      { "Text": "48 см²", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое произведение написал Николай Носов?",
+    "Level": 11,
+    "Answers": [
+      { "Text": "«Приключения Незнайки и его друзей»", "IsCorrect": true },
+      { "Text": "«Конёк-Горбунок»", "IsCorrect": false },
+      { "Text": "«Алиса в Стране Чудес»", "IsCorrect": false },
+      { "Text": "«Изумрудный город»", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется наука, изучающая растения?",
+    "Level": 12,
+    "Answers": [
+      { "Text": "Ботаника", "IsCorrect": true },
+      { "Text": "Зоология", "IsCorrect": false },
+      { "Text": "Астрономия", "IsCorrect": false },
+      { "Text": "Геология", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "В каком году произошло Крещение Руси?",
+    "Level": 13,
+    "Answers": [
+      { "Text": "988", "IsCorrect": true },
+      { "Text": "862", "IsCorrect": false },
+      { "Text": "1147", "IsCorrect": false },
+      { "Text": "1240", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется жанр произведения, в котором животные часто выступают героями, а в конце содержится нравоучение?",
+    "Level": 14,
+    "Answers": [
+      { "Text": "Басня", "IsCorrect": true },
+      { "Text": "Былина", "IsCorrect": false },
+      { "Text": "Рассказ", "IsCorrect": false },
+      { "Text": "Загадка", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Улитка ползёт по дереву высотой 12 метров. За день она поднимается на 4 метра, а за ночь спускается на 2 метра. За сколько дней она доберётся до вершины?",
+    "Level": 15,
+    "Answers": [
+      { "Text": "5", "IsCorrect": true },
+      { "Text": "6", "IsCorrect": false },
+      { "Text": "4", "IsCorrect": false },
+      { "Text": "7", "IsCorrect": false }
+    ]
+  }
+]

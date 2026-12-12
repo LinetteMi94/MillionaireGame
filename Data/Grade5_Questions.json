@@ -1,0 +1,152 @@
+﻿[
+  {
+    "Text": "Чему равно 144 : 12?",
+    "Level": 1,
+    "Answers": [
+      { "Text": "12", "IsCorrect": true },
+      { "Text": "14", "IsCorrect": false },
+      { "Text": "10", "IsCorrect": false },
+      { "Text": "16", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как по-английски будет «завтрак»?",
+    "Level": 2,
+    "Answers": [
+      { "Text": "Breakfast", "IsCorrect": true },
+      { "Text": "Dinner", "IsCorrect": false },
+      { "Text": "Lunch", "IsCorrect": false },
+      { "Text": "Supper", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как назывались первые люди, которые жили охотой и собирательством?",
+    "Level": 3,
+    "Answers": [
+      { "Text": "Первобытные люди", "IsCorrect": true },
+      { "Text": "Рыцари", "IsCorrect": false },
+      { "Text": "Крестьяне", "IsCorrect": false },
+      { "Text": "Купцы", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется главная часть слова, общая для родственных слов?",
+    "Level": 4,
+    "Answers": [
+      { "Text": "Корень", "IsCorrect": true },
+      { "Text": "Приставка", "IsCorrect": false },
+      { "Text": "Суффикс", "IsCorrect": false },
+      { "Text": "Окончание", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какой материк является самым большим на Земле?",
+    "Level": 5,
+    "Answers": [
+      { "Text": "Евразия", "IsCorrect": true },
+      { "Text": "Африка", "IsCorrect": false },
+      { "Text": "Северная Америка", "IsCorrect": false },
+      { "Text": "Антарктида", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется устройство компьютера, с помощью которого вводят текст?",
+    "Level": 6,
+    "Answers": [
+      { "Text": "Клавиатура", "IsCorrect": true },
+      { "Text": "Монитор", "IsCorrect": false },
+      { "Text": "Принтер", "IsCorrect": false },
+      { "Text": "Колонки", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто написал произведение «Приключения Тома Сойера»?",
+    "Level": 7,
+    "Answers": [
+      { "Text": "Марк Твен", "IsCorrect": true },
+      { "Text": "Джек Лондон", "IsCorrect": false },
+      { "Text": "Жюль Верн", "IsCorrect": false },
+      { "Text": "Даниэль Дефо", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какой орган растения поглощает воду и минеральные вещества из почвы?",
+    "Level": 8,
+    "Answers": [
+      { "Text": "Корень", "IsCorrect": true },
+      { "Text": "Лист", "IsCorrect": false },
+      { "Text": "Цветок", "IsCorrect": false },
+      { "Text": "Плод", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Выбери правильный вариант: My brother ___ football every Sunday.",
+    "Level": 9,
+    "Answers": [
+      { "Text": "plays", "IsCorrect": true },
+      { "Text": "play", "IsCorrect": false },
+      { "Text": "playing", "IsCorrect": false },
+      { "Text": "is play", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называлась письменность Древнего Египта, состоявшая из рисунков и знаков?",
+    "Level": 10,
+    "Answers": [
+      { "Text": "Иероглифы", "IsCorrect": true },
+      { "Text": "Кириллица", "IsCorrect": false },
+      { "Text": "Клинопись", "IsCorrect": false },
+      { "Text": "Латиница", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется масштаб, записанный в виде 1 : 100 000?",
+    "Level": 11,
+    "Answers": [
+      { "Text": "Численный", "IsCorrect": true },
+      { "Text": "Именованный", "IsCorrect": false },
+      { "Text": "Линейный", "IsCorrect": false },
+      { "Text": "Цветовой", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется наименьшая структурная единица живого организма?",
+    "Level": 12,
+    "Answers": [
+      { "Text": "Клетка", "IsCorrect": true },
+      { "Text": "Орган", "IsCorrect": false },
+      { "Text": "Ткань", "IsCorrect": false },
+      { "Text": "Система органов", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется алгоритм, в котором команды выполняются одна за другой?",
+    "Level": 13,
+    "Answers": [
+      { "Text": "Линейный", "IsCorrect": true },
+      { "Text": "Циклический", "IsCorrect": false },
+      { "Text": "Разветвляющийся", "IsCorrect": false },
+      { "Text": "Случайный", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое число является простым?",
+    "Level": 14,
+    "Answers": [
+      { "Text": "29", "IsCorrect": true },
+      { "Text": "21", "IsCorrect": false },
+      { "Text": "27", "IsCorrect": false },
+      { "Text": "33", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как назывался город-государство в Древней Греции?",
+    "Level": 15,
+    "Answers": [
+      { "Text": "Полис", "IsCorrect": true },
+      { "Text": "Форум", "IsCorrect": false },
+      { "Text": "Колизей", "IsCorrect": false },
+      { "Text": "Акведук", "IsCorrect": false }
+    ]
+  }
+]

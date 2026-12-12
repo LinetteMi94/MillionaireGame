@@ -1,0 +1,152 @@
+﻿[
+  {
+    "Text": "Чему равна производная функции f(x) = x²?",
+    "Level": 1,
+    "Answers": [
+      { "Text": "2x", "IsCorrect": true },
+      { "Text": "x", "IsCorrect": false },
+      { "Text": "2", "IsCorrect": false },
+      { "Text": "x³", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется процесс деления клеток, при котором образуются две генетически одинаковые дочерние клетки?",
+    "Level": 2,
+    "Answers": [
+      { "Text": "Митоз", "IsCorrect": true },
+      { "Text": "Мейоз", "IsCorrect": false },
+      { "Text": "Оплодотворение", "IsCorrect": false },
+      { "Text": "Мутация", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какой химический элемент имеет порядковый номер 6?",
+    "Level": 3,
+    "Answers": [
+      { "Text": "Углерод", "IsCorrect": true },
+      { "Text": "Кислород", "IsCorrect": false },
+      { "Text": "Азот", "IsCorrect": false },
+      { "Text": "Бор", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется геометрическое тело, у которого два основания являются равными кругами?",
+    "Level": 4,
+    "Answers": [
+      { "Text": "Цилиндр", "IsCorrect": true },
+      { "Text": "Конус", "IsCorrect": false },
+      { "Text": "Пирамида", "IsCorrect": false },
+      { "Text": "Шар", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто написал роман «Преступление и наказание»?",
+    "Level": 5,
+    "Answers": [
+      { "Text": "Фёдор Достоевский", "IsCorrect": true },
+      { "Text": "Лев Толстой", "IsCorrect": false },
+      { "Text": "Иван Тургенев", "IsCorrect": false },
+      { "Text": "Антон Чехов", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется физическая величина, равная произведению массы тела на его ускорение?",
+    "Level": 6,
+    "Answers": [
+      { "Text": "Сила", "IsCorrect": true },
+      { "Text": "Импульс", "IsCorrect": false },
+      { "Text": "Работа", "IsCorrect": false },
+      { "Text": "Мощность", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется форма государственного устройства, при которой части государства обладают определённой самостоятельностью?",
+    "Level": 7,
+    "Answers": [
+      { "Text": "Федерация", "IsCorrect": true },
+      { "Text": "Унитарное государство", "IsCorrect": false },
+      { "Text": "Монархия", "IsCorrect": false },
+      { "Text": "Конфедерация", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Выбери правильную форму: By the time we arrived, the train ___.",
+    "Level": 8,
+    "Answers": [
+      { "Text": "had left", "IsCorrect": true },
+      { "Text": "has left", "IsCorrect": false },
+      { "Text": "leaves", "IsCorrect": false },
+      { "Text": "will leave", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется процесс, при котором вода проходит через полупроницаемую мембрану в сторону раствора с большей концентрацией растворённых веществ?",
+    "Level": 9,
+    "Answers": [
+      { "Text": "Осмос", "IsCorrect": true },
+      { "Text": "Диффузия", "IsCorrect": false },
+      { "Text": "Испарение", "IsCorrect": false },
+      { "Text": "Электролиз", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется экономическая система, основанная на частной собственности и рыночном обмене?",
+    "Level": 10,
+    "Answers": [
+      { "Text": "Рыночная экономика", "IsCorrect": true },
+      { "Text": "Натуральное хозяйство", "IsCorrect": false },
+      { "Text": "Командная экономика", "IsCorrect": false },
+      { "Text": "Традиционное хозяйство", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое событие произошло в России в 1861 году?",
+    "Level": 11,
+    "Answers": [
+      { "Text": "Отмена крепостного права", "IsCorrect": true },
+      { "Text": "Начало Первой мировой войны", "IsCorrect": false },
+      { "Text": "Восстание декабристов", "IsCorrect": false },
+      { "Text": "Отмена монархии", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется алгоритм, в котором одни действия могут повторяться несколько раз?",
+    "Level": 12,
+    "Answers": [
+      { "Text": "Циклический", "IsCorrect": true },
+      { "Text": "Линейный", "IsCorrect": false },
+      { "Text": "Разветвляющийся", "IsCorrect": false },
+      { "Text": "Случайный", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется расстояние от точки до прямой, измеренное по перпендикуляру?",
+    "Level": 13,
+    "Answers": [
+      { "Text": "Длина перпендикуляра", "IsCorrect": true },
+      { "Text": "Длина медианы", "IsCorrect": false },
+      { "Text": "Длина биссектрисы", "IsCorrect": false },
+      { "Text": "Длина хорды", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется изменение направления распространения света при переходе из одной среды в другую?",
+    "Level": 14,
+    "Answers": [
+      { "Text": "Преломление", "IsCorrect": true },
+      { "Text": "Отражение", "IsCorrect": false },
+      { "Text": "Дисперсия", "IsCorrect": false },
+      { "Text": "Интерференция", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется взаимодействие организмов, при котором оба организма получают пользу?",
+    "Level": 15,
+    "Answers": [
+      { "Text": "Мутуализм", "IsCorrect": true },
+      { "Text": "Паразитизм", "IsCorrect": false },
+      { "Text": "Хищничество", "IsCorrect": false },
+      { "Text": "Конкуренция", "IsCorrect": false }
+    ]
+  }
+]

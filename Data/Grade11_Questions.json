@@ -1,0 +1,152 @@
+﻿[
+  {
+    "Text": "Чему равен интеграл функции 2x на отрезке от 0 до 3?",
+    "Level": 1,
+    "Answers": [
+      { "Text": "9", "IsCorrect": true },
+      { "Text": "6", "IsCorrect": false },
+      { "Text": "12", "IsCorrect": false },
+      { "Text": "18", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется молекула, хранящая наследственную информацию организма?",
+    "Level": 2,
+    "Answers": [
+      { "Text": "ДНК", "IsCorrect": true },
+      { "Text": "АТФ", "IsCorrect": false },
+      { "Text": "Глюкоза", "IsCorrect": false },
+      { "Text": "Гемоглобин", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какой газ выделяется на катоде при электролизе водного раствора сульфата натрия с инертными электродами?",
+    "Level": 3,
+    "Answers": [
+      { "Text": "Водород", "IsCorrect": true },
+      { "Text": "Кислород", "IsCorrect": false },
+      { "Text": "Азот", "IsCorrect": false },
+      { "Text": "Сернистый газ", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется явление возникновения ЭДС в контуре при изменении магнитного потока через него?",
+    "Level": 4,
+    "Answers": [
+      { "Text": "Электромагнитная индукция", "IsCorrect": true },
+      { "Text": "Электростатическая индукция", "IsCorrect": false },
+      { "Text": "Фотоэффект", "IsCorrect": false },
+      { "Text": "Дисперсия", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто является автором романа «Мастер и Маргарита»?",
+    "Level": 5,
+    "Answers": [
+      { "Text": "Михаил Булгаков", "IsCorrect": true },
+      { "Text": "Борис Пастернак", "IsCorrect": false },
+      { "Text": "Максим Горький", "IsCorrect": false },
+      { "Text": "Александр Куприн", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется форма правления, при которой глава государства избирается на определённый срок?",
+    "Level": 6,
+    "Answers": [
+      { "Text": "Республика", "IsCorrect": true },
+      { "Text": "Монархия", "IsCorrect": false },
+      { "Text": "Теократия", "IsCorrect": false },
+      { "Text": "Империя", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Выбери правильную форму: If she had studied harder, she ___ the exam.",
+    "Level": 7,
+    "Answers": [
+      { "Text": "would have passed", "IsCorrect": true },
+      { "Text": "will pass", "IsCorrect": false },
+      { "Text": "would pass", "IsCorrect": false },
+      { "Text": "passed", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется процесс образования половых клеток?",
+    "Level": 8,
+    "Answers": [
+      { "Text": "Гаметогенез", "IsCorrect": true },
+      { "Text": "Митоз", "IsCorrect": false },
+      { "Text": "Фотосинтез", "IsCorrect": false },
+      { "Text": "Трансляция", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется экономическое явление, при котором одновременно наблюдаются инфляция и спад производства?",
+    "Level": 9,
+    "Answers": [
+      { "Text": "Стагфляция", "IsCorrect": true },
+      { "Text": "Дефляция", "IsCorrect": false },
+      { "Text": "Девальвация", "IsCorrect": false },
+      { "Text": "Рецессия", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется географическая оболочка Земли, в которой взаимодействуют атмосфера, гидросфера, литосфера и биосфера?",
+    "Level": 10,
+    "Answers": [
+      { "Text": "Географическая оболочка", "IsCorrect": true },
+      { "Text": "Мантия", "IsCorrect": false },
+      { "Text": "Ядро Земли", "IsCorrect": false },
+      { "Text": "Стратосфера", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое событие стало началом перестройки в СССР?",
+    "Level": 11,
+    "Answers": [
+      { "Text": "Приход к власти Михаила Горбачёва в 1985 году", "IsCorrect": true },
+      { "Text": "Распад СССР в 1991 году", "IsCorrect": false },
+      { "Text": "XX съезд КПСС в 1956 году", "IsCorrect": false },
+      { "Text": "Полёт Юрия Гагарина в 1961 году", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется способ шифрования, при котором символы заменяются другими символами по определённому правилу?",
+    "Level": 12,
+    "Answers": [
+      { "Text": "Шифр замены", "IsCorrect": true },
+      { "Text": "Сжатие данных", "IsCorrect": false },
+      { "Text": "Архивация", "IsCorrect": false },
+      { "Text": "Декомпозиция", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется геометрическое место точек пространства, равноудалённых от одной заданной точки?",
+    "Level": 13,
+    "Answers": [
+      { "Text": "Сфера", "IsCorrect": true },
+      { "Text": "Конус", "IsCorrect": false },
+      { "Text": "Цилиндр", "IsCorrect": false },
+      { "Text": "Плоскость", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется минимальная энергия, необходимая для начала химической реакции?",
+    "Level": 14,
+    "Answers": [
+      { "Text": "Энергия активации", "IsCorrect": true },
+      { "Text": "Внутренняя энергия", "IsCorrect": false },
+      { "Text": "Энергия связи", "IsCorrect": false },
+      { "Text": "Энергия ионизации", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется правовой принцип, согласно которому человек считается невиновным, пока его вина не доказана в установленном законом порядке?",
+    "Level": 15,
+    "Answers": [
+      { "Text": "Презумпция невиновности", "IsCorrect": true },
+      { "Text": "Равенство перед законом", "IsCorrect": false },
+      { "Text": "Свобода договора", "IsCorrect": false },
+      { "Text": "Обратная сила закона", "IsCorrect": false }
+    ]
+  }
+]

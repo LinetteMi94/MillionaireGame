@@ -1,0 +1,152 @@
+[
+  {
+    "Text": "Сколько лап у кошки?",
+    "Level": 1,
+    "Answers": [
+      { "Text": "Четыре", "IsCorrect": true },
+      { "Text": "Две", "IsCorrect": false },
+      { "Text": "Шесть", "IsCorrect": false },
+      { "Text": "Восемь", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какого цвета трава летом?",
+    "Level": 2,
+    "Answers": [
+      { "Text": "Зелёного", "IsCorrect": true },
+      { "Text": "Синего", "IsCorrect": false },
+      { "Text": "Красного", "IsCorrect": false },
+      { "Text": "Белого", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое животное говорит «му»?",
+    "Level": 3,
+    "Answers": [
+      { "Text": "Корова", "IsCorrect": true },
+      { "Text": "Кошка", "IsCorrect": false },
+      { "Text": "Собака", "IsCorrect": false },
+      { "Text": "Лошадь", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Сколько дней в неделе?",
+    "Level": 4,
+    "Answers": [
+      { "Text": "Семь", "IsCorrect": true },
+      { "Text": "Пять", "IsCorrect": false },
+      { "Text": "Десять", "IsCorrect": false },
+      { "Text": "Двенадцать", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется детёныш собаки?",
+    "Level": 5,
+    "Answers": [
+      { "Text": "Щенок", "IsCorrect": true },
+      { "Text": "Котёнок", "IsCorrect": false },
+      { "Text": "Жеребёнок", "IsCorrect": false },
+      { "Text": "Телёнок", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Что растёт на яблоне?",
+    "Level": 6,
+    "Answers": [
+      { "Text": "Яблоки", "IsCorrect": true },
+      { "Text": "Груши", "IsCorrect": false },
+      { "Text": "Сливы", "IsCorrect": false },
+      { "Text": "Вишни", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое время года наступает после зимы?",
+    "Level": 7,
+    "Answers": [
+      { "Text": "Весна", "IsCorrect": true },
+      { "Text": "Лето", "IsCorrect": false },
+      { "Text": "Осень", "IsCorrect": false },
+      { "Text": "Зима", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Сколько пальцев на двух руках?",
+    "Level": 8,
+    "Answers": [
+      { "Text": "Десять", "IsCorrect": true },
+      { "Text": "Пять", "IsCorrect": false },
+      { "Text": "Восемь", "IsCorrect": false },
+      { "Text": "Двенадцать", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какая птица не умеет летать?",
+    "Level": 9,
+    "Answers": [
+      { "Text": "Пингвин", "IsCorrect": true },
+      { "Text": "Воробей", "IsCorrect": false },
+      { "Text": "Ласточка", "IsCorrect": false },
+      { "Text": "Голубь", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется дом пчёл?",
+    "Level": 10,
+    "Answers": [
+      { "Text": "Улей", "IsCorrect": true },
+      { "Text": "Нора", "IsCorrect": false },
+      { "Text": "Берлога", "IsCorrect": false },
+      { "Text": "Гнездо", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какой транспорт едет по рельсам?",
+    "Level": 11,
+    "Answers": [
+      { "Text": "Поезд", "IsCorrect": true },
+      { "Text": "Самолёт", "IsCorrect": false },
+      { "Text": "Автобус", "IsCorrect": false },
+      { "Text": "Велосипед", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется замёрзшая вода?",
+    "Level": 12,
+    "Answers": [
+      { "Text": "Лёд", "IsCorrect": true },
+      { "Text": "Пар", "IsCorrect": false },
+      { "Text": "Дым", "IsCorrect": false },
+      { "Text": "Дождь", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какой формы у большинства окон?",
+    "Level": 13,
+    "Answers": [
+      { "Text": "Прямоугольной", "IsCorrect": true },
+      { "Text": "Круглой", "IsCorrect": false },
+      { "Text": "Треугольной", "IsCorrect": false },
+      { "Text": "Овальной", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое животное называют царём зверей?",
+    "Level": 14,
+    "Answers": [
+      { "Text": "Лев", "IsCorrect": true },
+      { "Text": "Слон", "IsCorrect": false },
+      { "Text": "Медведь", "IsCorrect": false },
+      { "Text": "Волк", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Сколько месяцев в одном году?",
+    "Level": 15,
+    "Answers": [
+      { "Text": "Двенадцать", "IsCorrect": true },
+      { "Text": "Десять", "IsCorrect": false },
+      { "Text": "Одиннадцать", "IsCorrect": false },
+      { "Text": "Семь", "IsCorrect": false }
+    ]
+  }
+]

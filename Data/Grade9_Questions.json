@@ -1,0 +1,152 @@
+﻿[
+  {
+    "Text": "Реши уравнение: x² - 25 = 0. Какой из вариантов содержит оба корня?",
+    "Level": 1,
+    "Answers": [
+      { "Text": "-5 и 5", "IsCorrect": true },
+      { "Text": "0 и 5", "IsCorrect": false },
+      { "Text": "-25 и 25", "IsCorrect": false },
+      { "Text": "5 и 25", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется основной закон Российской Федерации?",
+    "Level": 2,
+    "Answers": [
+      { "Text": "Конституция", "IsCorrect": true },
+      { "Text": "Гражданский кодекс", "IsCorrect": false },
+      { "Text": "Уголовный кодекс", "IsCorrect": false },
+      { "Text": "Декларация", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется сила, с которой Земля притягивает к себе тела?",
+    "Level": 3,
+    "Answers": [
+      { "Text": "Сила тяжести", "IsCorrect": true },
+      { "Text": "Сила трения", "IsCorrect": false },
+      { "Text": "Сила упругости", "IsCorrect": false },
+      { "Text": "Сила Архимеда", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какой газ выделяется при взаимодействии цинка с соляной кислотой?",
+    "Level": 4,
+    "Answers": [
+      { "Text": "Водород", "IsCorrect": true },
+      { "Text": "Кислород", "IsCorrect": false },
+      { "Text": "Азот", "IsCorrect": false },
+      { "Text": "Углекислый газ", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто написал роман «Герой нашего времени»?",
+    "Level": 5,
+    "Answers": [
+      { "Text": "Михаил Лермонтов", "IsCorrect": true },
+      { "Text": "Александр Пушкин", "IsCorrect": false },
+      { "Text": "Николай Гоголь", "IsCorrect": false },
+      { "Text": "Иван Тургенев", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется треугольник, у которого все стороны имеют разную длину?",
+    "Level": 6,
+    "Answers": [
+      { "Text": "Разносторонний", "IsCorrect": true },
+      { "Text": "Равносторонний", "IsCorrect": false },
+      { "Text": "Равнобедренный", "IsCorrect": false },
+      { "Text": "Прямоугольный", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Что такое спрос в экономике?",
+    "Level": 7,
+    "Answers": [
+      { "Text": "Желание и возможность купить товар", "IsCorrect": true },
+      { "Text": "Количество произведённых товаров", "IsCorrect": false },
+      { "Text": "Доход предприятия", "IsCorrect": false },
+      { "Text": "Расходы государства", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какой орган отвечает за производство инсулина?",
+    "Level": 8,
+    "Answers": [
+      { "Text": "Поджелудочная железа", "IsCorrect": true },
+      { "Text": "Печень", "IsCorrect": false },
+      { "Text": "Щитовидная железа", "IsCorrect": false },
+      { "Text": "Надпочечники", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Выбери правильный вариант: If I ___ more time, I would learn another language.",
+    "Level": 9,
+    "Answers": [
+      { "Text": "had", "IsCorrect": true },
+      { "Text": "have", "IsCorrect": false },
+      { "Text": "will have", "IsCorrect": false },
+      { "Text": "has", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется процесс, при котором спрос на товар превышает его предложение?",
+    "Level": 10,
+    "Answers": [
+      { "Text": "Дефицит", "IsCorrect": true },
+      { "Text": "Избыток", "IsCorrect": false },
+      { "Text": "Инфляция", "IsCorrect": false },
+      { "Text": "Конкуренция", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "В каком году началась Великая Отечественная война?",
+    "Level": 11,
+    "Answers": [
+      { "Text": "1941", "IsCorrect": true },
+      { "Text": "1939", "IsCorrect": false },
+      { "Text": "1940", "IsCorrect": false },
+      { "Text": "1945", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется прибор для измерения электрического напряжения?",
+    "Level": 12,
+    "Answers": [
+      { "Text": "Вольтметр", "IsCorrect": true },
+      { "Text": "Амперметр", "IsCorrect": false },
+      { "Text": "Омметр", "IsCorrect": false },
+      { "Text": "Динамометр", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется химическая связь, возникающая благодаря образованию общих электронных пар?",
+    "Level": 13,
+    "Answers": [
+      { "Text": "Ковалентная", "IsCorrect": true },
+      { "Text": "Ионная", "IsCorrect": false },
+      { "Text": "Металлическая", "IsCorrect": false },
+      { "Text": "Водородная", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Гражданин обнаружил, что в магазине ему продали товар с заводским браком. Какое право позволяет ему требовать возврата денег или замены товара?",
+    "Level": 14,
+    "Answers": [
+      { "Text": "Право потребителя", "IsCorrect": true },
+      { "Text": "Избирательное право", "IsCorrect": false },
+      { "Text": "Право на образование", "IsCorrect": false },
+      { "Text": "Право на труд", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется процесс устойчивого повышения общего уровня цен на товары и услуги в экономике?",
+    "Level": 15,
+    "Answers": [
+      { "Text": "Инфляция", "IsCorrect": true },
+      { "Text": "Девальвация", "IsCorrect": false },
+      { "Text": "Дефляция", "IsCorrect": false },
+      { "Text": "Стагнация", "IsCorrect": false }
+    ]
+  }
+]

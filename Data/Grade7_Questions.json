@@ -1,0 +1,152 @@
+﻿[
+  {
+    "Text": "Реши уравнение: 3x + 5 = 20.",
+    "Level": 1,
+    "Answers": [
+      { "Text": "5", "IsCorrect": true },
+      { "Text": "3", "IsCorrect": false },
+      { "Text": "10", "IsCorrect": false },
+      { "Text": "15", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется угол, равный 90°?",
+    "Level": 2,
+    "Answers": [
+      { "Text": "Прямой", "IsCorrect": true },
+      { "Text": "Острый", "IsCorrect": false },
+      { "Text": "Тупой", "IsCorrect": false },
+      { "Text": "Развёрнутый", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется единица измерения силы в Международной системе единиц?",
+    "Level": 3,
+    "Answers": [
+      { "Text": "Ньютон", "IsCorrect": true },
+      { "Text": "Джоуль", "IsCorrect": false },
+      { "Text": "Ватт", "IsCorrect": false },
+      { "Text": "Паскаль", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как обозначается химический элемент кислород?",
+    "Level": 4,
+    "Answers": [
+      { "Text": "O", "IsCorrect": true },
+      { "Text": "H", "IsCorrect": false },
+      { "Text": "C", "IsCorrect": false },
+      { "Text": "N", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто написал роман «Капитанская дочка»?",
+    "Level": 5,
+    "Answers": [
+      { "Text": "Александр Пушкин", "IsCorrect": true },
+      { "Text": "Михаил Лермонтов", "IsCorrect": false },
+      { "Text": "Николай Гоголь", "IsCorrect": false },
+      { "Text": "Иван Тургенев", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется треугольник, у которого две стороны равны?",
+    "Level": 6,
+    "Answers": [
+      { "Text": "Равнобедренный", "IsCorrect": true },
+      { "Text": "Равносторонний", "IsCorrect": false },
+      { "Text": "Прямоугольный", "IsCorrect": false },
+      { "Text": "Разносторонний", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется прибор для измерения температуры?",
+    "Level": 7,
+    "Answers": [
+      { "Text": "Термометр", "IsCorrect": true },
+      { "Text": "Барометр", "IsCorrect": false },
+      { "Text": "Динамометр", "IsCorrect": false },
+      { "Text": "Амперметр", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется мельчайшая частица химического элемента, сохраняющая его свойства?",
+    "Level": 8,
+    "Answers": [
+      { "Text": "Атом", "IsCorrect": true },
+      { "Text": "Молекула", "IsCorrect": false },
+      { "Text": "Клетка", "IsCorrect": false },
+      { "Text": "Ион", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Выбери правильный вариант: If it rains, we ___ at home.",
+    "Level": 9,
+    "Answers": [
+      { "Text": "will stay", "IsCorrect": true },
+      { "Text": "stayed", "IsCorrect": false },
+      { "Text": "stays", "IsCorrect": false },
+      { "Text": "staying", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется процесс образования органических веществ из неорганических на свету у растений?",
+    "Level": 10,
+    "Answers": [
+      { "Text": "Фотосинтез", "IsCorrect": true },
+      { "Text": "Дыхание", "IsCorrect": false },
+      { "Text": "Испарение", "IsCorrect": false },
+      { "Text": "Брожение", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "В каком году началось правление Петра I как единоличного царя?",
+    "Level": 11,
+    "Answers": [
+      { "Text": "1696", "IsCorrect": true },
+      { "Text": "1682", "IsCorrect": false },
+      { "Text": "1700", "IsCorrect": false },
+      { "Text": "1721", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется отношение пути ко времени движения?",
+    "Level": 12,
+    "Answers": [
+      { "Text": "Скорость", "IsCorrect": true },
+      { "Text": "Ускорение", "IsCorrect": false },
+      { "Text": "Сила", "IsCorrect": false },
+      { "Text": "Масса", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется химическая формула воды?",
+    "Level": 13,
+    "Answers": [
+      { "Text": "H₂O", "IsCorrect": true },
+      { "Text": "CO₂", "IsCorrect": false },
+      { "Text": "O₂", "IsCorrect": false },
+      { "Text": "NaCl", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Чему равна сумма внутренних углов треугольника на евклидовой плоскости?",
+    "Level": 14,
+    "Answers": [
+      { "Text": "180°", "IsCorrect": true },
+      { "Text": "90°", "IsCorrect": false },
+      { "Text": "270°", "IsCorrect": false },
+      { "Text": "360°", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется явление, при котором тело сохраняет состояние покоя или равномерного прямолинейного движения, если на него не действуют другие тела или их действие скомпенсировано?",
+    "Level": 15,
+    "Answers": [
+      { "Text": "Инерция", "IsCorrect": true },
+      { "Text": "Диффузия", "IsCorrect": false },
+      { "Text": "Деформация", "IsCorrect": false },
+      { "Text": "Испарение", "IsCorrect": false }
+    ]
+  }
+]

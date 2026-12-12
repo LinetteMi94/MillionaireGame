@@ -1,0 +1,152 @@
+﻿[
+  {
+    "Text": "Чему равно 125 × 4?",
+    "Level": 1,
+    "Answers": [
+      { "Text": "500", "IsCorrect": true },
+      { "Text": "450", "IsCorrect": false },
+      { "Text": "525", "IsCorrect": false },
+      { "Text": "400", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как по-английски будет «среда»?",
+    "Level": 2,
+    "Answers": [
+      { "Text": "Wednesday", "IsCorrect": true },
+      { "Text": "Thursday", "IsCorrect": false },
+      { "Text": "Tuesday", "IsCorrect": false },
+      { "Text": "Sunday", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто написал сказку «Аленький цветочек»?",
+    "Level": 3,
+    "Answers": [
+      { "Text": "Сергей Аксаков", "IsCorrect": true },
+      { "Text": "Павел Бажов", "IsCorrect": false },
+      { "Text": "Пётр Ершов", "IsCorrect": false },
+      { "Text": "Александр Пушкин", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какая часть речи обозначает действие предмета?",
+    "Level": 4,
+    "Answers": [
+      { "Text": "Глагол", "IsCorrect": true },
+      { "Text": "Существительное", "IsCorrect": false },
+      { "Text": "Прилагательное", "IsCorrect": false },
+      { "Text": "Числительное", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется самая большая природная зона России?",
+    "Level": 5,
+    "Answers": [
+      { "Text": "Тайга", "IsCorrect": true },
+      { "Text": "Степь", "IsCorrect": false },
+      { "Text": "Тундра", "IsCorrect": false },
+      { "Text": "Пустыня", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое слово означает «библиотека»?",
+    "Level": 6,
+    "Answers": [
+      { "Text": "Library", "IsCorrect": true },
+      { "Text": "Bookshop", "IsCorrect": false },
+      { "Text": "Classroom", "IsCorrect": false },
+      { "Text": "Kitchen", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Сколько минут составляют 3 часа 20 минут?",
+    "Level": 7,
+    "Answers": [
+      { "Text": "200", "IsCorrect": true },
+      { "Text": "180", "IsCorrect": false },
+      { "Text": "220", "IsCorrect": false },
+      { "Text": "320", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какой материк пересекают все меридианы?",
+    "Level": 8,
+    "Answers": [
+      { "Text": "Антарктида", "IsCorrect": true },
+      { "Text": "Африка", "IsCorrect": false },
+      { "Text": "Австралия", "IsCorrect": false },
+      { "Text": "Южная Америка", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Выбери правильный вариант: She ___ my sister.",
+    "Level": 9,
+    "Answers": [
+      { "Text": "is", "IsCorrect": true },
+      { "Text": "am", "IsCorrect": false },
+      { "Text": "are", "IsCorrect": false },
+      { "Text": "be", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "В каком году произошла Куликовская битва?",
+    "Level": 10,
+    "Answers": [
+      { "Text": "1380", "IsCorrect": true },
+      { "Text": "1242", "IsCorrect": false },
+      { "Text": "1480", "IsCorrect": false },
+      { "Text": "1612", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется число, которое делят?",
+    "Level": 11,
+    "Answers": [
+      { "Text": "Делимое", "IsCorrect": true },
+      { "Text": "Делитель", "IsCorrect": false },
+      { "Text": "Частное", "IsCorrect": false },
+      { "Text": "Произведение", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто является автором рассказа «Приёмыш»?",
+    "Level": 12,
+    "Answers": [
+      { "Text": "Дмитрий Мамин-Сибиряк", "IsCorrect": true },
+      { "Text": "Виталий Бианки", "IsCorrect": false },
+      { "Text": "Михаил Пришвин", "IsCorrect": false },
+      { "Text": "Константин Паустовский", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое слово нужно поставить: They ___ playing football now.",
+    "Level": 13,
+    "Answers": [
+      { "Text": "are", "IsCorrect": true },
+      { "Text": "is", "IsCorrect": false },
+      { "Text": "am", "IsCorrect": false },
+      { "Text": "be", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какая дробь больше: 3/4 или 2/3?",
+    "Level": 14,
+    "Answers": [
+      { "Text": "3/4", "IsCorrect": true },
+      { "Text": "2/3", "IsCorrect": false },
+      { "Text": "Они равны", "IsCorrect": false },
+      { "Text": "Сравнить нельзя", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Турист прошёл половину маршрута, затем половину оставшегося пути. После этого ему осталось пройти 12 км. Какова длина всего маршрута?",
+    "Level": 15,
+    "Answers": [
+      { "Text": "48 км", "IsCorrect": true },
+      { "Text": "36 км", "IsCorrect": false },
+      { "Text": "24 км", "IsCorrect": false },
+      { "Text": "60 км", "IsCorrect": false }
+    ]
+  }
+]

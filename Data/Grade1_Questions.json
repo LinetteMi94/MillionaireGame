@@ -1,0 +1,152 @@
+﻿[
+  {
+    "Text": "Сколько будет 9 + 6?",
+    "Level": 1,
+    "Answers": [
+      { "Text": "15", "IsCorrect": true },
+      { "Text": "14", "IsCorrect": false },
+      { "Text": "16", "IsCorrect": false },
+      { "Text": "13", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое число состоит из 1 десятка и 7 единиц?",
+    "Level": 2,
+    "Answers": [
+      { "Text": "17", "IsCorrect": true },
+      { "Text": "71", "IsCorrect": false },
+      { "Text": "107", "IsCorrect": false },
+      { "Text": "10", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Сколько будет 18 − 9?",
+    "Level": 3,
+    "Answers": [
+      { "Text": "9", "IsCorrect": true },
+      { "Text": "8", "IsCorrect": false },
+      { "Text": "10", "IsCorrect": false },
+      { "Text": "11", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое число пропущено: 5, 10, 15, ...?",
+    "Level": 4,
+    "Answers": [
+      { "Text": "20", "IsCorrect": true },
+      { "Text": "18", "IsCorrect": false },
+      { "Text": "25", "IsCorrect": false },
+      { "Text": "16", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "У Маши было 12 конфет. 5 конфет она отдала подруге. Сколько конфет осталось?",
+    "Level": 5,
+    "Answers": [
+      { "Text": "7", "IsCorrect": true },
+      { "Text": "8", "IsCorrect": false },
+      { "Text": "6", "IsCorrect": false },
+      { "Text": "9", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое слово начинается с мягкого согласного звука?",
+    "Level": 6,
+    "Answers": [
+      { "Text": "Мяч", "IsCorrect": true },
+      { "Text": "Дом", "IsCorrect": false },
+      { "Text": "Сок", "IsCorrect": false },
+      { "Text": "Лук", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Сколько звуков в слове «ёлка»?",
+    "Level": 7,
+    "Answers": [
+      { "Text": "5", "IsCorrect": true },
+      { "Text": "4", "IsCorrect": false },
+      { "Text": "3", "IsCorrect": false },
+      { "Text": "6", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое слово обозначает действие предмета?",
+    "Level": 8,
+    "Answers": [
+      { "Text": "Бежит", "IsCorrect": true },
+      { "Text": "Быстрый", "IsCorrect": false },
+      { "Text": "Машина", "IsCorrect": false },
+      { "Text": "Красота", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Сколько сантиметров в половине метра?",
+    "Level": 9,
+    "Answers": [
+      { "Text": "50", "IsCorrect": true },
+      { "Text": "25", "IsCorrect": false },
+      { "Text": "10", "IsCorrect": false },
+      { "Text": "100", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое число больше 38 на 7?",
+    "Level": 10,
+    "Answers": [
+      { "Text": "45", "IsCorrect": true },
+      { "Text": "44", "IsCorrect": false },
+      { "Text": "46", "IsCorrect": false },
+      { "Text": "41", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "У какого месяца 28 или 29 дней?",
+    "Level": 11,
+    "Answers": [
+      { "Text": "У февраля", "IsCorrect": true },
+      { "Text": "У января", "IsCorrect": false },
+      { "Text": "У апреля", "IsCorrect": false },
+      { "Text": "У июня", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется линия, которая соединяет две точки окружности и проходит через её центр?",
+    "Level": 12,
+    "Answers": [
+      { "Text": "Диаметр", "IsCorrect": true },
+      { "Text": "Радиус", "IsCorrect": false },
+      { "Text": "Отрезок", "IsCorrect": false },
+      { "Text": "Луч", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "На трёх ветках сидели по 2 воробья. Два воробья улетели. Сколько осталось?",
+    "Level": 13,
+    "Answers": [
+      { "Text": "4", "IsCorrect": true },
+      { "Text": "3", "IsCorrect": false },
+      { "Text": "5", "IsCorrect": false },
+      { "Text": "6", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое слово написано правильно?",
+    "Level": 14,
+    "Answers": [
+      { "Text": "Берёза", "IsCorrect": true },
+      { "Text": "Асина", "IsCorrect": false },
+      { "Text": "Дуп", "IsCorrect": false },
+      { "Text": "Сасна", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Улитка ползёт вверх по столбу высотой 10 метров. За день она поднимается на 3 метра, а за ночь спускается на 2 метра. За сколько дней она доберётся до вершины?",
+    "Level": 15,
+    "Answers": [
+      { "Text": "8", "IsCorrect": true },
+      { "Text": "10", "IsCorrect": false },
+      { "Text": "9", "IsCorrect": false },
+      { "Text": "7", "IsCorrect": false }
+    ]
+  }
+]

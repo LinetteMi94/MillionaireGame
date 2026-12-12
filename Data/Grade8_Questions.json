@@ -1,0 +1,152 @@
+﻿[
+  {
+    "Text": "Реши уравнение: 5x - 10 = 15.",
+    "Level": 1,
+    "Answers": [
+      { "Text": "5", "IsCorrect": true },
+      { "Text": "3", "IsCorrect": false },
+      { "Text": "7", "IsCorrect": false },
+      { "Text": "10", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется четырёхугольник, у которого все углы прямые?",
+    "Level": 2,
+    "Answers": [
+      { "Text": "Прямоугольник", "IsCorrect": true },
+      { "Text": "Ромб", "IsCorrect": false },
+      { "Text": "Трапеция", "IsCorrect": false },
+      { "Text": "Дельтоид", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "В каких единицах измеряется электрический ток?",
+    "Level": 3,
+    "Answers": [
+      { "Text": "В амперах", "IsCorrect": true },
+      { "Text": "В вольтах", "IsCorrect": false },
+      { "Text": "В омах", "IsCorrect": false },
+      { "Text": "В ваттах", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется химическое соединение NaCl?",
+    "Level": 4,
+    "Answers": [
+      { "Text": "Хлорид натрия", "IsCorrect": true },
+      { "Text": "Гидроксид натрия", "IsCorrect": false },
+      { "Text": "Карбонат кальция", "IsCorrect": false },
+      { "Text": "Оксид натрия", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто написал роман «Отцы и дети»?",
+    "Level": 5,
+    "Answers": [
+      { "Text": "Иван Тургенев", "IsCorrect": true },
+      { "Text": "Фёдор Достоевский", "IsCorrect": false },
+      { "Text": "Лев Толстой", "IsCorrect": false },
+      { "Text": "Иван Гончаров", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется процесс, при котором вода превращается в пар?",
+    "Level": 6,
+    "Answers": [
+      { "Text": "Парообразование", "IsCorrect": true },
+      { "Text": "Конденсация", "IsCorrect": false },
+      { "Text": "Кристаллизация", "IsCorrect": false },
+      { "Text": "Плавление", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется органоид клетки, в котором происходит фотосинтез?",
+    "Level": 7,
+    "Answers": [
+      { "Text": "Хлоропласт", "IsCorrect": true },
+      { "Text": "Митохондрия", "IsCorrect": false },
+      { "Text": "Рибосома", "IsCorrect": false },
+      { "Text": "Ядро", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется функция, графиком которой является прямая линия?",
+    "Level": 8,
+    "Answers": [
+      { "Text": "Линейная", "IsCorrect": true },
+      { "Text": "Квадратичная", "IsCorrect": false },
+      { "Text": "Обратная пропорциональность", "IsCorrect": false },
+      { "Text": "Показательная", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Выбери правильный вариант: I ___ this film before.",
+    "Level": 9,
+    "Answers": [
+      { "Text": "have seen", "IsCorrect": true },
+      { "Text": "has seen", "IsCorrect": false },
+      { "Text": "saw", "IsCorrect": false },
+      { "Text": "seeing", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется геометрическая фигура, все точки которой равноудалены от центра?",
+    "Level": 10,
+    "Answers": [
+      { "Text": "Окружность", "IsCorrect": true },
+      { "Text": "Эллипс", "IsCorrect": false },
+      { "Text": "Парабола", "IsCorrect": false },
+      { "Text": "Гипербола", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какой газ составляет наибольшую часть атмосферы Земли?",
+    "Level": 11,
+    "Answers": [
+      { "Text": "Азот", "IsCorrect": true },
+      { "Text": "Кислород", "IsCorrect": false },
+      { "Text": "Углекислый газ", "IsCorrect": false },
+      { "Text": "Водород", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется реакция взаимодействия кислоты с основанием, в результате которой обычно образуются соль и вода?",
+    "Level": 12,
+    "Answers": [
+      { "Text": "Нейтрализация", "IsCorrect": true },
+      { "Text": "Разложение", "IsCorrect": false },
+      { "Text": "Соединение", "IsCorrect": false },
+      { "Text": "Горение", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется прибор для измерения атмосферного давления?",
+    "Level": 13,
+    "Answers": [
+      { "Text": "Барометр", "IsCorrect": true },
+      { "Text": "Термометр", "IsCorrect": false },
+      { "Text": "Гигрометр", "IsCorrect": false },
+      { "Text": "Анемометр", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Чему равна гипотенуза прямоугольного треугольника с катетами 6 см и 8 см?",
+    "Level": 14,
+    "Answers": [
+      { "Text": "10 см", "IsCorrect": true },
+      { "Text": "12 см", "IsCorrect": false },
+      { "Text": "14 см", "IsCorrect": false },
+      { "Text": "8 см", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется физическая величина, равная произведению массы тела на его скорость?",
+    "Level": 15,
+    "Answers": [
+      { "Text": "Импульс тела", "IsCorrect": true },
+      { "Text": "Механическая работа", "IsCorrect": false },
+      { "Text": "Мощность", "IsCorrect": false },
+      { "Text": "Потенциальная энергия", "IsCorrect": false }
+    ]
+  }
+]

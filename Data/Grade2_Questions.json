@@ -1,0 +1,152 @@
+﻿[
+  {
+    "Text": "Сколько будет 8 × 4?",
+    "Level": 1,
+    "Answers": [
+      { "Text": "32", "IsCorrect": true },
+      { "Text": "28", "IsCorrect": false },
+      { "Text": "36", "IsCorrect": false },
+      { "Text": "24", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое число нужно вставить: 36 + ... = 50?",
+    "Level": 2,
+    "Answers": [
+      { "Text": "14", "IsCorrect": true },
+      { "Text": "16", "IsCorrect": false },
+      { "Text": "12", "IsCorrect": false },
+      { "Text": "24", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Сколько будет 63 : 7?",
+    "Level": 3,
+    "Answers": [
+      { "Text": "9", "IsCorrect": true },
+      { "Text": "8", "IsCorrect": false },
+      { "Text": "7", "IsCorrect": false },
+      { "Text": "6", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое число в 5 раз больше числа 8?",
+    "Level": 4,
+    "Answers": [
+      { "Text": "40", "IsCorrect": true },
+      { "Text": "13", "IsCorrect": false },
+      { "Text": "35", "IsCorrect": false },
+      { "Text": "45", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "В одной коробке 6 карандашей. Сколько карандашей в 7 таких коробках?",
+    "Level": 5,
+    "Answers": [
+      { "Text": "42", "IsCorrect": true },
+      { "Text": "36", "IsCorrect": false },
+      { "Text": "48", "IsCorrect": false },
+      { "Text": "13", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется часть речи, которая обозначает предмет и отвечает на вопросы «кто?» или «что?»?",
+    "Level": 6,
+    "Answers": [
+      { "Text": "Имя существительное", "IsCorrect": true },
+      { "Text": "Глагол", "IsCorrect": false },
+      { "Text": "Имя прилагательное", "IsCorrect": false },
+      { "Text": "Предлог", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "В каком слове все согласные звуки мягкие?",
+    "Level": 7,
+    "Answers": [
+      { "Text": "Лиса", "IsCorrect": true },
+      { "Text": "Дом", "IsCorrect": false },
+      { "Text": "Сыр", "IsCorrect": false },
+      { "Text": "Рак", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое слово является однокоренным к слову «лес»?",
+    "Level": 8,
+    "Answers": [
+      { "Text": "Лесник", "IsCorrect": true },
+      { "Text": "Лестница", "IsCorrect": false },
+      { "Text": "Лиса", "IsCorrect": false },
+      { "Text": "Лист", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "В каком слове нужно написать разделительный мягкий знак?",
+    "Level": 9,
+    "Answers": [
+      { "Text": "Вьюга", "IsCorrect": true },
+      { "Text": "Коньки", "IsCorrect": false },
+      { "Text": "Пальто", "IsCorrect": false },
+      { "Text": "Мель", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Периметр квадрата равен 28 см. Чему равна его сторона?",
+    "Level": 10,
+    "Answers": [
+      { "Text": "7 см", "IsCorrect": true },
+      { "Text": "6 см", "IsCorrect": false },
+      { "Text": "8 см", "IsCorrect": false },
+      { "Text": "14 см", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "В автобусе ехали 24 пассажира. На остановке вышли 8, а вошли 5. Сколько пассажиров стало в автобусе?",
+    "Level": 11,
+    "Answers": [
+      { "Text": "21", "IsCorrect": true },
+      { "Text": "19", "IsCorrect": false },
+      { "Text": "27", "IsCorrect": false },
+      { "Text": "29", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется самая длинная параллель на глобусе?",
+    "Level": 12,
+    "Answers": [
+      { "Text": "Экватор", "IsCorrect": true },
+      { "Text": "Меридиан", "IsCorrect": false },
+      { "Text": "Тропик", "IsCorrect": false },
+      { "Text": "Полярный круг", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое животное относится к насекомым?",
+    "Level": 13,
+    "Answers": [
+      { "Text": "Бабочка", "IsCorrect": true },
+      { "Text": "Паук", "IsCorrect": false },
+      { "Text": "Рак", "IsCorrect": false },
+      { "Text": "Улитка", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое слово является глаголом прошедшего времени?",
+    "Level": 14,
+    "Answers": [
+      { "Text": "Прочитал", "IsCorrect": true },
+      { "Text": "Читает", "IsCorrect": false },
+      { "Text": "Будет читать", "IsCorrect": false },
+      { "Text": "Чтение", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "У двух братьев вместе 10 яблок. У старшего на 2 яблока больше, чем у младшего. Сколько яблок у младшего?",
+    "Level": 15,
+    "Answers": [
+      { "Text": "4", "IsCorrect": true },
+      { "Text": "5", "IsCorrect": false },
+      { "Text": "3", "IsCorrect": false },
+      { "Text": "6", "IsCorrect": false }
+    ]
+  }
+]

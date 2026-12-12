@@ -1,0 +1,152 @@
+﻿[
+  {
+    "Text": "Чему равны 3/4 от числа 80?",
+    "Level": 1,
+    "Answers": [
+      { "Text": "60", "IsCorrect": true },
+      { "Text": "40", "IsCorrect": false },
+      { "Text": "70", "IsCorrect": false },
+      { "Text": "20", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как по-английски будет «путешествие»?",
+    "Level": 2,
+    "Answers": [
+      { "Text": "Journey", "IsCorrect": true },
+      { "Text": "Weather", "IsCorrect": false },
+      { "Text": "Journeyer", "IsCorrect": false },
+      { "Text": "Village", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как назывался воин, который служил феодалу и получал за службу земельное владение?",
+    "Level": 3,
+    "Answers": [
+      { "Text": "Рыцарь", "IsCorrect": true },
+      { "Text": "Купец", "IsCorrect": false },
+      { "Text": "Ремесленник", "IsCorrect": false },
+      { "Text": "Монах", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какая часть речи отвечает на вопросы «какой?», «чей?»?",
+    "Level": 4,
+    "Answers": [
+      { "Text": "Прилагательное", "IsCorrect": true },
+      { "Text": "Глагол", "IsCorrect": false },
+      { "Text": "Наречие", "IsCorrect": false },
+      { "Text": "Числительное", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется самая глубокая океаническая впадина Земли?",
+    "Level": 5,
+    "Answers": [
+      { "Text": "Марианская", "IsCorrect": true },
+      { "Text": "Филиппинская", "IsCorrect": false },
+      { "Text": "Пуэрто-Рико", "IsCorrect": false },
+      { "Text": "Японская", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется процесс, при котором растения на свету образуют органические вещества из воды и углекислого газа?",
+    "Level": 6,
+    "Answers": [
+      { "Text": "Фотосинтез", "IsCorrect": true },
+      { "Text": "Испарение", "IsCorrect": false },
+      { "Text": "Дыхание", "IsCorrect": false },
+      { "Text": "Опыление", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто написал повесть «Дубровский»?",
+    "Level": 7,
+    "Answers": [
+      { "Text": "Александр Пушкин", "IsCorrect": true },
+      { "Text": "Михаил Лермонтов", "IsCorrect": false },
+      { "Text": "Николай Гоголь", "IsCorrect": false },
+      { "Text": "Иван Тургенев", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется программа, предназначенная для просмотра веб-страниц?",
+    "Level": 8,
+    "Answers": [
+      { "Text": "Браузер", "IsCorrect": true },
+      { "Text": "Архиватор", "IsCorrect": false },
+      { "Text": "Калькулятор", "IsCorrect": false },
+      { "Text": "Текстовый редактор", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Выбери правильную форму глагола: Yesterday we ___ to the cinema.",
+    "Level": 9,
+    "Answers": [
+      { "Text": "went", "IsCorrect": true },
+      { "Text": "go", "IsCorrect": false },
+      { "Text": "goes", "IsCorrect": false },
+      { "Text": "going", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Чему равна сумма углов треугольника?",
+    "Level": 10,
+    "Answers": [
+      { "Text": "180°", "IsCorrect": true },
+      { "Text": "90°", "IsCorrect": false },
+      { "Text": "270°", "IsCorrect": false },
+      { "Text": "360°", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как назывался торговый путь, связывавший Скандинавию, Русь и Византию?",
+    "Level": 11,
+    "Answers": [
+      { "Text": "Путь из варяг в греки", "IsCorrect": true },
+      { "Text": "Великий шёлковый путь", "IsCorrect": false },
+      { "Text": "Янтарный путь", "IsCorrect": false },
+      { "Text": "Путь специй", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называются животные, температура тела которых зависит от температуры окружающей среды?",
+    "Level": 12,
+    "Answers": [
+      { "Text": "Холоднокровные", "IsCorrect": true },
+      { "Text": "Теплокровные", "IsCorrect": false },
+      { "Text": "Домашние", "IsCorrect": false },
+      { "Text": "Ночные", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется угол, величина которого больше 90°, но меньше 180°?",
+    "Level": 13,
+    "Answers": [
+      { "Text": "Тупой", "IsCorrect": true },
+      { "Text": "Острый", "IsCorrect": false },
+      { "Text": "Прямой", "IsCorrect": false },
+      { "Text": "Развёрнутый", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое английское слово является правильной сравнительной степенью прилагательного «good»?",
+    "Level": 14,
+    "Answers": [
+      { "Text": "Better", "IsCorrect": true },
+      { "Text": "Gooder", "IsCorrect": false },
+      { "Text": "Best", "IsCorrect": false },
+      { "Text": "More good", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется процесс, при котором вода из жидкого состояния превращается в водяной пар?",
+    "Level": 15,
+    "Answers": [
+      { "Text": "Испарение", "IsCorrect": true },
+      { "Text": "Конденсация", "IsCorrect": false },
+      { "Text": "Замерзание", "IsCorrect": false },
+      { "Text": "Плавление", "IsCorrect": false }
+    ]
+  }
+]

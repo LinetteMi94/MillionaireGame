@@ -1,152 +1,1502 @@
 [
   {
-    "Text": "Сколько лап у кошки?",
+    "Text": "Какое животное говорит «мяу»?",
     "Level": 1,
     "Answers": [
-      { "Text": "Четыре", "IsCorrect": true },
-      { "Text": "Две", "IsCorrect": false },
-      { "Text": "Шесть", "IsCorrect": false },
-      { "Text": "Восемь", "IsCorrect": false }
-    ]
-  },
-  {
-    "Text": "Какого цвета трава летом?",
-    "Level": 2,
-    "Answers": [
-      { "Text": "Зелёного", "IsCorrect": true },
-      { "Text": "Синего", "IsCorrect": false },
-      { "Text": "Красного", "IsCorrect": false },
-      { "Text": "Белого", "IsCorrect": false }
-    ]
-  },
-  {
-    "Text": "Какое животное говорит «му»?",
-    "Level": 3,
-    "Answers": [
-      { "Text": "Корова", "IsCorrect": true },
-      { "Text": "Кошка", "IsCorrect": false },
+      { "Text": "Кошка", "IsCorrect": true },
       { "Text": "Собака", "IsCorrect": false },
+      { "Text": "Корова", "IsCorrect": false },
       { "Text": "Лошадь", "IsCorrect": false }
     ]
   },
   {
-    "Text": "Сколько дней в неделе?",
-    "Level": 4,
+    "Text": "Какое животное даёт молоко?",
+    "Level": 1,
     "Answers": [
-      { "Text": "Семь", "IsCorrect": true },
-      { "Text": "Пять", "IsCorrect": false },
-      { "Text": "Десять", "IsCorrect": false },
-      { "Text": "Двенадцать", "IsCorrect": false }
+      { "Text": "Корова", "IsCorrect": true },
+      { "Text": "Волк", "IsCorrect": false },
+      { "Text": "Лиса", "IsCorrect": false },
+      { "Text": "Заяц", "IsCorrect": false }
     ]
   },
   {
-    "Text": "Как называется детёныш собаки?",
-    "Level": 5,
+    "Text": "У кого длинные уши и короткий хвост?",
+    "Level": 1,
     "Answers": [
-      { "Text": "Щенок", "IsCorrect": true },
-      { "Text": "Котёнок", "IsCorrect": false },
-      { "Text": "Жеребёнок", "IsCorrect": false },
-      { "Text": "Телёнок", "IsCorrect": false }
+      { "Text": "Заяц", "IsCorrect": true },
+      { "Text": "Медведь", "IsCorrect": false },
+      { "Text": "Ёж", "IsCorrect": false },
+      { "Text": "Лось", "IsCorrect": false }
     ]
   },
   {
-    "Text": "Что растёт на яблоне?",
-    "Level": 6,
+    "Text": "Какое животное живёт в конюшне?",
+    "Level": 1,
     "Answers": [
-      { "Text": "Яблоки", "IsCorrect": true },
-      { "Text": "Груши", "IsCorrect": false },
-      { "Text": "Сливы", "IsCorrect": false },
-      { "Text": "Вишни", "IsCorrect": false }
+      { "Text": "Лошадь", "IsCorrect": true },
+      { "Text": "Кошка", "IsCorrect": false },
+      { "Text": "Белка", "IsCorrect": false },
+      { "Text": "Лягушка", "IsCorrect": false }
     ]
   },
   {
-    "Text": "Какое время года наступает после зимы?",
-    "Level": 7,
+    "Text": "Какое животное носит свой домик на спине?",
+    "Level": 1,
     "Answers": [
-      { "Text": "Весна", "IsCorrect": true },
-      { "Text": "Лето", "IsCorrect": false },
-      { "Text": "Осень", "IsCorrect": false },
-      { "Text": "Зима", "IsCorrect": false }
+      { "Text": "Улитка", "IsCorrect": true },
+      { "Text": "Собака", "IsCorrect": false },
+      { "Text": "Кролик", "IsCorrect": false },
+      { "Text": "Лиса", "IsCorrect": false }
     ]
   },
   {
-    "Text": "Сколько пальцев на двух руках?",
-    "Level": 8,
+    "Text": "Кто из этих животных умеет плавать и живёт в воде?",
+    "Level": 1,
     "Answers": [
-      { "Text": "Десять", "IsCorrect": true },
-      { "Text": "Пять", "IsCorrect": false },
-      { "Text": "Восемь", "IsCorrect": false },
-      { "Text": "Двенадцать", "IsCorrect": false }
+      { "Text": "Дельфин", "IsCorrect": true },
+      { "Text": "Курица", "IsCorrect": false },
+      { "Text": "Лошадь", "IsCorrect": false },
+      { "Text": "Белка", "IsCorrect": false }
     ]
   },
   {
-    "Text": "Какая птица не умеет летать?",
-    "Level": 9,
+    "Text": "Какое животное любит мёд?",
+    "Level": 1,
     "Answers": [
-      { "Text": "Пингвин", "IsCorrect": true },
-      { "Text": "Воробей", "IsCorrect": false },
-      { "Text": "Ласточка", "IsCorrect": false },
-      { "Text": "Голубь", "IsCorrect": false }
+      { "Text": "Медведь", "IsCorrect": true },
+      { "Text": "Волк", "IsCorrect": false },
+      { "Text": "Заяц", "IsCorrect": false },
+      { "Text": "Лошадь", "IsCorrect": false }
     ]
   },
   {
-    "Text": "Как называется дом пчёл?",
-    "Level": 10,
+    "Text": "Кто охраняет дом и лает?",
+    "Level": 1,
     "Answers": [
-      { "Text": "Улей", "IsCorrect": true },
-      { "Text": "Нора", "IsCorrect": false },
-      { "Text": "Берлога", "IsCorrect": false },
-      { "Text": "Гнездо", "IsCorrect": false }
+      { "Text": "Собака", "IsCorrect": true },
+      { "Text": "Кошка", "IsCorrect": false },
+      { "Text": "Корова", "IsCorrect": false },
+      { "Text": "Овца", "IsCorrect": false }
     ]
   },
   {
-    "Text": "Какой транспорт едет по рельсам?",
-    "Level": 11,
+    "Text": "У какого животного есть колючки на спине?",
+    "Level": 1,
     "Answers": [
-      { "Text": "Поезд", "IsCorrect": true },
-      { "Text": "Самолёт", "IsCorrect": false },
-      { "Text": "Автобус", "IsCorrect": false },
-      { "Text": "Велосипед", "IsCorrect": false }
-    ]
-  },
-  {
-    "Text": "Как называется замёрзшая вода?",
-    "Level": 12,
-    "Answers": [
-      { "Text": "Лёд", "IsCorrect": true },
-      { "Text": "Пар", "IsCorrect": false },
-      { "Text": "Дым", "IsCorrect": false },
-      { "Text": "Дождь", "IsCorrect": false }
-    ]
-  },
-  {
-    "Text": "Какой формы у большинства окон?",
-    "Level": 13,
-    "Answers": [
-      { "Text": "Прямоугольной", "IsCorrect": true },
-      { "Text": "Круглой", "IsCorrect": false },
-      { "Text": "Треугольной", "IsCorrect": false },
-      { "Text": "Овальной", "IsCorrect": false }
+      { "Text": "Ёж", "IsCorrect": true },
+      { "Text": "Лиса", "IsCorrect": false },
+      { "Text": "Кролик", "IsCorrect": false },
+      { "Text": "Медведь", "IsCorrect": false }
     ]
   },
   {
     "Text": "Какое животное называют царём зверей?",
-    "Level": 14,
+    "Level": 1,
     "Answers": [
       { "Text": "Лев", "IsCorrect": true },
-      { "Text": "Слон", "IsCorrect": false },
-      { "Text": "Медведь", "IsCorrect": false },
-      { "Text": "Волк", "IsCorrect": false }
+      { "Text": "Заяц", "IsCorrect": false },
+      { "Text": "Бобр", "IsCorrect": false },
+      { "Text": "Ёж", "IsCorrect": false }
     ]
   },
   {
-    "Text": "Сколько месяцев в одном году?",
+    "Text": "Какое животное меняет белую зимнюю шубку на бурую летом?",
+    "Level": 2,
+    "Answers": [
+      { "Text": "Заяц-беляк", "IsCorrect": true },
+      { "Text": "Волк", "IsCorrect": false },
+      { "Text": "Медведь", "IsCorrect": false },
+      { "Text": "Кабан", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто строит плотины на реках?",
+    "Level": 2,
+    "Answers": [
+      { "Text": "Бобр", "IsCorrect": true },
+      { "Text": "Ёж", "IsCorrect": false },
+      { "Text": "Лось", "IsCorrect": false },
+      { "Text": "Лиса", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое животное носит детёныша в сумке на животе?",
+    "Level": 2,
+    "Answers": [
+      { "Text": "Кенгуру", "IsCorrect": true },
+      { "Text": "Слон", "IsCorrect": false },
+      { "Text": "Жираф", "IsCorrect": false },
+      { "Text": "Зебра", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Чем питается гусеница бабочки?",
+    "Level": 2,
+    "Answers": [
+      { "Text": "Листьями", "IsCorrect": true },
+      { "Text": "Камнями", "IsCorrect": false },
+      { "Text": "Шерстью", "IsCorrect": false },
+      { "Text": "Песком", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое животное может сворачиваться в колючий клубок?",
+    "Level": 2,
+    "Answers": [
+      { "Text": "Ёж", "IsCorrect": true },
+      { "Text": "Белка", "IsCorrect": false },
+      { "Text": "Заяц", "IsCorrect": false },
+      { "Text": "Лось", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "У какого животного очень длинная шея?",
+    "Level": 2,
+    "Answers": [
+      { "Text": "Жираф", "IsCorrect": true },
+      { "Text": "Носорог", "IsCorrect": false },
+      { "Text": "Бегемот", "IsCorrect": false },
+      { "Text": "Панда", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое животное запасает орехи на зиму?",
+    "Level": 2,
+    "Answers": [
+      { "Text": "Белка", "IsCorrect": true },
+      { "Text": "Лев", "IsCorrect": false },
+      { "Text": "Крокодил", "IsCorrect": false },
+      { "Text": "Дельфин", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как называется дом медведя, где он проводит зиму?",
+    "Level": 2,
+    "Answers": [
+      { "Text": "Берлога", "IsCorrect": true },
+      { "Text": "Нора", "IsCorrect": false },
+      { "Text": "Гнездо", "IsCorrect": false },
+      { "Text": "Улей", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое животное использует хвост, чтобы отгонять насекомых?",
+    "Level": 2,
+    "Answers": [
+      { "Text": "Корова", "IsCorrect": true },
+      { "Text": "Крот", "IsCorrect": false },
+      { "Text": "Ёж", "IsCorrect": false },
+      { "Text": "Кролик", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто из этих животных передвигается прыжками на сильных задних лапах?",
+    "Level": 2,
+    "Answers": [
+      { "Text": "Кенгуру", "IsCorrect": true },
+      { "Text": "Черепаха", "IsCorrect": false },
+      { "Text": "Слон", "IsCorrect": false },
+      { "Text": "Кит", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое животное зимой впадает в спячку?",
+    "Level": 3,
+    "Answers": [
+      { "Text": "Ёж", "IsCorrect": true },
+      { "Text": "Волк", "IsCorrect": false },
+      { "Text": "Лось", "IsCorrect": false },
+      { "Text": "Лиса", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое животное умеет менять цвет кожи, чтобы скрываться?",
+    "Level": 3,
+    "Answers": [
+      { "Text": "Хамелеон", "IsCorrect": true },
+      { "Text": "Зебра", "IsCorrect": false },
+      { "Text": "Жираф", "IsCorrect": false },
+      { "Text": "Бегемот", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое животное переносит своих детёнышей за шкирку?",
+    "Level": 3,
+    "Answers": [
+      { "Text": "Кошка", "IsCorrect": true },
+      { "Text": "Корова", "IsCorrect": false },
+      { "Text": "Лошадь", "IsCorrect": false },
+      { "Text": "Овца", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое животное использует длинный язык, чтобы ловить муравьёв?",
+    "Level": 3,
+    "Answers": [
+      { "Text": "Муравьед", "IsCorrect": true },
+      { "Text": "Белка", "IsCorrect": false },
+      { "Text": "Бобр", "IsCorrect": false },
+      { "Text": "Кабан", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто из этих животных живёт в стае?",
+    "Level": 3,
+    "Answers": [
+      { "Text": "Волк", "IsCorrect": true },
+      { "Text": "Ёж", "IsCorrect": false },
+      { "Text": "Крот", "IsCorrect": false },
+      { "Text": "Улитка", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое животное может долго обходиться без воды благодаря запасу жира в горбах?",
+    "Level": 3,
+    "Answers": [
+      { "Text": "Верблюд", "IsCorrect": true },
+      { "Text": "Слон", "IsCorrect": false },
+      { "Text": "Зебра", "IsCorrect": false },
+      { "Text": "Лев", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое животное строит жилище из веток и листьев на деревьях?",
+    "Level": 3,
+    "Answers": [
+      { "Text": "Белка", "IsCorrect": true },
+      { "Text": "Бегемот", "IsCorrect": false },
+      { "Text": "Крокодил", "IsCorrect": false },
+      { "Text": "Дельфин", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое животное использует свои усы, чтобы лучше ориентироваться в темноте?",
+    "Level": 3,
+    "Answers": [
+      { "Text": "Кошка", "IsCorrect": true },
+      { "Text": "Курица", "IsCorrect": false },
+      { "Text": "Лошадь", "IsCorrect": false },
+      { "Text": "Черепаха", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Кто из этих животных может отбрасывать хвост, чтобы спастись от врага?",
+    "Level": 3,
+    "Answers": [
+      { "Text": "Ящерица", "IsCorrect": true },
+      { "Text": "Собака", "IsCorrect": false },
+      { "Text": "Медведь", "IsCorrect": false },
+      { "Text": "Заяц", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое животное использует свой панцирь для защиты?",
+    "Level": 3,
+    "Answers": [
+      { "Text": "Черепаха", "IsCorrect": true },
+      { "Text": "Лиса", "IsCorrect": false },
+      { "Text": "Волк", "IsCorrect": false },
+      { "Text": "Белка", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему у белого медведя белая шерсть?",
+    "Level": 4,
+    "Answers": [
+      { "Text": "Помогает прятаться среди снега", "IsCorrect": true },
+      { "Text": "Помогает летать", "IsCorrect": false },
+      { "Text": "Защищает от дождя", "IsCorrect": false },
+      { "Text": "Помогает плавать быстрее", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Зачем птицы строят гнёзда?",
+    "Level": 4,
+    "Answers": [
+      { "Text": "Чтобы откладывать яйца", "IsCorrect": true },
+      { "Text": "Чтобы запасать воду", "IsCorrect": false },
+      { "Text": "Чтобы прятать шерсть", "IsCorrect": false },
+      { "Text": "Чтобы выращивать растения", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему у утки между пальцами есть перепонки?",
+    "Level": 4,
+    "Answers": [
+      { "Text": "Чтобы удобнее плавать", "IsCorrect": true },
+      { "Text": "Чтобы лучше бегать", "IsCorrect": false },
+      { "Text": "Чтобы лазать по деревьям", "IsCorrect": false },
+      { "Text": "Чтобы копать землю", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое животное может использовать иглы для защиты от врагов?",
+    "Level": 4,
+    "Answers": [
+      { "Text": "Дикобраз", "IsCorrect": true },
+      { "Text": "Выдра", "IsCorrect": false },
+      { "Text": "Косуля", "IsCorrect": false },
+      { "Text": "Барсук", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему лягушка ловит насекомых длинным липким языком?",
+    "Level": 4,
+    "Answers": [
+      { "Text": "Чтобы добывать пищу", "IsCorrect": true },
+      { "Text": "Чтобы строить дом", "IsCorrect": false },
+      { "Text": "Чтобы защищаться от холода", "IsCorrect": false },
+      { "Text": "Чтобы плавать", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое животное переносит пыльцу между цветами, когда собирает нектар?",
+    "Level": 4,
+    "Answers": [
+      { "Text": "Пчела", "IsCorrect": true },
+      { "Text": "Крот", "IsCorrect": false },
+      { "Text": "Волк", "IsCorrect": false },
+      { "Text": "Черепаха", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Для чего слону нужен длинный хобот?",
+    "Level": 4,
+    "Answers": [
+      { "Text": "Чтобы дышать и брать пищу", "IsCorrect": true },
+      { "Text": "Чтобы рыть норы", "IsCorrect": false },
+      { "Text": "Чтобы менять цвет кожи", "IsCorrect": false },
+      { "Text": "Чтобы строить гнёзда", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое насекомое скользит по поверхности воды благодаря длинным лапкам?",
+    "Level": 4,
+    "Answers": [
+      { "Text": "Водомерка", "IsCorrect": true },
+      { "Text": "Божья коровка", "IsCorrect": false },
+      { "Text": "Муравей", "IsCorrect": false },
+      { "Text": "Стрекоза", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему у крота передние лапы широкие и сильные?",
+    "Level": 4,
+    "Answers": [
+      { "Text": "Чтобы копать землю", "IsCorrect": true },
+      { "Text": "Чтобы ловить рыбу", "IsCorrect": false },
+      { "Text": "Чтобы хватать ветки", "IsCorrect": false },
+      { "Text": "Чтобы хлопать крыльями", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое животное может защищаться, выпуская чернила в воду?",
+    "Level": 4,
+    "Answers": [
+      { "Text": "Осьминог", "IsCorrect": true },
+      { "Text": "Морская звезда", "IsCorrect": false },
+      { "Text": "Морской конёк", "IsCorrect": false },
+      { "Text": "Медуза", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему у верблюда широкие ступни?",
+    "Level": 5,
+    "Answers": [
+      { "Text": "Чтобы не проваливаться в песок", "IsCorrect": true },
+      { "Text": "Чтобы быстрее плавать", "IsCorrect": false },
+      { "Text": "Чтобы лазать по деревьям", "IsCorrect": false },
+      { "Text": "Чтобы рыть глубокие норы", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое животное может спать, подвесившись вниз головой?",
+    "Level": 5,
+    "Answers": [
+      { "Text": "Летучая мышь", "IsCorrect": true },
+      { "Text": "Белка", "IsCorrect": false },
+      { "Text": "Сова", "IsCorrect": false },
+      { "Text": "Дятел", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Зачем зайцу нужны большие уши?",
+    "Level": 5,
+    "Answers": [
+      { "Text": "Чтобы лучше слышать", "IsCorrect": true },
+      { "Text": "Чтобы летать", "IsCorrect": false },
+      { "Text": "Чтобы копать норы", "IsCorrect": false },
+      { "Text": "Чтобы запасать пищу", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое животное сначала живёт в воде, а затем может жить и на суше?",
+    "Level": 5,
+    "Answers": [
+      { "Text": "Лягушка", "IsCorrect": true },
+      { "Text": "Кошка", "IsCorrect": false },
+      { "Text": "Лошадь", "IsCorrect": false },
+      { "Text": "Белка", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему у дятла крепкий и острый клюв?",
+    "Level": 5,
+    "Answers": [
+      { "Text": "Чтобы добывать насекомых из-под коры", "IsCorrect": true },
+      { "Text": "Чтобы ловить рыбу в воде", "IsCorrect": false },
+      { "Text": "Чтобы разрывать траву", "IsCorrect": false },
+      { "Text": "Чтобы носить воду", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое животное может использовать свой хвост как руль при плавании?",
+    "Level": 5,
+    "Answers": [
+      { "Text": "Бобр", "IsCorrect": true },
+      { "Text": "Кролик", "IsCorrect": false },
+      { "Text": "Курица", "IsCorrect": false },
+      { "Text": "Крот", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему у тигра полосатая шерсть?",
+    "Level": 5,
+    "Answers": [
+      { "Text": "Помогает скрываться среди растений", "IsCorrect": true },
+      { "Text": "Помогает согреваться на солнце", "IsCorrect": false },
+      { "Text": "Помогает отпугивать дождь", "IsCorrect": false },
+      { "Text": "Помогает плавать быстрее", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое животное использует эхолокацию, чтобы находить добычу в темноте?",
+    "Level": 5,
+    "Answers": [
+      { "Text": "Летучая мышь", "IsCorrect": true },
+      { "Text": "Белка", "IsCorrect": false },
+      { "Text": "Кенгуру", "IsCorrect": false },
+      { "Text": "Черепаха", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему у полярной совы густое оперение?",
+    "Level": 5,
+    "Answers": [
+      { "Text": "Чтобы сохранять тепло", "IsCorrect": true },
+      { "Text": "Чтобы быстрее бегать", "IsCorrect": false },
+      { "Text": "Чтобы дышать под водой", "IsCorrect": false },
+      { "Text": "Чтобы менять цвет глаз", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое животное может прятать запасы пищи в специальных защёчных мешках?",
+    "Level": 5,
+    "Answers": [
+      { "Text": "Хомяк", "IsCorrect": true },
+      { "Text": "Жираф", "IsCorrect": false },
+      { "Text": "Лягушка", "IsCorrect": false },
+      { "Text": "Крокодил", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему у белого медведя чёрная кожа под белой шерстью?",
+    "Level": 6,
+    "Answers": [
+      { "Text": "Она помогает поглощать тепло солнца", "IsCorrect": true },
+      { "Text": "Она защищает от укусов комаров", "IsCorrect": false },
+      { "Text": "Она нужна для плавания", "IsCorrect": false },
+      { "Text": "Она помогает прятаться в снегу", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Зачем бобры строят плотины на реках?",
+    "Level": 6,
+    "Answers": [
+      { "Text": "Чтобы создать глубокий водоём для жизни", "IsCorrect": true },
+      { "Text": "Чтобы ловить птиц", "IsCorrect": false },
+      { "Text": "Чтобы прятать орехи", "IsCorrect": false },
+      { "Text": "Чтобы перейти реку пешком", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему у верблюда длинные ресницы?",
+    "Level": 6,
+    "Answers": [
+      { "Text": "Они защищают глаза от песка", "IsCorrect": true },
+      { "Text": "Они помогают видеть ночью", "IsCorrect": false },
+      { "Text": "Они нужны для плавания", "IsCorrect": false },
+      { "Text": "Они отпугивают хищников", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как рыбы дышат под водой?",
+    "Level": 6,
+    "Answers": [
+      { "Text": "С помощью жабр", "IsCorrect": true },
+      { "Text": "С помощью лёгких", "IsCorrect": false },
+      { "Text": "Через плавники", "IsCorrect": false },
+      { "Text": "Через хвост", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему у зайца зимой шерсть у некоторых видов становится белой?",
+    "Level": 6,
+    "Answers": [
+      { "Text": "Чтобы быть менее заметным на снегу", "IsCorrect": true },
+      { "Text": "Чтобы лучше плавать", "IsCorrect": false },
+      { "Text": "Чтобы отпугивать волков", "IsCorrect": false },
+      { "Text": "Чтобы быстрее бегать", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Зачем птицы проглатывают мелкие камешки?",
+    "Level": 6,
+    "Answers": [
+      { "Text": "Камешки помогают перетирать пищу в желудке", "IsCorrect": true },
+      { "Text": "Чтобы строить гнёзда внутри тела", "IsCorrect": false },
+      { "Text": "Чтобы лучше летать", "IsCorrect": false },
+      { "Text": "Чтобы запасать воду", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему у жирафа такой длинный язык?",
+    "Level": 6,
+    "Answers": [
+      { "Text": "Чтобы доставать листья с веток", "IsCorrect": true },
+      { "Text": "Чтобы ловить рыбу", "IsCorrect": false },
+      { "Text": "Чтобы строить гнездо", "IsCorrect": false },
+      { "Text": "Чтобы копать землю", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как ёж защищается, если к нему приближается опасность?",
+    "Level": 6,
+    "Answers": [
+      { "Text": "Сворачивается в колючий клубок", "IsCorrect": true },
+      { "Text": "Меняет цвет шерсти", "IsCorrect": false },
+      { "Text": "Выпускает чернила", "IsCorrect": false },
+      { "Text": "Прячется в раковину", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему у утки перья не промокают так быстро?",
+    "Level": 6,
+    "Answers": [
+      { "Text": "Они покрыты специальным жиром", "IsCorrect": true },
+      { "Text": "Они сделаны из воска", "IsCorrect": false },
+      { "Text": "Утка никогда не погружается в воду", "IsCorrect": false },
+      { "Text": "Под перьями находится панцирь", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему у крота маленькие глаза?",
+    "Level": 6,
+    "Answers": [
+      { "Text": "Он приспособлен к жизни под землёй", "IsCorrect": true },
+      { "Text": "Он видит только днём", "IsCorrect": false },
+      { "Text": "Он живёт исключительно в воде", "IsCorrect": false },
+      { "Text": "Он никогда не открывает глаза", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему белки закапывают орехи в землю?",
+    "Level": 7,
+    "Answers": [
+      { "Text": "Чтобы найти их зимой или позже", "IsCorrect": true },
+      { "Text": "Чтобы вырастить из них грибы", "IsCorrect": false },
+      { "Text": "Чтобы спрятаться от дождя", "IsCorrect": false },
+      { "Text": "Чтобы построить нору", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему пингвины собираются вместе в большие группы в сильный холод?",
+    "Level": 7,
+    "Answers": [
+      { "Text": "Так им легче сохранять тепло", "IsCorrect": true },
+      { "Text": "Так они учатся летать", "IsCorrect": false },
+      { "Text": "Так они быстрее находят деревья", "IsCorrect": false },
+      { "Text": "Так они прячутся от солнечного света", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему лягушке трудно жить далеко от воды?",
+    "Level": 7,
+    "Answers": [
+      { "Text": "Её кожа должна оставаться влажной", "IsCorrect": true },
+      { "Text": "Она не умеет прыгать на суше", "IsCorrect": false },
+      { "Text": "Она питается только водорослями", "IsCorrect": false },
+      { "Text": "У неё нет лап", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему дельфины часто выпрыгивают из воды?",
+    "Level": 7,
+    "Answers": [
+      { "Text": "Они могут общаться и играть таким способом", "IsCorrect": true },
+      { "Text": "Им нужно согреть плавники на солнце", "IsCorrect": false },
+      { "Text": "Они собирают листья с деревьев", "IsCorrect": false },
+      { "Text": "Они учатся ходить по суше", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему перелётные птицы осенью улетают в тёплые края?",
+    "Level": 7,
+    "Answers": [
+      { "Text": "Там легче найти пищу зимой", "IsCorrect": true },
+      { "Text": "Они боятся темноты", "IsCorrect": false },
+      { "Text": "Им нужно сменить цвет перьев", "IsCorrect": false },
+      { "Text": "Они ищут место для зимней спячки", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему кошка сначала принюхивается к незнакомой еде?",
+    "Level": 7,
+    "Answers": [
+      { "Text": "Чтобы узнать её запах", "IsCorrect": true },
+      { "Text": "Чтобы проверить её цвет", "IsCorrect": false },
+      { "Text": "Чтобы услышать, как она шуршит", "IsCorrect": false },
+      { "Text": "Чтобы сделать её теплее", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему у бобра передние зубы такие крепкие?",
+    "Level": 7,
+    "Answers": [
+      { "Text": "Чтобы грызть древесину", "IsCorrect": true },
+      { "Text": "Чтобы ловить рыбу", "IsCorrect": false },
+      { "Text": "Чтобы чистить перья", "IsCorrect": false },
+      { "Text": "Чтобы копать песок", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему сова может хорошо охотиться ночью?",
+    "Level": 7,
+    "Answers": [
+      { "Text": "У неё хороший слух и зрение при слабом свете", "IsCorrect": true },
+      { "Text": "Она светится в темноте", "IsCorrect": false },
+      { "Text": "Она видит сквозь стены", "IsCorrect": false },
+      { "Text": "Она не нуждается в воздухе", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему у верблюда горб не исчезает даже после долгого путешествия по пустыне?",
+    "Level": 7,
+    "Answers": [
+      { "Text": "В горбе хранится жир, а не вода", "IsCorrect": true },
+      { "Text": "В горбе находится запас песка", "IsCorrect": false },
+      { "Text": "Горб наполнен воздухом", "IsCorrect": false },
+      { "Text": "В горбе спрятана еда для детёнышей", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему маленькие утята часто плавают следом за мамой?",
+    "Level": 7,
+    "Answers": [
+      { "Text": "Они держатся рядом с ней и учатся находить пищу", "IsCorrect": true },
+      { "Text": "Мама тянет их за собой хвостом", "IsCorrect": false },
+      { "Text": "Они не умеют плавать самостоятельно", "IsCorrect": false },
+      { "Text": "Так вода становится теплее", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему у зайца глаза расположены по бокам головы?",
+    "Level": 8,
+    "Answers": [
+      { "Text": "Чтобы замечать опасность с разных сторон", "IsCorrect": true },
+      { "Text": "Чтобы видеть только перед собой", "IsCorrect": false },
+      { "Text": "Чтобы лучше различать цвета", "IsCorrect": false },
+      { "Text": "Чтобы видеть под землёй", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как хамелеон ловит насекомых?",
+    "Level": 8,
+    "Answers": [
+      { "Text": "Выбрасывает длинный липкий язык", "IsCorrect": true },
+      { "Text": "Заглатывает их вместе с листьями", "IsCorrect": false },
+      { "Text": "Ловит их хвостом", "IsCorrect": false },
+      { "Text": "Заманивает их светом", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему у морского котика есть толстый слой жира под кожей?",
+    "Level": 8,
+    "Answers": [
+      { "Text": "Он помогает сохранять тепло в холодной воде", "IsCorrect": true },
+      { "Text": "Он помогает летать", "IsCorrect": false },
+      { "Text": "Он нужен для переваривания камней", "IsCorrect": false },
+      { "Text": "Он защищает от солнечного света", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему у страуса сильные длинные ноги?",
+    "Level": 8,
+    "Answers": [
+      { "Text": "Они помогают быстро бегать", "IsCorrect": true },
+      { "Text": "Они помогают плавать под водой", "IsCorrect": false },
+      { "Text": "Они нужны для лазания по деревьям", "IsCorrect": false },
+      { "Text": "Они помогают ловить рыбу", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как морская звезда может восстановить потерянную часть тела?",
+    "Level": 8,
+    "Answers": [
+      { "Text": "Отрастить новую часть", "IsCorrect": true },
+      { "Text": "Попросить другую звезду поделиться", "IsCorrect": false },
+      { "Text": "Найти потерянную часть на дне", "IsCorrect": false },
+      { "Text": "Сменить цвет тела", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему у пеликана под клювом есть большой кожный мешок?",
+    "Level": 8,
+    "Answers": [
+      { "Text": "Чтобы захватывать рыбу вместе с водой", "IsCorrect": true },
+      { "Text": "Чтобы хранить воздух для полёта", "IsCorrect": false },
+      { "Text": "Чтобы прятать яйца", "IsCorrect": false },
+      { "Text": "Чтобы охлаждать лапы", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему у кошки на лапах мягкие подушечки?",
+    "Level": 8,
+    "Answers": [
+      { "Text": "Они смягчают шаги и помогают тихо ходить", "IsCorrect": true },
+      { "Text": "Они помогают ей лазать по потолку", "IsCorrect": false },
+      { "Text": "Они нужны для плавания", "IsCorrect": false },
+      { "Text": "Они согревают уши", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как рыба-фугу защищается от врагов?",
+    "Level": 8,
+    "Answers": [
+      { "Text": "Раздувается, увеличиваясь в размере", "IsCorrect": true },
+      { "Text": "Превращается в камень", "IsCorrect": false },
+      { "Text": "Выпускает паутину", "IsCorrect": false },
+      { "Text": "Прячется в панцирь", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему у диких уток лапы расположены ближе к задней части тела?",
+    "Level": 8,
+    "Answers": [
+      { "Text": "Так удобнее грести и плавать", "IsCorrect": true },
+      { "Text": "Так легче бегать по веткам", "IsCorrect": false },
+      { "Text": "Так проще копать норы", "IsCorrect": false },
+      { "Text": "Так удобнее хватать добычу клювом", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему у муравьёв в одном муравейнике есть разные обязанности?",
+    "Level": 8,
+    "Answers": [
+      { "Text": "Так колония вместе добывает пищу и заботится о гнезде", "IsCorrect": true },
+      { "Text": "Потому что каждый муравей живёт отдельно", "IsCorrect": false },
+      { "Text": "Чтобы муравьи могли менять вид", "IsCorrect": false },
+      { "Text": "Чтобы никто не умел находить дорогу домой", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему некоторые ящерицы могут сбрасывать хвост при нападении хищника?",
+    "Level": 9,
+    "Answers": [
+      { "Text": "Хищник отвлекается на хвост, а ящерица убегает", "IsCorrect": true },
+      { "Text": "Чтобы сразу стать больше", "IsCorrect": false },
+      { "Text": "Чтобы хвост превратился в еду", "IsCorrect": false },
+      { "Text": "Чтобы научиться летать", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему пчёлы танцуют внутри улья?",
+    "Level": 9,
+    "Answers": [
+      { "Text": "Так они сообщают другим пчёлам, где есть цветы", "IsCorrect": true },
+      { "Text": "Так они согревают мёд", "IsCorrect": false },
+      { "Text": "Так они отпугивают дождь", "IsCorrect": false },
+      { "Text": "Так они выбирают королеву", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему у белки зимой меняется густота шерсти?",
+    "Level": 9,
+    "Answers": [
+      { "Text": "Более густая шерсть помогает сохранять тепло", "IsCorrect": true },
+      { "Text": "Шерсть нужна, чтобы плавать подо льдом", "IsCorrect": false },
+      { "Text": "Так белка становится тяжелее и не улетает", "IsCorrect": false },
+      { "Text": "Чтобы отпугивать других белок", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему крокодил может долго оставаться под водой?",
+    "Level": 9,
+    "Answers": [
+      { "Text": "Он умеет надолго задерживать дыхание", "IsCorrect": true },
+      { "Text": "Он дышит жабрами", "IsCorrect": false },
+      { "Text": "Он запасает воздух в хвосте", "IsCorrect": false },
+      { "Text": "Ему совсем не нужен воздух", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему некоторые птицы чистят клювом свои перья?",
+    "Level": 9,
+    "Answers": [
+      { "Text": "Чтобы ухаживать за перьями", "IsCorrect": true },
+      { "Text": "Чтобы перья быстрее росли", "IsCorrect": false },
+      { "Text": "Чтобы изменить их цвет", "IsCorrect": false },
+      { "Text": "Чтобы успокоиться", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему у волка хороший нюх?",
+    "Level": 9,
+    "Answers": [
+      { "Text": "Чтобы находить добычу и узнавать о других животных", "IsCorrect": true },
+      { "Text": "Чтобы видеть в темноте", "IsCorrect": false },
+      { "Text": "Чтобы слышать под землёй", "IsCorrect": false },
+      { "Text": "Чтобы определять температуру воды", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему некоторые рыбы прячутся среди кораллов?",
+    "Level": 9,
+    "Answers": [
+      { "Text": "Там можно укрыться от хищников", "IsCorrect": true },
+      { "Text": "Там можно построить гнездо на дереве", "IsCorrect": false },
+      { "Text": "Там рыбы могут дышать воздухом", "IsCorrect": false },
+      { "Text": "Там вода превращается в пресную", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему детёныши кенгуру после рождения перебираются в сумку матери?",
+    "Level": 9,
+    "Answers": [
+      { "Text": "Там они продолжают развиваться и получают молоко", "IsCorrect": true },
+      { "Text": "Там они учатся плавать", "IsCorrect": false },
+      { "Text": "Там они прячут запасы еды", "IsCorrect": false },
+      { "Text": "Там они меняют шерсть", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему у фламинго розовые перья?",
+    "Level": 9,
+    "Answers": [
+      { "Text": "Из-за красящих веществ в пище", "IsCorrect": true },
+      { "Text": "Потому что они рождаются розовыми", "IsCorrect": false },
+      { "Text": "Потому что солнце окрашивает их перья", "IsCorrect": false },
+      { "Text": "Потому что они живут только в розовой воде", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему некоторые животные зимой впадают в спячку?",
+    "Level": 9,
+    "Answers": [
+      { "Text": "Чтобы экономить силы, когда мало пищи", "IsCorrect": true },
+      { "Text": "Чтобы научиться летать", "IsCorrect": false },
+      { "Text": "Чтобы вырастить новые лапы", "IsCorrect": false },
+      { "Text": "Чтобы не видеть снег", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "В лесу стало очень мало деревьев. Какому животному будет труднее всего строить привычное жилище?",
+    "Level": 10,
+    "Answers": [
+      { "Text": "Бобру", "IsCorrect": true },
+      { "Text": "Козе", "IsCorrect": false },
+      { "Text": "Пингвину", "IsCorrect": false },
+      { "Text": "Кошке", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "У двух животных одинаково длинные ноги, но одно живёт в снегу, а другое в болоте. Почему их лапы могут выглядеть по-разному?",
+    "Level": 10,
+    "Answers": [
+      { "Text": "Они приспособлены к разной поверхности", "IsCorrect": true },
+      { "Text": "У одного животного лапы ненастоящие", "IsCorrect": false },
+      { "Text": "Все животные в снегу имеют копыта", "IsCorrect": false },
+      { "Text": "Животные сами выбирают форму лап каждый день", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Птица нашла много корма летом и запасла его на потом. Зачем она это сделала?",
+    "Level": 10,
+    "Answers": [
+      { "Text": "Чтобы иметь пищу, когда её станет меньше", "IsCorrect": true },
+      { "Text": "Чтобы поели другие птицы", "IsCorrect": false },
+      { "Text": "Чтобы привлечь хищников", "IsCorrect": false },
+      { "Text": "Чтобы построить гнездо из еды", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое животное может жить в пустыне, почти не подходя к водопою, получая влагу из пищи?",
+    "Level": 10,
+    "Answers": [
+      { "Text": "Кенгуровая крыса", "IsCorrect": true },
+      { "Text": "Бегемот", "IsCorrect": false },
+      { "Text": "Выдра", "IsCorrect": false },
+      { "Text": "Лягушка", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему у некоторых животных окраска похожа на цвет окружающей среды?",
+    "Level": 10,
+    "Answers": [
+      { "Text": "Так их труднее заметить", "IsCorrect": true },
+      { "Text": "Так они быстрее растут", "IsCorrect": false },
+      { "Text": "Так они могут менять форму тела", "IsCorrect": false },
+      { "Text": "Так им веселее жить", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "У птицы длинный тонкий клюв, а у другой короткий и крепкий. Что это может подсказать об их питании?",
+    "Level": 10,
+    "Answers": [
+      { "Text": "Они добывают разную пищу", "IsCorrect": true },
+      { "Text": "Они живут на разных планетах", "IsCorrect": false },
+      { "Text": "Одна умеет летать, а другая нет", "IsCorrect": false },
+      { "Text": "Одна обязательно хищник, а другая обязательно травоядная", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему рыбы в холодной воде могут двигаться медленнее, чем в тёплой?",
+    "Level": 10,
+    "Answers": [
+      { "Text": "Температура воды влияет на работу их организма", "IsCorrect": true },
+      { "Text": "В холодной воде исчезает кислород", "IsCorrect": false },
+      { "Text": "Их плавники замерзают сразу", "IsCorrect": false },
+      { "Text": "Они забывают, как плавать", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Какое животное может использовать чужую раковину как защитный дом?",
+    "Level": 10,
+    "Answers": [
+      { "Text": "Рак-отшельник", "IsCorrect": true },
+      { "Text": "Морской конёк", "IsCorrect": false },
+      { "Text": "Медуза", "IsCorrect": false },
+      { "Text": "Кит", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему некоторые животные активны ночью, а днём прячутся?",
+    "Level": 10,
+    "Answers": [
+      { "Text": "Так они избегают дневной жары или опасности", "IsCorrect": true },
+      { "Text": "Потому что ночью воздух становится без кислорода", "IsCorrect": false },
+      { "Text": "Потому что днём у них исчезают лапы", "IsCorrect": false },
+      { "Text": "Потому что ночью растения начинают двигаться", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "В одном месте живут зайцы и лисы. Если зайцев станет очень мало, что может произойти с лисами?",
+    "Level": 10,
+    "Answers": [
+      { "Text": "Им станет труднее находить пищу", "IsCorrect": true },
+      { "Text": "Они сразу станут травоядными", "IsCorrect": false },
+      { "Text": "У них вырастут длинные уши", "IsCorrect": false },
+      { "Text": "Они перестанут нуждаться в воде", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "В лесу стало меньше волков. Как это может повлиять на количество зайцев?",
+    "Level": 11,
+    "Answers": [
+      { "Text": "Зайцев может стать больше", "IsCorrect": true },
+      { "Text": "Зайцев может стать меньше", "IsCorrect": false },
+      { "Text": "Количество зайцев не изменится", "IsCorrect": false },
+      { "Text": "Зайцы превратятся в волков", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "У животного густой мех, маленькие уши и короткий хвост. В каком месте такие особенности особенно полезны?",
+    "Level": 11,
+    "Answers": [
+      { "Text": "В холодном климате", "IsCorrect": true },
+      { "Text": "В жаркой пустыне", "IsCorrect": false },
+      { "Text": "В тёплом тропическом лесу", "IsCorrect": false },
+      { "Text": "На коралловом рифе", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему у разных птиц клювы имеют разную форму?",
+    "Level": 11,
+    "Answers": [
+      { "Text": "Они приспособлены к разным способам добычи пищи", "IsCorrect": true },
+      { "Text": "У всех птиц одинаковая пища, но разный цвет клюва", "IsCorrect": false },
+      { "Text": "Форма клюва зависит только от размера гнезда", "IsCorrect": false },
+      { "Text": "Клюв меняет форму каждый день", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему коралловые рифы важны для многих морских животных?",
+    "Level": 11,
+    "Answers": [
+      { "Text": "Они дают укрытие и места для поиска пищи", "IsCorrect": true },
+      { "Text": "Они превращают солёную воду в пресную", "IsCorrect": false },
+      { "Text": "Они согревают весь океан", "IsCorrect": false },
+      { "Text": "Они позволяют рыбам жить без кислорода", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Как исчезновение насекомых повлияет на птиц?",
+    "Level": 11,
+    "Answers": [
+      { "Text": "Птицам станет труднее находить пищу", "IsCorrect": true },
+      { "Text": "Птицам станет грустно", "IsCorrect": false },
+      { "Text": "У птиц сразу изменится цвет перьев", "IsCorrect": false },
+      { "Text": "Птицы начнут дышать под водой", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "У животного перепончатые лапы, густой мех и длинный хвост. Какой образ жизни лучше всего подходит под эти признаки?",
+    "Level": 11,
+    "Answers": [
+      { "Text": "Жизнь у холодных водоёмов", "IsCorrect": true },
+      { "Text": "Жизнь в сухой пустыне", "IsCorrect": false },
+      { "Text": "Жизнь высоко в кронах деревьев", "IsCorrect": false },
+      { "Text": "Жизнь в глубокой пещере без воды", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему некоторые животные предупреждают сородичей об опасности громкими звуками?",
+    "Level": 11,
+    "Answers": [
+      { "Text": "Чтобы другие успели спрятаться или убежать", "IsCorrect": true },
+      { "Text": "Чтобы привлечь к себе хищника", "IsCorrect": false },
+      { "Text": "Чтобы изменить погоду", "IsCorrect": false },
+      { "Text": "Чтобы остановить рост растений", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему животным, живущим на островах, иногда особенно опасно появление нового хищника?",
+    "Level": 11,
+    "Answers": [
+      { "Text": "Они могут быть не приспособлены защищаться от него", "IsCorrect": true },
+      { "Text": "На островах животные не умеют прятаться", "IsCorrect": false },
+      { "Text": "Новый хищник всегда съедает все растения", "IsCorrect": false },
+      { "Text": "Остров сразу становится меньше", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему у летучих мышей большие уши помогают находить добычу?",
+    "Level": 11,
+    "Answers": [
+      { "Text": "Они помогают улавливать отражённые звуки", "IsCorrect": true },
+      { "Text": "Они светятся и освещают путь", "IsCorrect": false },
+      { "Text": "Они чувствуют вкус насекомых на расстоянии", "IsCorrect": false },
+      { "Text": "Они помогают дышать под землёй", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему жеребёнок может встать на ноги вскоре после рождения, а котёнок ещё долго нуждается в помощи матери?",
+    "Level": 11,
+    "Answers": [
+      { "Text": "Жеребёнок рождается более развитым", "IsCorrect": true },
+      { "Text": "Котята растут только после первой прогулки", "IsCorrect": false },
+      { "Text": "Лошади вынашивают детёнышей дольше всех животных", "IsCorrect": false },
+      { "Text": "Котята рождаются без костей в лапах", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему у белки-летяги между передними и задними лапами есть кожная перепонка?",
+    "Level": 12,
+    "Answers": [
+      { "Text": "Она помогает планировать между деревьями", "IsCorrect": true },
+      { "Text": "Она помогает удерживаться на вертикальных стволах", "IsCorrect": false },
+      { "Text": "Она защищает тело от холода во время спячки", "IsCorrect": false },
+      { "Text": "Она помогает плавать на поверхности воды", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему у некоторых пустынных животных большие уши?",
+    "Level": 12,
+    "Answers": [
+      { "Text": "Через них тело отдаёт лишнее тепло", "IsCorrect": true },
+      { "Text": "Они помогают удерживать воду в организме", "IsCorrect": false },
+      { "Text": "Они защищают глаза от песчаных бурь", "IsCorrect": false },
+      { "Text": "Они помогают находить подземные источники воды", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему некоторые птицы откладывают яйца в гнёзда других видов?",
+    "Level": 12,
+    "Answers": [
+      { "Text": "Так они перекладывают заботу о потомстве на других птиц", "IsCorrect": true },
+      { "Text": "Так их яйца получают больше солнечного света", "IsCorrect": false },
+      { "Text": "Так птенцы учатся находить пищу самостоятельно", "IsCorrect": false },
+      { "Text": "Так родители могут вместе выращивать больше птенцов", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему у глубоководных рыб часто большие пасти и острые зубы?",
+    "Level": 12,
+    "Answers": [
+      { "Text": "Чтобы захватывать добычу, которую редко удаётся встретить", "IsCorrect": true },
+      { "Text": "Чтобы пережёвывать твёрдые кораллы", "IsCorrect": false },
+      { "Text": "Чтобы фильтровать мелкие частицы из воды", "IsCorrect": false },
+      { "Text": "Чтобы удерживать воздух во время погружения", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему у некоторых животных окраска самцов ярче, чем у самок?",
+    "Level": 12,
+    "Answers": [
+      { "Text": "Яркая окраска может помогать привлекать партнёра", "IsCorrect": true },
+      { "Text": "Самцы чаще питаются яркими ягодами", "IsCorrect": false },
+      { "Text": "Самкам яркая окраска мешает заботиться о детёнышах", "IsCorrect": false },
+      { "Text": "Самцы используют окраску для защиты от холода", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему кораллы могут погибать, если вода вокруг них становится слишком тёплой?",
+    "Level": 12,
+    "Answers": [
+      { "Text": "Они теряют водоросли, которые помогают им получать питание", "IsCorrect": true },
+      { "Text": "В тёплой воде перестаёт растворяться соль", "IsCorrect": false },
+      { "Text": "Их скелет сразу растворяется от высокой температуры", "IsCorrect": false },
+      { "Text": "Они перестают получать солнечный свет", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему некоторые животные зимой меняют не только густоту, но и цвет шерсти?",
+    "Level": 12,
+    "Answers": [
+      { "Text": "Чтобы лучше маскироваться на фоне снега", "IsCorrect": true },
+      { "Text": "Чтобы шерсть быстрее высыхала после дождя", "IsCorrect": false },
+      { "Text": "Чтобы привлекать больше насекомых", "IsCorrect": false },
+      { "Text": "Чтобы тело поглощало больше солнечного тепла", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему некоторые морские животные поднимаются ближе к поверхности ночью, а днём опускаются глубже?",
+    "Level": 12,
+    "Answers": [
+      { "Text": "Ночью там можно найти пищу, а днём глубина безопаснее", "IsCorrect": true },
+      { "Text": "Ночью вода у поверхности всегда солонее", "IsCorrect": false },
+      { "Text": "Днём на поверхности заканчивается кислород", "IsCorrect": false },
+      { "Text": "Ночью давление воды становится ниже на любой глубине", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему у жвачных животных пища проходит через несколько отделов желудка?",
+    "Level": 12,
+    "Answers": [
+      { "Text": "Так им легче переваривать растительную пищу", "IsCorrect": true },
+      { "Text": "Так они могут хранить воду на время засухи", "IsCorrect": false },
+      { "Text": "Так они быстрее переваривают мясо", "IsCorrect": false },
+      { "Text": "Так они могут обходиться без зубов", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему некоторые животные живут большими группами, а другие предпочитают одиночество?",
+    "Level": 12,
+    "Answers": [
+      { "Text": "Разный образ жизни и способы добычи пищи делают разные формы жизни выгодными", "IsCorrect": true },
+      { "Text": "Одиночные животные не умеют узнавать сородичей", "IsCorrect": false },
+      { "Text": "Групповые животные всегда питаются одинаковой пищей", "IsCorrect": false },
+      { "Text": "Животные живут группами только для защиты от холода", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "В лесу стало меньше цветущих растений. Как это может повлиять на пчёл?",
+    "Level": 13,
+    "Answers": [
+      { "Text": "Им станет труднее собирать нектар и пыльцу", "IsCorrect": true },
+      { "Text": "Они перестанут строить соты", "IsCorrect": false },
+      { "Text": "Они начнут питаться древесиной", "IsCorrect": false },
+      { "Text": "Они будут откладывать яйца в цветах", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "У двух птиц похожие крылья, но одна живёт у водоёма, а другая в лесу. Почему их лапы могут сильно отличаться?",
+    "Level": 13,
+    "Answers": [
+      { "Text": "Лапы приспособлены к разным способам передвижения", "IsCorrect": true },
+      { "Text": "У водоплавающих птиц лапы нужны только для отдыха", "IsCorrect": false },
+      { "Text": "Лесные птицы используют лапы только для пения", "IsCorrect": false },
+      { "Text": "Форма лап зависит исключительно от размера птицы", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "В пруду исчезли почти все лягушки. Каким животным может стать труднее находить пищу?",
+    "Level": 13,
+    "Answers": [
+      { "Text": "Ужам, которые питаются лягушками", "IsCorrect": true },
+      { "Text": "Бобрам, которые питаются корой деревьев", "IsCorrect": false },
+      { "Text": "Уткам, которые едят водные растения", "IsCorrect": false },
+      { "Text": "Стрекозам, которые ловят летающих насекомых", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему у животного, которое охотится на быстрых зайцев, могут быть длинные сильные ноги?",
+    "Level": 13,
+    "Answers": [
+      { "Text": "Они помогают быстро догонять добычу", "IsCorrect": true },
+      { "Text": "Они помогают незаметно подкрадываться по снегу", "IsCorrect": false },
+      { "Text": "Они позволяют дольше обходиться без воды", "IsCorrect": false },
+      { "Text": "Они помогают переваривать мясо", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Птица строит гнездо на земле, а другая прячет его высоко на дереве. От чего прежде всего зависит выбор места?",
+    "Level": 13,
+    "Answers": [
+      { "Text": "От особенностей птицы и условий её обитания", "IsCorrect": true },
+      { "Text": "От цвета перьев птицы", "IsCorrect": false },
+      { "Text": "От того, сколько яиц птица откладывает за всю жизнь", "IsCorrect": false },
+      { "Text": "От того, насколько громко птица поёт", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему животное с густым мехом может испытывать трудности в жарком климате?",
+    "Level": 13,
+    "Answers": [
+      { "Text": "Ему сложнее отдавать лишнее тепло", "IsCorrect": true },
+      { "Text": "Густой мех мешает ему находить пищу", "IsCorrect": false },
+      { "Text": "Его лапы перестают чувствовать землю", "IsCorrect": false },
+      { "Text": "Оно не может пить тёплую воду", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему исчезновение одного вида насекомых может повлиять сразу на несколько видов животных?",
+    "Level": 13,
+    "Answers": [
+      { "Text": "Одни животные ими питаются, а другие зависят от опыляемых ими растений", "IsCorrect": true },
+      { "Text": "Все животные питаются одинаковыми насекомыми", "IsCorrect": false },
+      { "Text": "Насекомые управляют сменой времён года", "IsCorrect": false },
+      { "Text": "Каждое насекомое строит жилище для нескольких видов животных", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "У животного широкие лапы с густой шерстью между пальцами. В какой среде такие лапы особенно полезны?",
+    "Level": 13,
+    "Answers": [
+      { "Text": "На снегу, где они помогают не проваливаться и сохраняют тепло", "IsCorrect": true },
+      { "Text": "На гладких скалах, где нужно цепляться за выступы", "IsCorrect": false },
+      { "Text": "В воде, где нужно быстро загребать лапами", "IsCorrect": false },
+      { "Text": "На тонких ветках, где важно крепко обхватывать их пальцами", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему детёныши многих животных похожи на взрослых, но отличаются размером и поведением?",
+    "Level": 13,
+    "Answers": [
+      { "Text": "Они растут и постепенно осваивают навыки взрослых", "IsCorrect": true },
+      { "Text": "Они принадлежат к другому виду, чем их родители", "IsCorrect": false },
+      { "Text": "Они меняют свой вид после первой зимы", "IsCorrect": false },
+      { "Text": "Они становятся взрослыми сразу после смены шерсти", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему животным, которые питаются только определёнными растениями, особенно опасно исчезновение этих растений?",
+    "Level": 13,
+    "Answers": [
+      { "Text": "Им будет трудно найти привычную пищу", "IsCorrect": true },
+      { "Text": "Они сразу потеряют способность размножаться", "IsCorrect": false },
+      { "Text": "Они перестанут узнавать своих сородичей", "IsCorrect": false },
+      { "Text": "Они не смогут передвигаться по земле", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "В природе есть два вида птиц. Первая питается семенами, вторая ловит насекомых. Если семян станет очень мало, какая птица, вероятнее всего, пострадает сильнее?",
+    "Level": 14,
+    "Answers": [
+      { "Text": "Та, которая питается семенами", "IsCorrect": true },
+      { "Text": "Та, которая ловит насекомых", "IsCorrect": false },
+      { "Text": "Обе обязательно пострадают одинаково", "IsCorrect": false },
+      { "Text": "Ни одна, потому что птицы не зависят от пищи", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "У животного светлая шерсть зимой и тёмная летом. Какое преимущество даёт такая смена окраски?",
+    "Level": 14,
+    "Answers": [
+      { "Text": "Животному легче оставаться незаметным в разные сезоны", "IsCorrect": true },
+      { "Text": "Животное может быстрее бегать по снегу", "IsCorrect": false },
+      { "Text": "Шерсть помогает ему менять температуру воздуха вокруг себя", "IsCorrect": false },
+      { "Text": "Животное может питаться разными видами растений", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "В одной местности стало больше хищных птиц. Как это может повлиять на мышей?",
+    "Level": 14,
+    "Answers": [
+      { "Text": "Их численность может уменьшиться из-за усиления охоты", "IsCorrect": true },
+      { "Text": "Они обязательно станут крупнее", "IsCorrect": false },
+      { "Text": "Они перестанут искать пищу днём и ночью", "IsCorrect": false },
+      { "Text": "Они начнут питаться только насекомыми", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему животное, которое живёт в густом лесу, может иметь окраску, похожую на кору и листья?",
+    "Level": 14,
+    "Answers": [
+      { "Text": "Такая окраска помогает сливаться с окружающей средой", "IsCorrect": true },
+      { "Text": "Такая окраска помогает лучше видеть в темноте", "IsCorrect": false },
+      { "Text": "Такая окраска позволяет животному питаться листьями", "IsCorrect": false },
+      { "Text": "Такая окраска защищает от холода лучше густого меха", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "У двух животных одинаковый размер тела. Одно живёт в холодной воде, другое в тёплой. Почему первому может понадобиться более толстый слой жира?",
+    "Level": 14,
+    "Answers": [
+      { "Text": "Чтобы уменьшить потерю тепла в холодной воде", "IsCorrect": true },
+      { "Text": "Чтобы быстрее погружаться на дно", "IsCorrect": false },
+      { "Text": "Чтобы находить пищу на большем расстоянии", "IsCorrect": false },
+      { "Text": "Чтобы легче передвигаться по суше", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему некоторые животные сначала накапливают жир, а затем переживают зиму в спячке?",
+    "Level": 14,
+    "Answers": [
+      { "Text": "Запас жира помогает получать энергию, когда животное мало ест", "IsCorrect": true },
+      { "Text": "Жир превращается в шерсть и согревает животное", "IsCorrect": false },
+      { "Text": "Жир позволяет животному дышать под снегом", "IsCorrect": false },
+      { "Text": "Жир нужен, чтобы животное могло не просыпаться несколько лет", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "В лесу исчезли старые деревья с дуплами. Почему это может навредить некоторым птицам?",
+    "Level": 14,
+    "Answers": [
+      { "Text": "Им станет труднее найти места для гнездования", "IsCorrect": true },
+      { "Text": "Им станет труднее находить насекомых на земле", "IsCorrect": false },
+      { "Text": "Они перестанут ориентироваться по солнцу", "IsCorrect": false },
+      { "Text": "Их перья перестанут защищать от дождя", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему животное, которое питается твёрдыми орехами, часто имеет крепкие зубы?",
+    "Level": 14,
+    "Answers": [
+      { "Text": "Крепкие зубы помогают раскалывать твёрдую пищу", "IsCorrect": true },
+      { "Text": "Крепкие зубы помогают удерживаться на ветках", "IsCorrect": false },
+      { "Text": "Крепкие зубы помогают находить орехи под землёй", "IsCorrect": false },
+      { "Text": "Крепкие зубы нужны для защиты от холода", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему животные одного вида могут по-разному вести себя в разных условиях?",
+    "Level": 14,
+    "Answers": [
+      { "Text": "Им приходится приспосабливать поведение к доступной пище и опасностям", "IsCorrect": true },
+      { "Text": "В разных местах они обязательно превращаются в разные виды", "IsCorrect": false },
+      { "Text": "Их поведение зависит только от цвета окружающей среды", "IsCorrect": false },
+      { "Text": "Животные могут менять свои инстинкты по собственному желанию", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему исчезновение хищников иногда приводит к тому, что растениям становится хуже?",
+    "Level": 14,
+    "Answers": [
+      { "Text": "Травоядных может стать слишком много, и они съедят больше растений", "IsCorrect": true },
+      { "Text": "Хищники опыляют большинство лесных растений", "IsCorrect": false },
+      { "Text": "Хищники защищают растения от сильного ветра", "IsCorrect": false },
+      { "Text": "Без хищников растения перестают получать солнечный свет", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "На острове живут птицы, которые питаются семенами. После появления новых хищников птиц стало меньше, а семян на земле больше. Как лучше всего объяснить это?",
     "Level": 15,
     "Answers": [
-      { "Text": "Двенадцать", "IsCorrect": true },
-      { "Text": "Десять", "IsCorrect": false },
-      { "Text": "Одиннадцать", "IsCorrect": false },
-      { "Text": "Семь", "IsCorrect": false }
+      { "Text": "Птицы стали реже поедать семена из-за уменьшения их численности", "IsCorrect": true },
+      { "Text": "Семена стали размножаться быстрее из-за появления хищников", "IsCorrect": false },
+      { "Text": "Хищники начали приносить семена на остров", "IsCorrect": false },
+      { "Text": "Птицы стали превращать семена в гнёзда", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "В лесу живут зайцы, лисы и волки. Лис стало меньше, но зайцев тоже стало меньше. Какое объяснение возможно?",
+    "Level": 15,
+    "Answers": [
+      { "Text": "Волков стало больше, и они чаще охотятся на зайцев", "IsCorrect": true },
+      { "Text": "Зайцы перестали размножаться из-за исчезновения лис", "IsCorrect": false },
+      { "Text": "Лисы защищали зайцев от болезней", "IsCorrect": false },
+      { "Text": "Волки стали питаться только растениями", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "У животного большие уши, светлая шерсть и широкие лапы. Оно живёт в жаркой пустыне. Какой признак здесь может показаться неожиданным и почему?",
+    "Level": 15,
+    "Answers": [
+      { "Text": "Широкие лапы, потому что они помогают ходить по рыхлому песку", "IsCorrect": false },
+      { "Text": "Большие уши, потому что они могут помогать отдавать лишнее тепло", "IsCorrect": false },
+      { "Text": "Светлая шерсть, потому что она помогает отражать часть солнечного света", "IsCorrect": false },
+      { "Text": "Ни один из этих признаков не является неожиданным: все могут быть полезны в пустыне", "IsCorrect": true }
+    ]
+  },
+  {
+    "Text": "Птица выкармливает птенцов насекомыми. Вокруг гнезда стало меньше насекомых. Что ей выгоднее сделать, чтобы повысить шансы птенцов на выживание?",
+    "Level": 15,
+    "Answers": [
+      { "Text": "Искать другие места, где можно добыть подходящую пищу", "IsCorrect": true },
+      { "Text": "Перестать кормить птенцов до появления новых насекомых", "IsCorrect": false },
+      { "Text": "Перенести гнездо ближе к воде, даже если там нет насекомых", "IsCorrect": false },
+      { "Text": "Начать приносить птенцам любые несъедобные предметы", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "В одном лесу живут два вида птиц. Один ищет насекомых на стволах деревьев, другой собирает их с листьев. Почему они могут жить рядом и не мешать друг другу так сильно?",
+    "Level": 15,
+    "Answers": [
+      { "Text": "Они добывают пищу в разных местах", "IsCorrect": true },
+      { "Text": "Они питаются совершенно разными видами растений", "IsCorrect": false },
+      { "Text": "Один вид охотится только зимой, а другой только летом", "IsCorrect": false },
+      { "Text": "Они не замечают присутствия друг друга", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Если животное хорошо маскируется, всегда ли это помогает ему выжить?",
+    "Level": 15,
+    "Answers": [
+      { "Text": "Нет, маскировка полезна не во всех ситуациях и не защищает от всех опасностей", "IsCorrect": true },
+      { "Text": "Да, маскировка делает животное полностью невидимым", "IsCorrect": false },
+      { "Text": "Да, потому что замаскированное животное никогда не нуждается в пище", "IsCorrect": false },
+      { "Text": "Нет, потому что маскировка мешает любому животному двигаться", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "В водоёме стало меньше водных растений. Рыбам стало труднее прятаться, а насекомым стало меньше места для откладывания яиц. Что показывает эта ситуация?",
+    "Level": 15,
+    "Answers": [
+      { "Text": "Изменение одной части среды может повлиять на разные виды животных", "IsCorrect": true },
+      { "Text": "Водные растения нужны только рыбам, но не другим животным", "IsCorrect": false },
+      { "Text": "Насекомые могут жить только на суше", "IsCorrect": false },
+      { "Text": "Количество растений не влияет на жизнь животных", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Почему животные, живущие на одном участке леса, могут нуждаться в разных условиях для размножения?",
+    "Level": 15,
+    "Answers": [
+      { "Text": "У разных видов разные способы размножения и требования к местам для потомства", "IsCorrect": true },
+      { "Text": "Все животные размножаются одинаково, но выбирают разные места случайно", "IsCorrect": false },
+      { "Text": "Место для размножения зависит только от размера животного", "IsCorrect": false },
+      { "Text": "Животные выбирают место для размножения исключительно по цвету почвы", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Представь, что в лесу исчезли все насекомые. Какая цепочка последствий наиболее вероятна?",
+    "Level": 15,
+    "Answers": [
+      { "Text": "Некоторым птицам станет не хватать пищи, а часть растений будет хуже опыляться", "IsCorrect": true },
+      { "Text": "Все птицы начнут питаться листьями, а растения станут расти быстрее", "IsCorrect": false },
+      { "Text": "Хищники перестанут охотиться, а деревья начнут исчезать из-за холода", "IsCorrect": false },
+      { "Text": "Все животные перейдут на питание грибами, а насекомые появятся снова", "IsCorrect": false }
+    ]
+  },
+  {
+    "Text": "Два вида животных живут в одном месте и питаются одной пищей. Что может произойти, если этой пищи станет очень мало?",
+    "Level": 15,
+    "Answers": [
+      { "Text": "Между ними усилится конкуренция за пищу", "IsCorrect": true },
+      { "Text": "Они обязательно начнут помогать друг другу добывать пищу", "IsCorrect": false },
+      { "Text": "Один вид сразу превратится в хищника", "IsCorrect": false },
+      { "Text": "Оба вида перестанут нуждаться в пище", "IsCorrect": false }
     ]
   }
 ]
